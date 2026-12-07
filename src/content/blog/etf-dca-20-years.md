@@ -22,7 +22,7 @@ author: "老 K"
 
 報酬率從 4% 到 8%，最終結果差了超過 200 萬元。這也是為什麼我建議試算時至少用「保守、中性、樂觀」三種假設，而不是只看最好的那個數字。
 
-你可以用本站的[定期定額試算](/dca-calculator)輸入自己的金額與年限，看逐年的本金與收益變化。
+你可以用本站的[定期定額試算](/dca-calculator/)輸入自己的金額與年限，看逐年的本金與收益變化。
 
 ## 影響結果最大的三件事
 
@@ -57,7 +57,7 @@ ETF 和基金都有內扣的管理費。假設同樣的市場報酬，費用讓�
 
 - **不保證獲利。** 如果投資標的長期下跌，定期定額一樣會虧損。它分散的是「進場時間」的風險，不是「標的本身」的風險。
 - **手上已有一大筆錢時，不一定最佳。** 在市場長期向上的前提下，一次投入的平均報酬通常較高；但定期定額的心理負擔較小。可以視自己的承受度折衷，例如分 6～12 個月投入。
-- **結果是名目金額。** 20 年後的 462 萬元，購買力會被通膨侵蝕。用[通膨計算機](/inflation)換算，在 2% 通膨下，大約相當於今天的 311 萬元。
+- **結果是名目金額。** 20 年後的 462 萬元，購買力會被通膨侵蝕。用[通膨計算機](/inflation/)換算，在 2% 通膨下，大約相當於今天的 311 萬元。
 
 ## 開始之前的準備
 
@@ -71,5 +71,5 @@ ETF 和基金都有內扣的管理費。假設同樣的市場報酬，費用讓�
 每月 1 萬元、20 年，在不同假設下大約落在 360 萬到 590 萬元之間。真正能讓你接近範圍上緣的，不是挑到最強的 ETF，而是**早點開始、不要中斷、控制費用**這三件簡單但不容易做到的事。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/dca-calculator" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的定期定額</a>
+    <a href="/dca-calculator/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的定期定額</a>
 </div>

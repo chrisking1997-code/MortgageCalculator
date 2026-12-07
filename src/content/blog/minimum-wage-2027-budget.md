@@ -48,7 +48,7 @@ author: "老 K"
 
 剛出社會時，可投資的金額不多，但你擁有最寶貴的資源：**時間**。
 
-用[定期定額試算](/dca-calculator)試試看：每月投入 3,000 元，假設年化報酬 6%（僅為假設，實際會波動），30 年後的結果，可能會讓你對「小錢」改觀。
+用[定期定額試算](/dca-calculator/)試試看：每月投入 3,000 元，假設年化報酬 6%（僅為假設，實際會波動），30 年後的結果，可能會讓你對「小錢」改觀。
 
 更重要的是，**收入成長時，記得把儲蓄比例一起提高**。每次加薪，至少把加薪的一半直接轉進儲蓄，生活品質能慢慢提升，儲蓄率也會跟著上升，可以參考〈[儲蓄率才是財務自由的關鍵](/blog/savings-rate/)〉。
 
@@ -59,5 +59,5 @@ author: "老 K"
 - **投資自己。** 在收入還不高的階段，提升工作能力通常是報酬率最高的投資。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/dca-calculator" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算小額定期定額</a>
+    <a href="/dca-calculator/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算小額定期定額</a>
 </div>

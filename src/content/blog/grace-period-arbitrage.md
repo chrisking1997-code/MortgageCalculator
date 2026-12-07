@@ -26,7 +26,7 @@ pubDate: 2026-04-10
 1. **第 6 年起，月付金比原本還高約 8,100 元。** 因為 1,500 萬本金一塊錢都沒少，卻要在剩下的 25 年內還完。
 2. **總利息多了約 64 萬元。** 因為本金晚還，利息就多付了。
 
-你可以用[房貸試算](/mortgage)輸入自己的條件，看看寬限期前後月付金的變化。
+你可以用[房貸試算](/mortgage/)輸入自己的條件，看看寬限期前後月付金的變化。
 
 ## 利差交易：把省下的錢拿去投資，會發生什麼事？
 
@@ -78,8 +78,8 @@ B 的投資帳戶在 5 年後的金額，會依報酬率不同而有很大差異
 
 寬限期能讓前幾年的現金流變寬鬆，但它不是免費的：你會多付利息，之後月付金也更高。把省下的錢拿去投資，在報酬率穩定高於房貸利率時確實可能小幅領先，但同時也承擔了市場風險。
 
-在決定之前，先用[房貸試算](/mortgage)算出寬限期後的月付金，再用[複利計算機](/compound)試算不同報酬率下的投資結果，把好情境和壞情境都看過一遍，才是比較安全的做法。
+在決定之前，先用[房貸試算](/mortgage/)算出寬限期後的月付金，再用[複利計算機](/compound/)試算不同報酬率下的投資結果，把好情境和壞情境都看過一遍，才是比較安全的做法。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/mortgage" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">前往多國房貸試算</a>
+    <a href="/mortgage/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">前往多國房貸試算</a>
 </div>

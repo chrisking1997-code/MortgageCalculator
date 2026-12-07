@@ -67,8 +67,8 @@ author: "老 K"
 3. **可以評估債務整合，但先算總成本。** 把高利率債務換成較低利率的貸款，可能可以省利息，但要把手續費、開辦費、綁約條件都算進去，並且不要因為額度空出來就又刷卡。
 4. **如果真的還不起，主動聯絡銀行。** 依規定有債務協商等機制，越早處理，選擇通常越多。
 
-還清債務之後，原本每月拿去還債的錢，就可以轉成儲蓄與投資。可以參考〈[儲蓄率才是財務自由的關鍵](/blog/savings-rate/)〉，以及用[複利計算機](/compound)看看這筆錢長期能累積多少。
+還清債務之後，原本每月拿去還債的錢，就可以轉成儲蓄與投資。可以參考〈[儲蓄率才是財務自由的關鍵](/blog/savings-rate/)〉，以及用[複利計算機](/compound/)看看這筆錢長期能累積多少。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/compound" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算還完債後的複利成長</a>
+    <a href="/compound/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算還完債後的複利成長</a>
 </div>

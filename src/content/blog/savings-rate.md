@@ -65,11 +65,11 @@ author: "老 K"
 
 ## 一些提醒
 
-- 表格中的報酬率是假設值，實際市場會波動。可以用[FIRE 提早退休試算](/fire)輸入自己的收入、支出與目前資產，換不同的報酬率試試看。
+- 表格中的報酬率是假設值，實際市場會波動。可以用[FIRE 提早退休試算](/fire/)輸入自己的收入、支出與目前資產，換不同的報酬率試試看。
 - 開始投資前，先準備好緊急預備金，可以參考〈[緊急預備金要存多少](/blog/emergency-fund/)〉。
 - 儲蓄率不是越高越好。過度壓縮生活品質，往往很難長期維持。找到一個你能穩定執行的比例，比短期衝高更重要。
 - 退休時的開銷，記得把通膨算進去，詳見〈[FIRE 提早退休的最大盲點](/blog/fire-inflation-blindspot/)〉。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/fire" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的財務自由時間</a>
+    <a href="/fire/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的財務自由時間</a>
 </div>

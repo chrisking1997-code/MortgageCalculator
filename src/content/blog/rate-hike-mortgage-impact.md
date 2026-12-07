@@ -45,7 +45,7 @@ author: "老 K"
 
 ## 房貸族現在可以先做的 5 件事
 
-1. **算出自己的「升息後月付金」。** 用[房貸試算](/mortgage)輸入剩餘本金、年限，把利率分別加 0.125%、0.5%、1% 各算一次。
+1. **算出自己的「升息後月付金」。** 用[房貸試算](/mortgage/)輸入剩餘本金、年限，把利率分別加 0.125%、0.5%、1% 各算一次。
 2. **檢查月付金佔收入的比例。** 升息 1% 之後，月付金是否還在家庭月收入的三分之一以內？
 3. **補強緊急預備金。** 建議保留至少 6 個月的生活費加房貸月付金，參考〈[緊急預備金要存多少](/blog/emergency-fund/)〉。
 4. **評估提前還款。** 利率越高，提前還款省下的利息越多。有閒錢的人可以參考〈[提前還房貸划算嗎](/blog/prepay-mortgage/)〉。
@@ -58,5 +58,5 @@ author: "老 K"
 現在花十分鐘把升息情境算一遍，就能知道自己有沒有足夠的餘裕，也能提早決定是否需要調整。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/mortgage" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算升息後的月付金</a>
+    <a href="/mortgage/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算升息後的月付金</a>
 </div>

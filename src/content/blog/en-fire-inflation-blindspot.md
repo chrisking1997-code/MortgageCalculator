@@ -55,7 +55,7 @@ Same person, same effort, and nearly four years' difference in retirement date, 
 
 ## Two ways to build inflation into the plan
 
-**Method 1: convert the target into future money.** As in the table, estimate your spending in the year you retire and multiply by 25. Our [inflation calculator](/inflation) shows how today's amount changes over 15 years.
+**Method 1: convert the target into future money.** As in the table, estimate your spending in the year you retire and multiply by 25. Our [inflation calculator](/inflation/) shows how today's amount changes over 15 years.
 
 **Method 2: use a real return.** Keep the target in today's money (NT$24 million), but subtract inflation from your investment return. A 7% nominal return with 2.5% inflation gives a real return of about 4.4%. Projections made this way are expressed in today's purchasing power.
 
@@ -72,8 +72,8 @@ The two methods give very similar answers. What matters is **never combining a n
 
 Before starting any retirement plan:
 
-1. Use the [inflation calculator](/inflation) to see what your current spending becomes in the year you retire.
-2. Use the [FIRE calculator](/fire) with your income, spending and current assets, and set the scenarios with a real return to see how many years you really need.
-3. Use the [compound interest calculator](/compound) to check whether your monthly contributions are enough.
+1. Use the [inflation calculator](/inflation/) to see what your current spending becomes in the year you retire.
+2. Use the [FIRE calculator](/fire/) with your income, spending and current assets, and set the scenarios with a real return to see how many years you really need.
+3. Use the [compound interest calculator](/compound/) to check whether your monthly contributions are enough.
 
 Over the long run your assets need to grow faster than inflation, or financial freedom stays a number on paper. The numbers can be harsh, but only by facing them can you make a plan that truly fits.

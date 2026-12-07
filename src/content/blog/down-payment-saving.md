@@ -59,12 +59,12 @@ author: "老 K"
 
 1. 頭期款 + 房價 5%～10% 的其他費用 + 裝潢預算，總共需要多少？
 2. 付完之後，還有沒有 6 個月以上的緊急預備金？
-3. 用[房貸試算](/mortgage)計算月付金，並把利率加 1% 再算一次。
+3. 用[房貸試算](/mortgage/)計算月付金，並把利率加 1% 再算一次。
 4. 月付金是否在家庭收入的三分之一以內？
-5. 如果還在猶豫要買還是租，可以用[買房 vs 租房試算](/rent-vs-buy)比較長期淨資產，或參考〈[租房是幫房東繳房貸？](/blog/buy-vs-rent-opportunity-cost/)〉。
+5. 如果還在猶豫要買還是租，可以用[買房 vs 租房試算](/rent-vs-buy/)比較長期淨資產，或參考〈[租房是幫房東繳房貸？](/blog/buy-vs-rent-opportunity-cost/)〉。
 
 存頭期款是一場長期戰。先算清楚目標金額與時間，再設定每月自動存款，進度會比憑感覺存錢快得多。如果你是首購族，也可以參考〈[新青安房貸試算](/blog/new-youth-housing-loan/)〉。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/rent-vs-buy" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">比較買房與租房</a>
+    <a href="/rent-vs-buy/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">比較買房與租房</a>
 </div>

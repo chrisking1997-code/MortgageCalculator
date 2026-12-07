@@ -67,8 +67,8 @@ author: "老 K"
 
 很多人會等匯率「到低點」再換。但短期匯率很難預測，為了省一點匯差而反覆觀望，常常得不償失。如果金額比較大，可以分幾次換，平均掉匯率波動。
 
-想快速換算金額，可以使用本站的[匯率換算](/exchange)工具。工具顯示的是國際參考匯率，實際換匯請以銀行報價為準。
+想快速換算金額，可以使用本站的[匯率換算](/exchange/)工具。工具顯示的是國際參考匯率，實際換匯請以銀行報價為準。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/exchange" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">使用匯率換算</a>
+    <a href="/exchange/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">使用匯率換算</a>
 </div>

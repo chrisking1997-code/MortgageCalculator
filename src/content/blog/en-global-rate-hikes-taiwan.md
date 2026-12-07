@@ -37,7 +37,7 @@ Rising rates usually raise the yield on new bonds and can weigh on share prices,
 
 ## What households can do now
 
-1. **Stress-test your mortgage** at 0.5 and 1 percentage point higher using our [mortgage calculator](/mortgage).
+1. **Stress-test your mortgage** at 0.5 and 1 percentage point higher using our [mortgage calculator](/mortgage/).
 2. **Review where your cash sits.** Make sure your emergency fund earns a reasonable rate.
 3. **Separate currency needs from interest chasing.** Hold foreign currency for planned spending, not just yield.
 4. **Avoid adding variable-rate debt** you could not comfortably carry at higher rates.

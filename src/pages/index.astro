@@ -4,14 +4,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadCapture from '../components/LeadCapture.astro';
 
 const tools = [
-  { href: '/mortgage', icon: '🏦', key: 'mortgage', title: '多國房貸試算', desc: '台灣寬限期、美國提前還款、英國蜜月期轉 SVR，算出月付金、總利息與還款明細。' },
-  { href: '/rent-vs-buy', icon: '🏠', key: 'rvb', title: '買房 vs 租房', desc: '比較買房與「租房＋投資頭期款」在數年後的淨資產差距。' },
-  { href: '/compound', icon: '📈', key: 'compound', title: '複利滾存計算', desc: '本金加每月投入，逐年看見複利如何放大資產。' },
-  { href: '/dca-calculator', icon: '🗓️', key: 'dca', title: '定期定額 / 存股', desc: '試算長期定期定額投入 ETF 或存股的本金與收益變化。' },
-  { href: '/inflation', icon: '🛡️', key: 'inflation', title: '通膨購買力', desc: '你的存款在 10 年、20 年後還剩多少實質購買力？' },
-  { href: '/fire', icon: '🔥', key: 'fire', title: 'FIRE 提早退休', desc: '用 4% 法則估算財務自由目標，比較不同報酬率下的退休年齡。' },
-  { href: '/portfolio-roi', icon: '🧮', key: 'portfolio', title: '投資組合加權報酬', desc: '計算資產佔比與加權報酬率，看出閒置現金的拖累。' },
-  { href: '/exchange', icon: '💱', key: 'exchange', title: '匯率換算', desc: '主要貨幣即時匯率換算，出國與跨國匯款前先算一下。' },
+  { href: '/mortgage/', icon: '🏦', key: 'mortgage', title: '多國房貸試算', desc: '台灣寬限期、美國提前還款、英國蜜月期轉 SVR，算出月付金、總利息與還款明細。' },
+  { href: '/rent-vs-buy/', icon: '🏠', key: 'rvb', title: '買房 vs 租房', desc: '比較買房與「租房＋投資頭期款」在數年後的淨資產差距。' },
+  { href: '/compound/', icon: '📈', key: 'compound', title: '複利滾存計算', desc: '本金加每月投入，逐年看見複利如何放大資產。' },
+  { href: '/dca-calculator/', icon: '🗓️', key: 'dca', title: '定期定額 / 存股', desc: '試算長期定期定額投入 ETF 或存股的本金與收益變化。' },
+  { href: '/inflation/', icon: '🛡️', key: 'inflation', title: '通膨購買力', desc: '你的存款在 10 年、20 年後還剩多少實質購買力？' },
+  { href: '/fire/', icon: '🔥', key: 'fire', title: 'FIRE 提早退休', desc: '用 4% 法則估算財務自由目標，比較不同報酬率下的退休年齡。' },
+  { href: '/portfolio-roi/', icon: '🧮', key: 'portfolio', title: '投資組合加權報酬', desc: '計算資產佔比與加權報酬率，看出閒置現金的拖累。' },
+  { href: '/income-tax/', icon: '🧾', key: 'tax', title: '所得稅試算', desc: '依 115 年度額度估算 2027 年報稅要繳多少，含租屋與勞退自提。' },
+  { href: '/exchange/', icon: '💱', key: 'exchange', title: '匯率換算', desc: '主要貨幣即時匯率換算，出國與跨國匯款前先算一下。' },
 ];
 
 const posts = (await getCollection('blog'))
@@ -36,14 +37,14 @@ const posts = (await getCollection('blog'))
                 <span data-i18n="home-hero-desc">免費、免註冊的理財試算工具。你輸入的數字只在自己的瀏覽器裡計算，不會上傳。</span>
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/mortgage" class="px-8 py-4 bg-white text-slate-900 rounded-xl font-bold hover:bg-slate-100 transition-colors"><span data-i18n="home-btn1">開始房貸試算</span></a>
-                <a href="/blog" class="px-8 py-4 bg-transparent border-2 border-slate-600 text-white rounded-xl font-bold hover:bg-slate-800 transition-colors"><span data-i18n="home-btn2">閱讀理財專欄</span></a>
+                <a href="/mortgage/" class="px-8 py-4 bg-white text-slate-900 rounded-xl font-bold hover:bg-slate-100 transition-colors"><span data-i18n="home-btn1">開始房貸試算</span></a>
+                <a href="/blog/" class="px-8 py-4 bg-transparent border-2 border-slate-600 text-white rounded-xl font-bold hover:bg-slate-800 transition-colors"><span data-i18n="home-btn2">閱讀理財專欄</span></a>
             </div>
         </section>
 
         <section>
             <h2 class="text-2xl md:text-3xl font-serif font-bold text-slate-900 mb-6 text-center"><span data-i18n="home-tools-title">所有試算工具</span></h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {tools.map((t) => (
                     <a href={t.href} class="group bg-white rounded-2xl p-6 border border-slate-100 shadow-md hover:shadow-lg hover:border-slate-300 transition-all flex flex-col">
                         <span class="text-3xl mb-3" aria-hidden="true">{t.icon}</span>
@@ -67,7 +68,7 @@ const posts = (await getCollection('blog'))
                     </li>
                 ))}
             </ul>
-            <a href="/blog" class="inline-block mt-4 text-emerald-700 font-bold hover:text-emerald-600"><span data-i18n="home-posts-more">看全部文章 →</span></a>
+            <a href="/blog/" class="inline-block mt-4 text-emerald-700 font-bold hover:text-emerald-600"><span data-i18n="home-posts-more">看全部文章 →</span></a>
         </section>
 
         <section class="grid md:grid-cols-3 gap-6 text-sm text-slate-600">
@@ -81,7 +82,7 @@ const posts = (await getCollection('blog'))
             </div>
             <div class="bg-white rounded-2xl p-6 border border-slate-100">
                 <h2 class="font-bold text-slate-900 mb-2 text-base"><span data-i18n="home-why3-title">工具，而不是推銷</span></h2>
-                <p><span data-i18n="home-why3-desc">本站內容僅供教育參考，不推薦特定金融商品。<a href="/about" class="underline">了解本站</a></span></p>
+                <p><span data-i18n="home-why3-desc">本站內容僅供教育參考，不推薦特定金融商品。<a href="/about/" class="underline">了解本站</a></span></p>
             </div>
         </section>
 

@@ -43,7 +43,7 @@ author: "老 K"
 
 新青安是機動利率，加上補貼逐年退場，未來的利率很可能比一開始高。建議至少用「目前利率 + 0.5%」和「目前利率 + 1%」各算一次，確認自己在比較差的情況下也付得起。
 
-你可以在本站的[房貸試算](/mortgage)選擇台灣模式，輸入貸款金額、利率、年限與寬限期，馬上看到月付金與還款明細。
+你可以在本站的[房貸試算](/mortgage/)選擇台灣模式，輸入貸款金額、利率、年限與寬限期，馬上看到月付金與還款明細。
 
 ## 寬限期要不要用？
 
@@ -76,5 +76,5 @@ author: "老 K"
 新青安讓很多人更早買得起房，但它降低的是「門檻」，不是「成本」。把寬限期後的月付金和利率上升的情境算清楚，才是安心成家的第一步。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/mortgage" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">用房貸試算算你的新青安</a>
+    <a href="/mortgage/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">用房貸試算算你的新青安</a>
 </div>

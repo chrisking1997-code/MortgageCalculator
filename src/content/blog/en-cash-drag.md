@@ -60,17 +60,17 @@ What deserves a second look is **idle cash beyond these needs that has no plan**
 
 **Step 2: Give each one a reasonable expected return.** Use the actual rate for deposits; for stocks and ETFs use a conservative long-term assumption, not last year's gain.
 
-**Step 3: Look at your overall weighted return and cash share.** Our [portfolio weighted return tool](/portfolio-roi) calculates each asset's share and the weighted return, and flags it when cash is more than 30% of the total. Everything is calculated in your browser and never uploaded.
+**Step 3: Look at your overall weighted return and cash share.** Our [portfolio weighted return tool](/portfolio-roi/) calculates each asset's share and the weighted return, and flags it when cash is more than 30% of the total. Everything is calculated in your browser and never uploaded.
 
 Then ask yourself three questions:
 
 1. After setting aside the emergency fund and short-term money, how much cash has no clear purpose?
-2. Is your overall weighted return above your expected long-term inflation rate? (Our [inflation calculator](/inflation) shows the gap.)
+2. Is your overall weighted return above your expected long-term inflation rate? (Our [inflation calculator](/inflation/) shows the gap.)
 3. If you adjust, how much volatility can you accept?
 
 ## Things to watch when you adjust
 
-- **Move gradually.** If you have a lot of idle cash, invest it over several months to reduce the worry of buying at a peak. Try our [DCA calculator](/dca-calculator) to compare approaches.
+- **Move gradually.** If you have a lot of idle cash, invest it over several months to reduce the worry of buying at a peak. Try our [DCA calculator](/dca-calculator/) to compare approaches.
 - **Higher returns usually mean bigger swings.** Raising your overall return also raises the chance of short-term losses, so make sure you can live with them.
 - **Diversify rather than concentrate.** The cure for cash drag is not putting everything into one investment, but building an allocation that fits your goals.
 

@@ -66,8 +66,8 @@ author: "老 K"
 **寬限期內可以提前還款嗎？**
 通常可以，寬限期內還本金也會減少之後的利息。想了解寬限期的影響，可以看〈[寬限期是毒藥還是解藥](/blog/grace-period-arbitrage/)〉。
 
-提前還款沒有標準答案，但只要把「省下多少利息」和「失去多少彈性」都算清楚，就能做出適合自己的選擇。可以先用[房貸試算](/mortgage)算出目前的還款狀況，再用[複利計算機](/compound)試算把同一筆錢拿去投資的情境。
+提前還款沒有標準答案，但只要把「省下多少利息」和「失去多少彈性」都算清楚，就能做出適合自己的選擇。可以先用[房貸試算](/mortgage/)算出目前的還款狀況，再用[複利計算機](/compound/)試算把同一筆錢拿去投資的情境。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/mortgage" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的房貸</a>
+    <a href="/mortgage/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的房貸</a>
 </div>
