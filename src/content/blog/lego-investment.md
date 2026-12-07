@@ -51,7 +51,7 @@ pubDate: 2026-06-01
 | 12% | 約 17,623 元 | 約 14,980 元 | 小贏 |
 | 15% | 約 20,114 元 | 約 17,097 元 | 明顯勝出 |
 
-你可以用[定期定額試算](/dca-calculator)或[複利計算機](/compound)，換成自己的金額與假設試算看看。
+你可以用[定期定額試算](/dca-calculator/)或[複利計算機](/compound/)，換成自己的金額與假設試算看看。
 
 ## 那為什麼還是有人說樂高跑贏大盤？
 
@@ -73,5 +73,5 @@ pubDate: 2026-06-01
 另類投資很好玩，也能讓資產多一點不同的面向，但它不該是你資產配置的主力。對多數人來說，樂高最大的價值，還是它帶給你的快樂——把它當成「有機會保值的嗜好」，會比當成「打敗大盤的投資」健康得多。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/dca-calculator" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試試定期定額與投資比較</a>
+    <a href="/dca-calculator/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試試定期定額與投資比較</a>
 </div>

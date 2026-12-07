@@ -26,22 +26,25 @@ const getActiveClass = (path: string) => {
                     <a href="/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/')}`} data-i18n="nav-home">首頁</a>
                 </li>
                 <li>
-                    <a href="/exchange" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/exchange')}`} data-i18n="nav-exchange">匯率換算</a>
+                    <a href="/exchange/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/exchange')}`} data-i18n="nav-exchange">匯率換算</a>
                 </li>
                 <li>
-                    <a href="/mortgage" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/mortgage')}`} data-i18n="nav-mortgage">多國房貸試算中心</a>
+                    <a href="/mortgage/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/mortgage')}`} data-i18n="nav-mortgage">多國房貸試算中心</a>
                 </li>
                 <li>
-                    <a href="/compound" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/compound')}`} data-i18n="nav-compound">複利滾存計算器</a>
+                    <a href="/compound/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/compound')}`} data-i18n="nav-compound">複利滾存計算器</a>
                 </li>
                 <li>
-                    <a href="/dca-calculator" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/dca-calculator')}`} data-i18n="nav-dca">定期定額 / 存股複利試算</a>
+                    <a href="/dca-calculator/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/dca-calculator')}`} data-i18n="nav-dca">定期定額 / 存股複利試算</a>
                 </li>
                 <li>
-                    <a href="/rent-vs-buy" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/rent-vs-buy')}`} data-i18n="nav-rvb">買房 vs 租房決策試算</a>
+                    <a href="/rent-vs-buy/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/rent-vs-buy')}`} data-i18n="nav-rvb">買房 vs 租房決策試算</a>
                 </li>
                 <li>
-                    <a href="/inflation" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/inflation')}`} data-i18n="nav-inflation">通膨與購買力試算</a>
+                    <a href="/inflation/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/inflation')}`} data-i18n="nav-inflation">通膨與購買力試算</a>
+                </li>
+                <li>
+                    <a href="/income-tax/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/income-tax')}`} data-i18n="nav-tax">所得稅試算</a>
                 </li>
             </ul>
         </div>
@@ -50,10 +53,10 @@ const getActiveClass = (path: string) => {
             <h3 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-3" data-i18n="nav-group-diag">深度財務診斷</h3>
             <ul class="space-y-2">
                 <li>
-                    <a href="/fire" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/fire')}`} data-i18n="nav-fire">FIRE 提早退休試算</a>
+                    <a href="/fire/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/fire')}`} data-i18n="nav-fire">FIRE 提早退休試算</a>
                 </li>
                 <li>
-                    <a href="/portfolio-roi" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/portfolio-roi')}`} data-i18n="nav-portfolio">投資組合 X-Ray</a>
+                    <a href="/portfolio-roi/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/portfolio-roi')}`} data-i18n="nav-portfolio">投資組合 X-Ray</a>
                 </li>
             </ul>
         </div>
@@ -62,19 +65,19 @@ const getActiveClass = (path: string) => {
             <h3 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-3" data-i18n="nav-group-services">顧問與服務</h3>
             <ul class="space-y-2">
                 <li>
-                    <a href="/blog" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/blog')}`} data-i18n="nav-guide">理財專欄</a>
+                    <a href="/blog/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/blog')}`} data-i18n="nav-guide">理財專欄</a>
                 </li>
                 <li>
-                    <a href="/coaching" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/coaching')}`} data-i18n="nav-coaching">一對一教練服務</a>
+                    <a href="/coaching/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/coaching')}`} data-i18n="nav-coaching">一對一教練服務</a>
                 </li>
                 <li>
-                    <a href="/consulting" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/consulting')}`} data-i18n="nav-consulting">一對一規劃討論</a>
+                    <a href="/consulting/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/consulting')}`} data-i18n="nav-consulting">一對一規劃討論</a>
                 </li>
                 <li>
-                    <a href="/contact" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/contact')}`} data-i18n="nav-contact">聯絡我們</a>
+                    <a href="/contact/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/contact')}`} data-i18n="nav-contact">聯絡我們</a>
                 </li>
                 <li>
-                    <a href="/about" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/about')}`} data-i18n="nav-about">關於本站</a>
+                    <a href="/about/" class={`block px-4 py-2 rounded-md text-slate-500 hover:bg-slate-50 hover:text-slate-900 transition-colors ${getActiveClass('/about')}`} data-i18n="nav-about">關於本站</a>
                 </li>
             </ul>
         </div>

@@ -72,12 +72,12 @@ author: "老 K"
 
 （實際收益會依基金績效與保證收益而變動，此處只是用固定報酬率示意。）
 
-你可以用[複利計算機](/compound)輸入自己的提撥金額與年限試算，再搭配[FIRE 試算](/fire)看看退休目標還差多少。
+你可以用[複利計算機](/compound/)輸入自己的提撥金額與年限試算，再搭配[FIRE 試算](/fire/)看看退休目標還差多少。
 
 ## 結論
 
 勞退自提的價值，主要來自**節稅**和**保證收益**，代價是**60 歲前無法動用**。稅率級距較高、又想穩健準備退休金的人，很值得考慮；如果你還在累積人生的第一桶金、或近期有大額資金需求，保留彈性可能更重要。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/fire" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的退休目標</a>
+    <a href="/fire/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的退休目標</a>
 </div>

@@ -79,7 +79,7 @@ author: "老 K"
 可以這樣分配：
 - **緊急預備金：** 放活存或可隨時解約的定存。
 - **1～3 年內要用的錢**（頭期款、學費）：放在低風險的地方。
-- **3 年以上不會用到的錢：** 依自己的風險承受度做長期投資，例如[定期定額](/dca-calculator)。
+- **3 年以上不會用到的錢：** 依自己的風險承受度做長期投資，例如[定期定額](/dca-calculator/)。
 
 ## 常見問題
 
@@ -95,5 +95,5 @@ author: "老 K"
 緊急預備金是理財計畫的地基。地基穩了，你才能放心地投資、承擔適當的風險，不會因為一次意外就讓整個計畫倒下。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/portfolio-roi" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">檢查你的資產配置</a>
+    <a href="/portfolio-roi/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">檢查你的資產配置</a>
 </div>

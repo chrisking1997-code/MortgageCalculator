@@ -63,10 +63,10 @@ author: "老 K"
 
 ## 檢查你目前的配置
 
-你可以用本站的[投資組合加權報酬率工具](/portfolio-roi)，把股票、債券、現金、房地產等資產輸入進去，看看各類資產的實際佔比和整體預期報酬。很多人算完才發現，自己以為「很積極」的配置，其實有一大半是閒置現金，可以參考〈[現金拖累](/blog/cash-drag/)〉這篇文章。
+你可以用本站的[投資組合加權報酬率工具](/portfolio-roi/)，把股票、債券、現金、房地產等資產輸入進去，看看各類資產的實際佔比和整體預期報酬。很多人算完才發現，自己以為「很積極」的配置，其實有一大半是閒置現金，可以參考〈[現金拖累](/blog/cash-drag/)〉這篇文章。
 
 資產配置沒有完美答案，但有一個原則幾乎適用所有人：**先決定比例，再挑標的；先想清楚能承受多少下跌，再想能賺多少。**
 
 <div class="not-prose mt-10 text-center">
-    <a href="/portfolio-roi" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">檢查你的資產配置</a>
+    <a href="/portfolio-roi/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">檢查你的資產配置</a>
 </div>

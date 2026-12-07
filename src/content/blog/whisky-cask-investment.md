@@ -58,7 +58,7 @@ pubDate: 2026-07-01
 
 在簽約匯款前，我把幾個參數放進自己的試算模型裡跑過一輪：
 
-- 這筆資金鎖定 10 年的**機會成本**：如果同樣的錢放在市值型 ETF，10 年後大約會是多少？（可以用[複利計算機](/compound)試算）
+- 這筆資金鎖定 10 年的**機會成本**：如果同樣的錢放在市值型 ETF，10 年後大約會是多少？（可以用[複利計算機](/compound/)試算）
 - 每年的**倉儲、保險費用**與**酒液揮發**造成的耗損。
 
 把這些都扣掉之後，原桶的增值必須明顯高於 ETF 的機會成本，這筆投資才有意義。全部算過一輪、確認淨現值合理，我才下手。
@@ -83,5 +83,5 @@ pubDate: 2026-07-01
 投資最怕的就是憑感覺瞎買。如果你也對這類長年期的另類投資有興趣，可以先用試算工具，把機會成本和自己目前的資產配置算清楚。我另外也寫了一篇〈[威士忌投資的流動性陷阱](/blog/whisky-investment-liquidity-trap/)〉，專門談出場成本的問題。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/portfolio-roi" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">檢視你的資產配置</a>
+    <a href="/portfolio-roi/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">檢視你的資產配置</a>
 </div>

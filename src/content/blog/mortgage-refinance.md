@@ -55,7 +55,7 @@ author: "老 K"
 
 ## 轉貸前的步驟
 
-1. 用[房貸試算](/mortgage)算出目前條件與新條件的月付金差距。
+1. 用[房貸試算](/mortgage/)算出目前條件與新條件的月付金差距。
 2. 向原銀行確認提前清償違約金與剩餘綁約期。
 3. 向至少 2～3 家銀行索取完整的利率條件與費用明細。
 4. 計算轉貸總成本與回本期，確認你會持有房子超過回本期。
@@ -64,5 +64,5 @@ author: "老 K"
 利率低一點，不等於一定要轉。把總成本、回本期、未來的持有計畫都算清楚，才知道轉貸是不是真的幫你省錢。如果你考慮的是「提前還款」而不是轉貸，可以參考〈[提前還房貸划算嗎](/blog/prepay-mortgage/)〉。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/mortgage" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算轉貸前後的月付金</a>
+    <a href="/mortgage/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算轉貸前後的月付金</a>
 </div>

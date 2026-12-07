@@ -46,7 +46,7 @@ Suppose you buy a bottle for NT$50,000 and five years later its "market price" i
 
 But if 15% in fees is deducted when you sell, you actually receive about **NT$59,500**: a 19% gain over five years, or about 3.5% a year. After five years of storage costs, that may be similar to a deposit or a bond, with far more risk.
 
-The same NT$50,000 invested at 7% a year would be about NT$70,000 after five years. Model your own scenarios with our [compound interest calculator](/compound).
+The same NT$50,000 invested at 7% a year would be about NT$70,000 after five years. Model your own scenarios with our [compound interest calculator](/compound/).
 
 ## Where whisky reasonably fits in a portfolio
 
@@ -68,6 +68,6 @@ The main feature of physical alternative assets like whisky is their **relativel
 4. Can I accept opaque pricing, and possibly not being able to sell for years?
 5. Without any whisky, is my current allocation already enough to cope with inflation?
 
-Ignore get-rich stories and go back to the numbers. Use our [inflation calculator](/inflation) to see how much your cash will shrink, then check your allocation with the [portfolio tool](/portfolio-roi). If your existing stocks and bonds already cover inflation, there is no need to buy whisky just because others are.
+Ignore get-rich stories and go back to the numbers. Use our [inflation calculator](/inflation/) to see how much your cash will shrink, then check your allocation with the [portfolio tool](/portfolio-roi/). If your existing stocks and bonds already cover inflation, there is no need to buy whisky just because others are.
 
 **A final warning:** many whisky and cask schemes are marketed with "guaranteed returns" or "can't lose" promises. Treat any physical-asset investment that guarantees high returns as a red flag, and verify ownership documents and storage location carefully before deciding.

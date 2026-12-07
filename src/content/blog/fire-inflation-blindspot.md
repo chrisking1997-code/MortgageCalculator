@@ -55,7 +55,7 @@ language: "zh-tw"
 
 ## 兩種把通膨放進計畫的方法
 
-**方法一：把目標金額換算成「未來的金額」。** 就像上面的表格，先估算退休那一年的開銷，再乘以 25。你可以用[通膨購買力計算機](/inflation)，看看今天的金額在 15 年後的變化。
+**方法一：把目標金額換算成「未來的金額」。** 就像上面的表格，先估算退休那一年的開銷，再乘以 25。你可以用[通膨購買力計算機](/inflation/)，看看今天的金額在 15 年後的變化。
 
 **方法二：用「實質報酬率」來試算。** 目標維持用今天的開銷計算（2,400 萬），但把投資報酬率扣掉通膨。例如名目報酬 7%、通膨 2.5%，實質報酬大約是 4.4%。用這個報酬率去試算，結果就會是以「今天的購買力」表示。
 
@@ -72,12 +72,12 @@ language: "zh-tw"
 
 在啟動任何退休計畫前：
 
-1. 用[通膨購買力計算機](/inflation)，算出你現在的開銷在退休那年會變成多少。
-2. 用[FIRE 提早退休試算](/fire)，輸入收入、開銷與目前資產，並用「實質報酬率」來設定方案，看看真正需要多少年。
-3. 用[複利計算機](/compound)驗證每月投入是否足夠。
+1. 用[通膨購買力計算機](/inflation/)，算出你現在的開銷在退休那年會變成多少。
+2. 用[FIRE 提早退休試算](/fire/)，輸入收入、開銷與目前資產，並用「實質報酬率」來設定方案，看看真正需要多少年。
+3. 用[複利計算機](/compound/)驗證每月投入是否足夠。
 
 你的資產增速，必須長期跑贏通膨，財務自由才不會只是帳面上的數字。數字很殘酷，但只有面對真實的數字，才能做出適合自己的規劃。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/fire" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的 FIRE 目標</a>
+    <a href="/fire/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的 FIRE 目標</a>
 </div>

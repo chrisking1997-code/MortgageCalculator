@@ -64,10 +64,10 @@ author: "老 K"
 
 ## 最後：用數字看見年終的長期價值
 
-如果你每年都把年終的一部分（例如 4 萬元）投入長期投資，持續 20 年，會累積到多少？可以用[複利計算機](/compound)試算看看（每年投入、年複利）。
+如果你每年都把年終的一部分（例如 4 萬元）投入長期投資，持續 20 年，會累積到多少？可以用[複利計算機](/compound/)試算看看（每年投入、年複利）。
 
 年終獎金不只是一筆獎勵，也是每年一次調整財務體質的機會。先分配、再花費，明年的你會感謝現在的決定。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/compound" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算年終投資的長期成長</a>
+    <a href="/compound/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算年終投資的長期成長</a>
 </div>

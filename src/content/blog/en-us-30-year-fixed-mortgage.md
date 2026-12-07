@@ -32,7 +32,7 @@ On the 30-year loan above, paying an extra **$300 a month** toward principal:
 
 At higher rates, every extra dollar of principal saves more interest, which is why extra payments become more attractive when rates are above 7%. Before overpaying, check that you have an emergency fund, no higher-interest debt, and no prepayment penalty on your loan.
 
-You can run your own numbers in the US mode of our [mortgage calculator](/mortgage), which includes an extra monthly payment field.
+You can run your own numbers in the US mode of our [mortgage calculator](/mortgage/), which includes an extra monthly payment field.
 
 ## Refinancing later
 

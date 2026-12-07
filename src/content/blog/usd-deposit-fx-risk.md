@@ -64,8 +64,8 @@ author: "老 K"
 
 美國升息讓美元定存看起來很有吸引力，但它的本質是**「利差 + 匯率風險」**。如果你未來確實會用到美元，美元定存是很合理的選擇；如果只是為了多賺利息、最後一定要換回台幣，就要先接受匯率可能把利息吃掉、甚至虧損的可能。
 
-想快速換算不同匯率下的金額，可以使用本站的[匯率換算](/exchange)工具。
+想快速換算不同匯率下的金額，可以使用本站的[匯率換算](/exchange/)工具。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/exchange" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">使用匯率換算</a>
+    <a href="/exchange/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">使用匯率換算</a>
 </div>

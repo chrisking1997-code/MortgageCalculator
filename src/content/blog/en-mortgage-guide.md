@@ -55,7 +55,7 @@ For the same NT$10 million over 30 years:
 - At 2.2%: about **NT$37,970** a month
 - At 3.2%: about **NT$43,247** a month
 
-A 1 percentage point rise adds about NT$5,300 a month, more than NT$60,000 a year. In our [mortgage calculator](/mortgage), add 1 to 2 points to the rate and check you still have room in the worst case.
+A 1 percentage point rise adds about NT$5,300 a month, more than NT$60,000 a year. In our [mortgage calculator](/mortgage/), add 1 to 2 points to the rate and check you still have room in the worst case.
 
 ## 5. The US: fixed rates and extra payments
 
@@ -75,10 +75,10 @@ UK mortgages commonly come with two- or five-year fixed introductory rates. When
 
 ## 7. A checklist before you apply
 
-1. Calculate the monthly payment and total interest with our [mortgage calculator](/mortgage), and stress-test a rate rise.
+1. Calculate the monthly payment and total interest with our [mortgage calculator](/mortgage/), and stress-test a rate rise.
 2. Check the payment as a share of household income, and that your emergency fund is sufficient.
 3. Compare at least three lenders on rate, fees, tie-in period and early repayment terms.
 4. Be clear about what a grace period is for, and what the payment will be afterwards.
-5. If you are still deciding between buying and renting, compare long-term net worth with our [rent vs buy calculator](/rent-vs-buy).
+5. If you are still deciding between buying and renting, compare long-term net worth with our [rent vs buy calculator](/rent-vs-buy/).
 
 A mortgage is the largest debt most people ever take on. An afternoon spent running the numbers can save tens or even hundreds of thousands in interest. Compare several lenders before applying, and for personal investment or tax decisions, consult a licensed professional.

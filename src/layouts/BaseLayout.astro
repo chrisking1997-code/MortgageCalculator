@@ -66,7 +66,7 @@ const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <script defer src="/_vercel/insights/script.js"></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6136031692984392" crossorigin="anonymous"></script>
     {ldList.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
@@ -106,6 +106,7 @@ const globalI18n = {
         'nav-coaching': '一對一教練服務',
         'nav-contact': '聯絡我們',
         'nav-about': '關於本站',
+        'nav-tax': '所得稅試算',
         'nav-consulting': '一對一規劃討論',
         'blog-back': '返回專欄列表',
         'blog-date': '發布日期：',
@@ -130,6 +131,8 @@ const globalI18n = {
         "home-tool-portfolio-desc": "計算資產佔比與加權報酬率，看出閒置現金的拖累。",
         "home-tool-exchange-title": "匯率換算",
         "home-tool-exchange-desc": "主要貨幣即時匯率換算，出國與跨國匯款前先算一下。",
+        "home-tool-tax-title": "所得稅試算",
+        "home-tool-tax-desc": "依 115 年度額度估算 2027 年報稅要繳多少，含租屋與勞退自提。",
         "home-posts-title": "最新文章",
         "home-posts-more": "看全部文章 →",
         "home-why1-title": "計算在你的裝置上完成",
@@ -170,6 +173,7 @@ const globalI18n = {
         'nav-coaching': '1-on-1 Coaching',
         'nav-contact': 'Contact',
         'nav-about': 'About',
+        'nav-tax': 'Income Tax Calculator',
         'nav-consulting': '1-on-1 Planning Session',
         'blog-back': 'Back to Blog List',
         'blog-date': 'Published: ',
@@ -194,6 +198,8 @@ const globalI18n = {
         "home-tool-portfolio-desc": "Calculate allocation and weighted return, and spot cash drag.",
         "home-tool-exchange-title": "Currency Converter",
         "home-tool-exchange-desc": "Convert between major currencies with live reference rates.",
+        "home-tool-tax-title": "Taiwan Income Tax",
+        "home-tool-tax-desc": "Estimate tax for the 2026 income year (filed May 2027), including rent and pension deductions.",
         "home-posts-title": "Latest articles",
         "home-posts-more": "All articles →",
         "home-why1-title": "Calculated on your device",

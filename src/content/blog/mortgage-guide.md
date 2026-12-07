@@ -52,7 +52,7 @@ pubDate: 2026-04-15
 - 利率 2.2%：每月約 **37,970 元**
 - 利率 3.2%：每月約 **43,247 元**
 
-利率只上升 1 個百分點，每月就多了約 5,300 元，一年多出超過 6 萬元。建議在[房貸試算](/mortgage)中把利率加 1～2 個百分點再算一次，確認在最壞情況下仍然有餘裕。
+利率只上升 1 個百分點，每月就多了約 5,300 元，一年多出超過 6 萬元。建議在[房貸試算](/mortgage/)中把利率加 1～2 個百分點再算一次，確認在最壞情況下仍然有餘裕。
 
 ## 五、美國：固定利率與提前還款
 
@@ -72,16 +72,16 @@ pubDate: 2026-04-15
 
 ## 七、申貸前的檢查清單
 
-1. 用[房貸試算](/mortgage)算出月付金與總利息，並做利率上升的壓力測試。
+1. 用[房貸試算](/mortgage/)算出月付金與總利息，並做利率上升的壓力測試。
 2. 確認月付金佔家庭收入的比例，以及緊急預備金是否足夠。
 3. 比較至少 3 家銀行的利率、手續費、綁約期與提前還款條件。
 4. 想清楚寬限期的用途，以及寬限期後的月付金。
-5. 如果還在猶豫要買還是租，可以用[買房 vs 租房試算](/rent-vs-buy)比較長期的淨資產差異。
+5. 如果還在猶豫要買還是租，可以用[買房 vs 租房試算](/rent-vs-buy/)比較長期的淨資產差異。
 
 房貸是多數人一生中最大的一筆負債。花一個下午把數字算清楚，可能就能省下幾十萬、甚至上百萬元的利息。實際申貸前，也建議多比較幾家銀行的條件；涉及個人化的投資或稅務決定時，請諮詢具合法執照的專業人士。
 
 <div class="not-prose mt-8 text-center">
-    <a href="/mortgage" class="inline-block bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-lg shadow-md transition-colors text-lg">
+    <a href="/mortgage/" class="inline-block bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-lg shadow-md transition-colors text-lg">
         開始房貸試算
     </a>
 </div>

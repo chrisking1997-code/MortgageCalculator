@@ -62,10 +62,10 @@ author: "老 K"
 
 - 以上試算假設利率固定，台灣多數房貸是機動利率，實際月付金會隨升降息調整。
 - 無論選哪一種，都建議以「利率上升 1%」再算一次，確認自己付得起。
-- 想試算自己的條件，可以使用本站的[房貸試算](/mortgage)，它採用的是本息平均攤還，並會列出每期的本金與利息明細。
+- 想試算自己的條件，可以使用本站的[房貸試算](/mortgage/)，它採用的是本息平均攤還，並會列出每期的本金與利息明細。
 
 還款方式沒有絕對的好壞，關鍵是選一個你能長期穩定執行、又不會讓生活被房貸綁住的方式。
 
 <div class="not-prose mt-10 text-center">
-    <a href="/mortgage" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的房貸月付金</a>
+    <a href="/mortgage/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-md border border-slate-800">試算你的房貸月付金</a>
 </div>

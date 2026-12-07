@@ -49,7 +49,7 @@ Use it in reverse to estimate how long it takes inflation to halve purchasing po
 - 2% inflation: about 36 years
 - 3% inflation: about 24 years
 
-If you are 35 today and inflation runs at 3%, by 59 your NT$1 million will buy only about half as much. See year-by-year figures in our [inflation calculator](/inflation).
+If you are 35 today and inflation runs at 3%, by 59 your NT$1 million will buy only about half as much. See year-by-year figures in our [inflation calculator](/inflation/).
 
 ## 5. Real return: the speed at which you actually get richer
 
@@ -74,10 +74,10 @@ To find out how long a lump sum plus monthly contributions takes to reach a targ
 - Monthly contribution: NT$10,000
 - Assumed annual return: 7%
 
-It takes about **21 years** to reach NT$10 million. Enter your own figures in our [compound interest calculator](/compound) for a year-by-year breakdown, or use the [DCA calculator](/dca-calculator) to see how much comes from contributions versus growth.
+It takes about **21 years** to reach NT$10 million. Enter your own figures in our [compound interest calculator](/compound/) for a year-by-year breakdown, or use the [DCA calculator](/dca-calculator/) to see how much comes from contributions versus growth.
 
 ## Conclusion
 
 The real value of the Rule of 72 is not precision, but showing you **how large the gap between returns really is**: 2% and 7% sound only five points apart, yet the doubling times differ by more than three times.
 
-Knowing the formula is easy; staying disciplined through volatile markets is the hard part. Start by checking your overall expected return with our [portfolio tool](/portfolio-roi), then use the [inflation calculator](/inflation) to see whether it beats inflation.
+Knowing the formula is easy; staying disciplined through volatile markets is the hard part. Start by checking your overall expected return with our [portfolio tool](/portfolio-roi/), then use the [inflation calculator](/inflation/) to see whether it beats inflation.

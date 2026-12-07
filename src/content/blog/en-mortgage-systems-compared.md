@@ -6,7 +6,7 @@ author: "K"
 language: "en"
 ---
 
-Our [mortgage calculator](/mortgage) supports three countries because their mortgage systems are built on genuinely different ideas. Understanding the differences helps whether you are buying abroad, comparing offers, or simply reading the news about interest rates.
+Our [mortgage calculator](/mortgage/) supports three countries because their mortgage systems are built on genuinely different ideas. Understanding the differences helps whether you are buying abroad, comparing offers, or simply reading the news about interest rates.
 
 ## The short version
 
@@ -50,6 +50,6 @@ The risk: payments can jump every few years, depending on where rates are when t
 - **US:** long fixed rates give certainty, but the initial rate matters enormously over 30 years.
 - **UK:** always know when your deal ends, and plan the next one months in advance.
 
-Whichever system you are in, the same habits help: keep an emergency fund, keep your payment comfortably within your income, and run the numbers before you sign. Try all three modes in our [mortgage calculator](/mortgage).
+Whichever system you are in, the same habits help: keep an emergency fund, keep your payment comfortably within your income, and run the numbers before you sign. Try all three modes in our [mortgage calculator](/mortgage/).
 
 This article is general information, not mortgage advice.

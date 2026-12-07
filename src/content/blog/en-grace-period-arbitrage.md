@@ -29,7 +29,7 @@ The grace period frees up about **NT$30,000 a month** for the first five years. 
 1. **From year six, the payment is about NT$8,100 higher than without a grace period**, because none of the NT$15 million principal has been repaid and it must now be cleared in 25 years.
 2. **Total interest rises by about NT$640,000**, because the principal is repaid later.
 
-Try your own figures in our [mortgage calculator](/mortgage) to see the payment before and after the grace period.
+Try your own figures in our [mortgage calculator](/mortgage/) to see the payment before and after the grace period.
 
 ## The spread trade: what if you invest the savings?
 
@@ -81,4 +81,4 @@ The grace period itself is neutral. Discipline decides the outcome.
 
 A grace period loosens cash flow in the early years, but it is not free: you pay more interest and face a higher payment later. Investing the savings can come out slightly ahead when returns stay above the mortgage rate, but you take on market risk to get there.
 
-Before deciding, calculate the post-grace payment with our [mortgage calculator](/mortgage), model several investment returns with the [compound interest calculator](/compound), and look at both the good and the bad scenarios.
+Before deciding, calculate the post-grace payment with our [mortgage calculator](/mortgage/), model several investment returns with the [compound interest calculator](/compound/), and look at both the good and the bad scenarios.

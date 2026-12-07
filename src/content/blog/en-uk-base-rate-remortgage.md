@@ -37,7 +37,7 @@ When the fix ends you have three broad outcomes:
 
 The rates above are illustrative. The point is the gap: **rolling onto the SVR can cost hundreds of pounds a month more** than arranging a new deal in time.
 
-You can model your own numbers with the UK mode of our [mortgage calculator](/mortgage), which handles an intro rate followed by an SVR.
+You can model your own numbers with the UK mode of our [mortgage calculator](/mortgage/), which handles an intro rate followed by an SVR.
 
 ## A checklist if your deal ends in the next six months
 

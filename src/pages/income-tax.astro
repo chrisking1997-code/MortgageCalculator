@@ -1,0 +1,180 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ToolGuide from '../components/ToolGuide.astro';
+import { TAX_YEAR_115 } from '../lib/incomeTax';
+
+const description =
+  '2027 年 5 月報稅（115 年度所得）綜合所得稅試算：輸入薪資、扶養人數、租屋與勞退自提，估算應繳稅額、適用稅率與有效稅率。依財政部公告的 115 年度免稅額、扣除額與課稅級距計算。';
+
+const fmt = (n: number) => n.toLocaleString('zh-TW');
+const faqs = [
+  { q: '這個試算和實際報稅結果會一樣嗎？', a: '不一定。本工具是簡化試算，沒有計入基本生活費差額、幼兒學前與長期照顧特別扣除額、股利所得的計稅方式、夫妻分開計稅比較等項目。實際稅額請以財政部報稅系統的試算結果為準。' },
+  { q: '單身年收多少不用繳所得稅？', a: '單身、只有薪資收入、採標準扣除額時，年收入在 46.4 萬元以下（免稅額 10.1 萬 + 標準扣除額 13.6 萬 + 薪資特別扣除額 22.7 萬）不用繳稅；符合條件的租屋族再加上房屋租金支出特別扣除額，最高可到 64.4 萬元。' },
+  { q: '房租扣除額有什麼限制？', a: '每一申報戶上限 18 萬元，必須是在境內租屋自住、且全家都沒有自有房屋，並保留租約與付款證明。適用稅率在 20% 以上的家庭不得適用，本工具會自動判斷並提示。' },
+  { q: '勞退自提為什麼可以節稅？', a: '在每月工資 6% 範圍內自願提繳的勞退金額，可以從當年度的薪資所得中扣除，等於這部分薪水當年不用課稅。適用稅率越高，節稅效果越明顯。' },
+  { q: '列舉扣除額要填什麼？', a: '包括保險費（每人上限 2.4 萬元，健保費不受限）、醫藥及生育費、捐贈、災害損失、自用住宅購屋借款利息（上限 30 萬元，且要減除儲蓄投資特別扣除額）等。加總後高於標準扣除額才划算，本工具會自動取較高者。' },
+];
+---
+
+<BaseLayout
+    title="所得稅試算 2027｜115 年度綜所稅計算機（免稅額、扣除額、級距） | SmartUtilBox"
+    description={description}
+    currentPath="/income-tax"
+    headerTitle="所得稅試算"
+    jsonLd={{ "@context": "https://schema.org", "@type": "WebApplication", "name": "115 年度綜合所得稅試算", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" }, "description": description }}
+>
+  <div class="max-w-5xl mx-auto px-2 sm:px-4 py-6">
+    <h1 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900 mb-2">所得稅試算（115 年度，2027 年 5 月申報）</h1>
+    <p class="text-slate-500 mb-6">輸入你的年收入與家庭狀況，估算 2027 年要繳多少綜合所得稅。所有計算都在你的瀏覽器中完成。</p>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <form id="tax-form" class="lg:col-span-5 bg-white rounded-2xl shadow-md border border-slate-100 p-5 space-y-4" onsubmit="return false">
+        <fieldset>
+          <legend class="text-sm font-medium text-slate-800 mb-2">申報身分</legend>
+          <div class="flex gap-4 text-sm">
+            <label class="flex items-center gap-2"><input type="radio" name="married" value="0" checked /> 單身</label>
+            <label class="flex items-center gap-2"><input type="radio" name="married" value="1" /> 已婚（夫妻合併申報）</label>
+          </div>
+        </fieldset>
+
+        <label class="block text-sm font-medium text-slate-800">本人全年薪資（元）
+          <input id="salary" inputmode="numeric" data-money value="800,000" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+        </label>
+        <label id="spouse-row" class="hidden text-sm font-medium text-slate-800">配偶全年薪資（元）
+          <input id="spouseSalary" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+        </label>
+        <label class="block text-sm font-medium text-slate-800">其他所得（利息、租金收入等，元）
+          <input id="otherIncome" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+        </label>
+        <label class="block text-sm font-medium text-slate-800">全年勞退自提金額（元）
+          <input id="pensionSelf" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <span class="text-xs text-slate-400">每月工資 6% 範圍內，可從薪資所得中扣除</span>
+        </label>
+
+        <div class="grid grid-cols-2 gap-3">
+          <label class="block text-sm font-medium text-slate-800">受扶養人數（未滿 70 歲）
+            <input id="dependants" type="number" min="0" max="20" value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          </label>
+          <label class="block text-sm font-medium text-slate-800">其中／另有 70 歲以上人數
+            <input id="seniors" type="number" min="0" max="20" value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          </label>
+        </div>
+        <p class="text-xs text-slate-400 -mt-2">70 歲以上的人（含本人、配偶或受扶養親屬）適用較高的免稅額，填在右邊即可，不要重複計入左邊。</p>
+
+        <label class="block text-sm font-medium text-slate-800">全年房租支出（租屋自住、全家無自有房屋，元）
+          <input id="rentPaid" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+        </label>
+        <label class="block text-sm font-medium text-slate-800">列舉扣除額合計（不列舉填 0，元）
+          <input id="itemised" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <span class="text-xs text-slate-400">保險費、醫藥費、捐贈、房貸利息等；低於標準扣除額時自動改用標準扣除額</span>
+        </label>
+      </form>
+
+      <section class="lg:col-span-7 space-y-4" aria-live="polite">
+        <div class="bg-slate-900 text-white rounded-2xl p-6">
+          <p class="text-slate-300 text-sm">預估應繳稅額</p>
+          <p id="r-tax" class="text-4xl font-bold mt-1">—</p>
+          <p class="text-slate-300 text-sm mt-3">適用稅率 <span id="r-rate" class="font-semibold text-white">—</span>　有效稅率 <span id="r-eff" class="font-semibold text-white">—</span></p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md border border-slate-100 p-5">
+          <h2 class="font-bold text-slate-900 mb-3">計算明細</h2>
+          <dl class="text-sm divide-y divide-slate-100">
+            <div class="flex justify-between py-2"><dt>所得總額</dt><dd id="r-gross">—</dd></div>
+            <div class="flex justify-between py-2"><dt>減：免稅額</dt><dd id="r-ex">—</dd></div>
+            <div class="flex justify-between py-2"><dt id="r-gd-label">減：標準扣除額</dt><dd id="r-gd">—</dd></div>
+            <div class="flex justify-between py-2"><dt>減：薪資所得特別扣除額</dt><dd id="r-sal">—</dd></div>
+            <div class="flex justify-between py-2"><dt>減：房屋租金支出特別扣除額</dt><dd id="r-rent">—</dd></div>
+            <div class="flex justify-between py-2 font-semibold"><dt>綜合所得淨額</dt><dd id="r-net">—</dd></div>
+          </dl>
+          <p id="r-note" class="hidden mt-3 text-sm text-amber-800 bg-amber-50 rounded-md p-3">你的適用稅率達 20% 以上，依規定不得適用房屋租金支出特別扣除額，本試算已排除。</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md border border-slate-100 p-5 text-sm">
+          <h2 class="font-bold text-slate-900 mb-3">115 年度課稅級距</h2>
+          <table class="w-full">
+            <thead><tr class="text-left text-slate-500"><th class="py-1">綜合所得淨額</th><th>稅率</th><th class="text-right">累進差額</th></tr></thead>
+            <tbody>
+              <tr><td class="py-1">0 ～ 610,000</td><td>5%</td><td class="text-right">0</td></tr>
+              <tr><td class="py-1">610,001 ～ 1,380,000</td><td>12%</td><td class="text-right">42,700</td></tr>
+              <tr><td class="py-1">1,380,001 ～ 2,770,000</td><td>20%</td><td class="text-right">153,100</td></tr>
+              <tr><td class="py-1">2,770,001 ～ 5,190,000</td><td>30%</td><td class="text-right">430,100</td></tr>
+              <tr><td class="py-1">5,190,001 以上</td><td>40%</td><td class="text-right">949,100</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <ToolGuide title="所得稅怎麼算？115 年度額度與試算說明" faqs={faqs}>
+      <p>
+        2027 年 5 月申報的是 115 年度（2026 年 1 月至 12 月）的所得。這個試算工具依財政部公告的 115 年度額度計算：
+        每人免稅額 {fmt(TAX_YEAR_115.exemption)} 元（70 歲以上 {fmt(TAX_YEAR_115.exemptionSenior)} 元）、
+        標準扣除額單身 {fmt(TAX_YEAR_115.standardSingle)} 元／有配偶 {fmt(TAX_YEAR_115.standardMarried)} 元、
+        薪資所得特別扣除額每人上限 {fmt(TAX_YEAR_115.salaryDeductionCap)} 元、房屋租金支出特別扣除額每戶上限 {fmt(TAX_YEAR_115.rentDeductionCap)} 元。
+      </p>
+      <h3>計算公式</h3>
+      <p>綜合所得淨額 = 所得總額 − 免稅額 − 標準或列舉扣除額 − 特別扣除額<br />應納稅額 = 綜合所得淨額 × 適用稅率 − 累進差額</p>
+      <h3>範例</h3>
+      <ul>
+        <li>單身、年薪 80 萬元、不租屋：所得淨額 33.6 萬元，應納稅額約 16,800 元。</li>
+        <li>同樣條件、租屋自住且年付房租 18 萬元以上：所得淨額 15.6 萬元，應納稅額約 7,800 元。</li>
+        <li>單身、年薪 120 萬元、不租屋：所得淨額 73.6 萬元，適用 12% 稅率，應納稅額約 45,620 元。</li>
+      </ul>
+      <h3>這個試算沒有包含的項目</h3>
+      <ul>
+        <li>基本生活費差額（家庭人口較多時可能再減少稅額）</li>
+        <li>幼兒學前、長期照顧等特別扣除額，以及儲蓄投資特別扣除額</li>
+        <li>股利所得的合併或分開計稅選擇、夫妻薪資分開計稅的比較</li>
+        <li>各項扣除額的排富條件細節</li>
+      </ul>
+      <p>
+        想了解更多節稅方式，可以參考〈<a href="/blog/income-tax-2027-threshold/">2027 年報稅新額度</a>〉與〈<a href="/blog/labor-pension-voluntary-contribution/">勞退自提划算嗎</a>〉。
+        本工具依公開資訊整理，實際規定與稅額以財政部賦稅署公告及報稅系統為準。
+      </p>
+    </ToolGuide>
+  </div>
+</BaseLayout>
+
+<script>
+  import { estimateTax } from '../lib/incomeTax';
+
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const num = (id: string) => Number(($(id).value || '0').replace(/[^\d.]/g, '')) || 0;
+  const money = (n: number) => `NT$ ${Math.round(n).toLocaleString('zh-TW')}`;
+
+  function render() {
+    const married = (document.querySelector('input[name="married"]:checked') as HTMLInputElement).value === '1';
+    document.getElementById('spouse-row')!.classList.toggle('hidden', !married);
+    document.getElementById('spouse-row')!.classList.toggle('block', married);
+    const r = estimateTax({
+      married,
+      salary: num('salary'),
+      spouseSalary: num('spouseSalary'),
+      otherIncome: num('otherIncome'),
+      pensionSelf: num('pensionSelf'),
+      dependants: num('dependants'),
+      seniors: num('seniors'),
+      itemised: num('itemised'),
+      rentPaid: num('rentPaid'),
+    });
+    document.getElementById('r-tax')!.textContent = money(r.tax);
+    document.getElementById('r-rate')!.textContent = r.netIncome > 0 ? `${Math.round(r.rate * 100)}%` : '0%';
+    document.getElementById('r-eff')!.textContent = `${(r.effectiveRate * 100).toFixed(2)}%`;
+    document.getElementById('r-gross')!.textContent = money(r.grossIncome);
+    document.getElementById('r-ex')!.textContent = money(r.exemptions);
+    document.getElementById('r-gd-label')!.textContent = r.usedItemised ? '減：列舉扣除額' : '減：標準扣除額';
+    document.getElementById('r-gd')!.textContent = money(r.generalDeduction);
+    document.getElementById('r-sal')!.textContent = money(r.salaryDeduction);
+    document.getElementById('r-rent')!.textContent = money(r.rentDeduction);
+    document.getElementById('r-net')!.textContent = money(r.netIncome);
+    document.getElementById('r-note')!.classList.toggle('hidden', !r.rentExcluded);
+  }
+
+  document.querySelectorAll<HTMLInputElement>('input[data-money]').forEach((el) => {
+    el.addEventListener('input', () => {
+      const digits = el.value.replace(/[^\d]/g, '');
+      el.value = digits ? Number(digits).toLocaleString('en-US') : '';
+    });
+  });
+  document.getElementById('tax-form')!.addEventListener('input', render);
+  render();
+</script>
