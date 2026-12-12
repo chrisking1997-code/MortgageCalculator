@@ -1,6 +1,7 @@
 ---
 title: "Choosing a Mortgage Without Regret: Loan Term, Grace Periods and Extra Payments Explained"
 pubDate: 2026-04-15
+updatedDate: 2026-11-23
 author: "SmartUtilBox"
 description: "A mortgage is more than its monthly payment. We compare total interest on a NT$10 million loan over 20, 30 and 40 years, explain the cost of grace periods, the effect of US-style extra payments, rate stress tests and what share of income is safe."
 language: "en"

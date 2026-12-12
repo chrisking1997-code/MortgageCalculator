@@ -13,7 +13,7 @@ export default defineConfig({
   trailingSlash: 'ignore',
   integrations: [
     sitemap({
-      filter: (page) => !/\/(privacy|404)\/?$/.test(new URL(page).pathname),
+      filter: (page) => !/\/(privacy|404|coaching|consulting)\/?$/.test(new URL(page).pathname),
     }),
   ],
   vite: {

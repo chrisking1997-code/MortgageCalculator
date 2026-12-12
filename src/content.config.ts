@@ -7,6 +7,7 @@ const blogCollection = defineCollection({
     title: z.string(),
     description: z.string(),
     pubDate: z.date(),
+    updatedDate: z.date().optional(),
     image: z.string().optional(),
     author: z.string().optional(),
     language: z.string().optional(),

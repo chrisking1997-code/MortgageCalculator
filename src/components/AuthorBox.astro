@@ -1,0 +1,17 @@
+---
+interface Props { lang: 'zh' | 'en' }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+---
+<aside class="not-prose mt-12 flex gap-4 items-start bg-slate-50 border border-slate-200 rounded-xl p-5" aria-label={zh ? '關於作者' : 'About the author'}>
+  <div class="flex-shrink-0 w-12 h-12 rounded-full bg-slate-900 text-white flex items-center justify-center font-serif font-bold text-lg" aria-hidden="true">K</div>
+  <div class="text-sm text-slate-600 leading-relaxed">
+    <p class="font-bold text-slate-900 text-base mb-1">{zh ? '老 K｜SmartUtilBox 站長' : 'K, founder of SmartUtilBox'}</p>
+    <p>
+      {zh
+        ? '在科技業擔任業務，個人投資理財超過 10 年。因為覺得理財試算工具太分散，做了這個把常用工具集中在一起的網站，並在專欄分享自己的投資觀點與經驗。非持牌投資顧問，文章內容僅供教育參考。'
+        : 'Works in sales in the tech industry and has managed his own investments for more than ten years. He built this site to bring scattered financial calculators into one place, and shares his own views and experience in the blog. Not a licensed investment adviser; articles are for educational purposes only.'}
+    </p>
+    <a href="/about/#author" class="inline-block mt-2 font-semibold text-emerald-700 hover:underline">{zh ? '關於老 K 與本站 →' : 'About K and this site →'}</a>
+  </div>
+</aside>
