@@ -1,6 +1,7 @@
 ---
 title: "[Field Notes 04] The Biggest Blind Spot in FIRE: Planning Future Freedom with Today's Prices"
 pubDate: 2026-04-30
+updatedDate: 2026-11-23
 description: "Many people chasing FIRE plug today's spending into the 4% rule and forget inflation in the years before they retire. We calculate the real target for someone spending NT$80,000 a month who plans to retire in 15 years, and show how to build inflation into a retirement plan correctly."
 author: "K"
 language: "en"

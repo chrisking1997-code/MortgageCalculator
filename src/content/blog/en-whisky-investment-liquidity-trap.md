@@ -1,6 +1,7 @@
 ---
 title: "[Field Notes 06] Don't Fall for the \"Liquid Gold\" Pitch: The Real Costs and Liquidity Trap of Whisky Investing"
 pubDate: 2026-05-05
+updatedDate: 2026-11-23
 description: "Can a few bottles of Macallan beat inflation? We list the costs whisky investors often overlook (auction commissions, time to sell, liquidity discounts and holding costs), calculate how much a bottle must rise just to break even, and where whisky reasonably fits in a portfolio."
 author: "K"
 language: "en"

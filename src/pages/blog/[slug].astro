@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
 
 export async function getStaticPaths() {
   const blogEntries = await getCollection('blog');
@@ -20,6 +21,9 @@ const { Content } = await render(entry);
 const site = Astro.site ?? new URL('https://www.smartutilbox.com');
 const url = new URL(`/blog/${entry.id}/`, site).href;
 const published = entry.data.pubDate.toISOString().slice(0, 10);
+const updated = entry.data.updatedDate ? entry.data.updatedDate.toISOString().slice(0, 10) : null;
+// All articles are written by the site owner; normalise older 'SmartUtilBox' bylines.
+const authorName = isEn ? 'K' : '老 K';
 // hreflang pairs: each language version lists itself and its counterpart; Chinese is the default.
 const zhSlug = isEn ? counterpart : entry.id;
 const enSlug = isEn ? entry.id : counterpart;
@@ -36,9 +40,10 @@ const jsonLd = {
   headline: entry.data.title,
   description: entry.data.description,
   datePublished: published,
+  dateModified: updated ?? published,
   inLanguage: isEn ? 'en' : 'zh-TW',
   mainEntityOfPage: url,
-  author: { '@type': 'Person', name: entry.data.author ?? 'SmartUtilBox' },
+  author: { '@type': 'Person', name: authorName, url: new URL('/about/#author', site).href },
   publisher: { '@type': 'Organization', name: 'SmartUtilBox' },
 };
 ---
@@ -65,7 +70,8 @@ const jsonLd = {
       </h1>
       <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500 mb-8 border-b pb-4 border-slate-100">
           <span>{isEn ? 'Published: ' : '發布日期：'}<time datetime={published}>{published}</time></span>
-          {entry.data.author && <span>{isEn ? 'Author: ' : '作者：'}{entry.data.author}</span>}
+          {updated && <span>{isEn ? 'Updated: ' : '最後更新：'}<time datetime={updated}>{updated}</time></span>}
+          <span>{isEn ? 'Author: ' : '作者：'}<a href="/about/#author" class="underline hover:text-slate-800">{authorName}</a></span>
           {counterpart && (
             <a href={`/blog/${counterpart}/`} hreflang={isEn ? 'zh-TW' : 'en'} class="underline hover:text-slate-800">
               {isEn ? '閱讀中文版' : 'Read in English'}
@@ -76,7 +82,9 @@ const jsonLd = {
           <Content />
       </div>
 
-      <aside class="mt-12 bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm text-slate-600 leading-relaxed">
+      <AuthorBox lang={isEn ? 'en' : 'zh'} />
+
+      <aside class="mt-4 bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm text-slate-600 leading-relaxed">
           {isEn
             ? 'This article reflects the author\'s personal views and experience and is for educational purposes only. It is not investment advice or a recommendation to buy or sell any financial product. All investments carry risk, and past performance does not guarantee future results.'
             : '本文為作者個人觀點與經驗分享，僅供教育參考，不構成任何投資建議，亦非買賣任何金融商品的推薦。投資必有風險，過去績效不代表未來表現，請自行審慎評估。'}

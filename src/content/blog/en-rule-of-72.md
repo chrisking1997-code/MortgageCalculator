@@ -1,6 +1,7 @@
 ---
 title: "How Many Years to Double Your Money? The Rule of 72 and Its Limits"
 pubDate: 2026-04-01
+updatedDate: 2026-11-23
 author: "SmartUtilBox"
 description: "\"When will my money double?\" The Rule of 72 lets you estimate it in your head: 72 ÷ annual return = years to double. Includes an accuracy table, the inflation version of the rule, and how to handle monthly investing."
 language: "en"
