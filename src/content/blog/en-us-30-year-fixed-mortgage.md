@@ -1,11 +1,14 @@
 ---
 title: "US Mortgage Rates Above 7%: 30-Year vs 15-Year Fixed, and What Extra Payments Really Save"
 pubDate: 2026-11-18
+updatedDate: 2026-12-17
 description: "Freddie Mac's 30-year fixed average was 7.11% in mid-November 2026. We compare a 30-year and 15-year loan on a $400,000 mortgage, show what $300 a month in extra payments saves, and explain how the US system differs from Taiwan's."
 author: "K"
 language: "en"
 ---
 
+> **Update, 17 December 2026:** the Federal Reserve **raised rates again** on 9 December, to a 4.00%–4.25% target range, its second rise of 2026. Mortgage rates move with market expectations; check Freddie Mac's weekly survey for the latest figures. The rates below are from mid-November.
+>
 > Written in November 2026. Figures are based on Freddie Mac's Primary Mortgage Market Survey for the week ending 12 November 2026. Actual offers depend on your credit, down payment and lender.
 
 According to Freddie Mac, the average **30-year fixed mortgage rate was 7.11%** in mid-November 2026, with the **15-year fixed at 6.45%**. Rates had fallen for four straight weeks but were still well above the 6.24% average of a year earlier.

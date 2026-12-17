@@ -1,11 +1,14 @@
 ---
 title: "The US and UK Are Raising Rates Again: What the Global Shift Means for Savers and Borrowers in Taiwan"
 pubDate: 2026-11-18
+updatedDate: 2026-12-17
 description: "The Fed raised rates in September 2026, the Bank of England followed in November, and Taiwan's central bank may move in December. How global rate rises reach Taiwanese households through mortgages, deposits, the exchange rate and investments."
 author: "K"
 language: "en"
 ---
 
+> **Update, 17 December 2026:** all three December decisions are in. The Fed **raised rates again** on 9 December, to a 4.00%–4.25% range; Taiwan's central bank **raised its discount rate by 0.125 points to 2.125%** on 17 December (see [Taiwan's central bank raises rates to 2.125%](/blog/en-cbc-rate-hike-dec-2026/)); and the Bank of England **unexpectedly held at 4%** on 17 December by a 5–4 vote. The rest of this article was written in November.
+>
 > Written in November 2026. Central bank decisions are announced on their own schedules; nothing here is a forecast.
 
 After several years of cuts or pauses, interest rates are moving up again in major economies:
