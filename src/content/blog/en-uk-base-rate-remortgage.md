@@ -1,11 +1,14 @@
 ---
 title: "Bank of England Raises Rates to 4%: What It Means If Your Fixed Mortgage Deal Is Ending"
 pubDate: 2026-11-18
+updatedDate: 2026-12-17
 description: "The Bank of England raised Bank Rate to 4% in November 2026. How trackers and fixed deals react, what a typical remortgage looks like when a two-year fix ends, and a checklist for UK homeowners."
 author: "K"
 language: "en"
 ---
 
+> **Update, 17 December 2026:** the Bank of England **held Bank Rate at 4%** on 17 December by a 5–4 vote, against market expectations of a rise, partly because lower energy prices eased inflation concerns. Four members voted for an increase, and the Bank said a rise as soon as February remains possible depending on inflation data. The examples and checklist below still apply.
+>
 > Written in November 2026. Rates change daily; check current lender offers and the Bank of England's next decision (scheduled for 17 December 2026).
 
 On 5 November 2026 the Bank of England's Monetary Policy Committee voted 8–1 to raise Bank Rate from 3.75% to **4%**, its first increase since August 2023. The main reason given was inflation, which rose to 3.5% in September, partly driven by higher energy prices.
