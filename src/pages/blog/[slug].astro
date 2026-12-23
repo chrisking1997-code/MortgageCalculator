@@ -45,15 +45,15 @@ const jsonLd = {
   inLanguage: isEn ? 'en' : 'zh-TW',
   mainEntityOfPage: url,
   image: new URL('/og-image.png', site).href,
-  author: { '@type': 'Person', name: authorName, url: new URL('/about/#author', site).href },
-  publisher: { '@type': 'Organization', name: 'SmartUtilBox' },
+  author: { '@type': 'Person', name: authorName, url: new URL(isEn ? '/en/about/#author' : '/about/#author', site).href },
+  publisher: { '@type': 'Organization', name: 'SmartUtilBox', url: site.href, logo: new URL('/og-image.png', site).href },
 };
 const breadcrumbLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: isEn ? 'Home' : '首頁', item: new URL('/', site).href },
-    { '@type': 'ListItem', position: 2, name: isEn ? 'Blog' : '理財專欄', item: new URL('/blog/', site).href },
+    { '@type': 'ListItem', position: 1, name: isEn ? 'Home' : '首頁', item: new URL(isEn ? '/en/' : '/', site).href },
+    { '@type': 'ListItem', position: 2, name: isEn ? 'Articles' : '理財專欄', item: new URL(isEn ? '/en/blog/' : '/blog/', site).href },
     { '@type': 'ListItem', position: 3, name: entry.data.title, item: url },
   ],
 };
@@ -63,7 +63,7 @@ const breadcrumbLd = {
   title={`${entry.data.title} | SmartUtilBox`}
   description={entry.data.description}
   currentPath="/blog"
-  headerTitle={isEn ? 'Financial Blog' : '理財專欄'}
+  headerTitle={isEn ? 'Articles' : '理財專欄'}
   lang={isEn ? 'en' : 'zh-TW'}
   ogType="article"
   jsonLd={[jsonLd, breadcrumbLd]}
@@ -71,9 +71,9 @@ const breadcrumbLd = {
 >
   <article class="bg-white p-6 sm:p-8 lg:p-12 rounded-xl shadow-lg shadow-slate-200/50 border border-slate-100 max-w-4xl mx-auto text-slate-800 border-t-4 border-emerald-600 mt-4 lg:mt-8 mb-8">
 
-      <a href="/blog/" class="inline-flex items-center mb-8 px-4 py-2 bg-slate-50 hover:bg-slate-100 text-slate-600 hover:text-slate-900 rounded-full text-sm font-medium transition-all group border border-slate-200">
+      <a href="/blog/" class="inline-flex items-center mb-8 px-4 py-2.5 bg-slate-50 hover:bg-slate-100 text-slate-600 hover:text-slate-900 rounded-full text-sm font-medium transition-all group border border-slate-200">
           <svg class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
-          <span>{isEn ? 'Back to Blog List' : '返回專欄列表'}</span>
+          <span>{isEn ? 'All articles' : '返回專欄列表'}</span>
       </a>
 
       <h1 class="text-3xl lg:text-4xl font-extrabold text-slate-800 leading-tight mb-4">
@@ -82,9 +82,9 @@ const breadcrumbLd = {
       <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500 mb-8 border-b pb-4 border-slate-100">
           <span>{isEn ? 'Published: ' : '發布日期：'}<time datetime={published}>{published}</time></span>
           {updated && <span>{isEn ? 'Updated: ' : '最後更新：'}<time datetime={updated}>{updated}</time></span>}
-          <span>{isEn ? 'Author: ' : '作者：'}<a href="/about/#author" class="underline hover:text-slate-800">{authorName}</a></span>
+          <span>{isEn ? 'Author: ' : '作者：'}<a href="/about/#author" class="inline-block py-2 px-1 -my-2 underline hover:text-slate-800">{authorName}</a></span>
           {counterpart && (
-            <a href={`/blog/${counterpart}/`} hreflang={isEn ? 'zh-TW' : 'en'} class="underline hover:text-slate-800">
+            <a href={`/blog/${counterpart}/`} hreflang={isEn ? 'zh-TW' : 'en'} class="inline-block py-2 -my-2 underline hover:text-slate-800">
               {isEn ? '閱讀中文版' : 'Read in English'}
             </a>
           )}
@@ -92,6 +92,15 @@ const breadcrumbLd = {
       <div class="prose prose-slate prose-lg max-w-prose mx-auto leading-relaxed prose-headings:text-slate-900 prose-a:text-emerald-700 prose-a:font-semibold hover:prose-a:underline prose-h2:mt-12 prose-h2:mb-4 prose-h3:mt-8 prose-h3:mb-3 prose-blockquote:border-l-4 prose-blockquote:border-emerald-600 prose-blockquote:bg-slate-50 prose-blockquote:py-2 prose-blockquote:px-6 prose-blockquote:rounded-r-xl prose-blockquote:not-italic prose-blockquote:text-slate-700">
           <Content />
       </div>
+
+      {entry.data.sources && (
+        <section class="mt-10 text-sm text-slate-600 leading-relaxed" aria-label={isEn ? 'Sources' : '資料來源'}>
+          <h2 class="text-lg font-bold text-slate-900 mb-2">{isEn ? 'Sources' : '資料來源'}</h2>
+          <ul class="list-disc pl-5 space-y-2">
+            {entry.data.sources.map((x) => <li><a href={x.url} target="_blank" rel="noopener" class="underline text-emerald-700 break-words">{x.title}</a></li>)}
+          </ul>
+        </section>
+      )}
 
       <RelatedPosts id={entry.id} />
 

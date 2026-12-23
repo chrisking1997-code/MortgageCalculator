@@ -4,6 +4,11 @@ pubDate: 2026-11-18
 description: "Floating rates and grace periods in Taiwan, 30-year fixed loans in the US, and two-to-five-year fixes in the UK. A side-by-side comparison of how each system works, who carries interest rate risk, and worked examples for each."
 author: "K"
 language: "en"
+sources:
+  - title: "Freddie Mac: Primary Mortgage Market Survey"
+    url: "https://www.freddiemac.com/pmms"
+  - title: "MoneyHelper: remortgaging to cut costs"
+    url: "https://www.moneyhelper.org.uk/en/homes/buying-a-home/remortgaging-to-cut-costs"
 ---
 
 Our [mortgage calculator](/mortgage/) supports three countries because their mortgage systems are built on genuinely different ideas. Understanding the differences helps whether you are buying abroad, comparing offers, or simply reading the news about interest rates.

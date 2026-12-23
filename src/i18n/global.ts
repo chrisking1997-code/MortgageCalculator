@@ -111,7 +111,7 @@ export default {
     "home-tool-exchange-desc": "Convert between major currencies with daily reference rates.",
     "home-tool-tax-title": "Taiwan Income Tax",
     "home-tool-tax-desc": "Estimate resident income tax for 2026 income (filed May 2027), including rent and pension deductions.",
-    "home-posts-title": "Articles in English",
+    "home-posts-title": "Latest articles",
     "home-posts-more": "All articles →",
     "home-why1-title": "Calculated on your device",
     "home-why1-desc": "No login, and the amounts you enter are never sent to our servers.",

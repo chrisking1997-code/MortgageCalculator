@@ -1,7 +1,7 @@
 ---
 title: 'Is "Cash Drag" Eating Your Savings? The Hidden Leak High Earners Often Miss'
 pubDate: 2026-05-01
-updatedDate: 2026-11-23
+updatedDate: 2026-12-23
 author: "SmartUtilBox"
 description: "Cash drag is when idle cash pulls down the return of your whole portfolio. We show with real numbers how your cash share changes your weighted return, how much cash is reasonable, and how to check your own situation."
 language: "en"
@@ -26,6 +26,11 @@ Suppose your stock holdings are expected to return 7% a year and your savings ac
 | 20% | 5.8% |
 | 50% | 4.0% |
 | 70% | 2.8% |
+
+<figure class="chart">
+<figcaption><strong>Cash share and overall return</strong>Assumes 7% a year on shares and 1% on savings</figcaption>
+<img src="/charts/cash-drag-en.svg" alt="Bar chart: the overall return is 5.8% with 20% in cash, 4.0% with 50% and 2.8% with 70%" width="320" height="150" loading="lazy" decoding="async">
+</figure>
 
 Plenty of people feel they invest well because their brokerage account makes 7% a year. But if half their money is in a savings account, their total wealth is only growing at 4%. With long-term inflation around 2% to 2.5%, very little real growth is left.
 

@@ -1,10 +1,17 @@
 ---
 title: "英國央行升息到 4%：英國房貸族的固定利率到期後，月付金會怎麼變？"
 pubDate: 2026-11-18
-updatedDate: 2026-12-17
+updatedDate: 2026-12-23
 description: "英格蘭銀行 2026 年 11 月升息至 4%。本文說明英國浮動與固定利率房貸受到的不同影響，試算兩年固定利率到期後的月付金變化，也讓台灣讀者了解英國房貸「每幾年重新議價」的特殊制度。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "英格蘭銀行：貨幣政策摘要與會議紀錄（2026 年 12 月，英文）"
+    url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  - title: "英格蘭銀行：目前的基準利率（英文）"
+    url: "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+  - title: "MoneyHelper：轉貸與固定期到期說明（英文）"
+    url: "https://www.moneyhelper.org.uk/en/homes/buying-a-home/remortgaging-to-cut-costs"
 ---
 
 > **2026 年 12 月 17 日更新：** 英格蘭銀行 12 月 17 日以 5 比 4 的投票結果**維持基準利率 4% 不變**，與市場原本預期的升息不同，原因之一是能源價格下跌、通膨壓力略微緩和。英格蘭銀行表示最快 2 月仍可能再升息，要看之後的通膨數據。本文的試算與準備步驟仍然適用。
@@ -37,6 +44,11 @@ language: "zh-tw"
 | 重新簽一個條件不錯的固定方案 | 5.5% | 約 1,526 英鎊 | 多約 136 英鎊 |
 | 重新簽一個利率較高的固定方案 | 6.0% | 約 1,596 英鎊 | 多約 207 英鎊 |
 | 什麼都不做，自動轉入 SVR | 7.5% | 約 1,817 英鎊 | 多約 428 英鎊 |
+
+<figure class="chart">
+<figcaption><strong>固定期結束前後的月付金</strong>貸款 25 萬英鎊、25 年，新利率為示意值</figcaption>
+<img src="/charts/uk-remortgage.svg" alt="長條圖：原本每月約 1,390 英鎊；新利率 5.5% 約 1,526 英鎊，6.0% 約 1,596 英鎊，轉入 7.5% 的 SVR 約 1,817 英鎊" width="320" height="200" loading="lazy" decoding="async">
+</figure>
 
 上表的利率只是示意。重點在於：**如果放著不管、自動轉入標準浮動利率，每月可能比及時重新議價多付好幾百英鎊。**
 

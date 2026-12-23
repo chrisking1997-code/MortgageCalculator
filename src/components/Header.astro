@@ -9,18 +9,19 @@ const enHref = alternates?.en ?? '/en/';
 
 <header class="bg-slate-900 text-white py-4 px-6 shadow-md border-b border-slate-800 flex justify-between items-center sticky top-0 z-20 flex-shrink-0">
     <div class="flex items-center">
-        <button id="open-sidebar" aria-label="開啟選單 Open menu" class="mr-4 lg:hidden text-white focus:outline-none">
+        <button id="open-sidebar" aria-label={en ? 'Open menu' : '開啟選單'} aria-controls="sidebar" aria-expanded="false" class="-ml-2 w-11 h-11 flex items-center justify-center lg:hidden text-white">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
         </button>
+        <a href="/" class="lg:hidden py-2 text-lg font-serif font-bold text-white">SmartUtilBox</a>
         <div class="hidden lg:block">
             <a href="/" class="text-xl font-serif font-bold text-white" id="header-title" data-i18n="title">{title}</a>
         </div>
     </div>
-    <div class="flex items-center space-x-4">
-        <a href="/blog/" class="text-white hover:text-white transition-colors font-medium text-sm lg:text-base underline" data-i18n="nav-guide">理財專欄</a>
+    <div class="flex items-center gap-2 sm:gap-4">
+        <a href="/blog/" class="hidden min-[375px]:block py-3 text-white hover:text-white transition-colors font-medium text-sm lg:text-base underline" data-i18n="nav-guide">理財專欄</a>
         <div class="flex items-center space-x-2">
-            <span class="text-slate-300 text-sm font-medium">Language:</span>
-            <select id="language-selector" aria-label="Language" data-zh-tw={zhHref} data-en={enHref} data-current={en ? 'en' : 'zh-tw'} class="bg-white text-slate-900 font-semibold text-sm rounded border-2 border-slate-300 outline-none px-2 py-1 border border-slate-700 focus:ring focus:ring-slate-400 focus:outline-none">
+            <span class="hidden sm:inline text-slate-300 text-sm font-medium">Language:</span>
+            <select id="language-selector" aria-label="Language" data-zh-tw={zhHref} data-en={enHref} data-current={en ? 'en' : 'zh-tw'} class="bg-white text-slate-900 font-semibold text-sm rounded border-2 border-slate-300 outline-none px-2 py-1 focus:ring focus:ring-slate-400 focus:outline-none">
                 <option value="zh-tw" selected={!en}>中文</option>
                 <option value="en" selected={en}>English</option>
             </select>

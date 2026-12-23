@@ -5,6 +5,9 @@ updatedDate: 2026-11-14
 description: "買房好還是租房好？本文用 2,000 萬房子、10 年期間實際試算，比較買房淨值與「租房＋投資頭期款」的結果，說明房價漲幅與投資報酬率如何決定勝負。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "財政部：房屋稅 2.0 改革重點"
+    url: "https://www.mof.gov.tw/house/multiplehtml/fb9a2a1b9efa426bb0cc7802e1a8da91"
 ---
 
 每次只要在網路上討論到買房，底下一定會出現這句經典名言：「租房就是在幫房東繳房貸，最後房子還不是你的，把錢丟進水裡而已。」

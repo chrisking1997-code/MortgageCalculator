@@ -1,10 +1,15 @@
 ---
 title: "US Mortgage Rates Above 7%: 30-Year vs 15-Year Fixed, and What Extra Payments Really Save"
 pubDate: 2026-11-18
-updatedDate: 2026-12-17
+updatedDate: 2026-12-23
 description: "Freddie Mac's 30-year fixed average was 7.11% in mid-November 2026. We compare a 30-year and 15-year loan on a $400,000 mortgage, show what $300 a month in extra payments saves, and explain how the US system differs from Taiwan's."
 author: "K"
 language: "en"
+sources:
+  - title: "Freddie Mac: Primary Mortgage Market Survey"
+    url: "https://www.freddiemac.com/pmms"
+  - title: "Federal Reserve: FOMC statement, December 9, 2026"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
 ---
 
 > **Update, 17 December 2026:** the Federal Reserve **raised rates again** on 9 December, to a 4.00%–4.25% target range, its second rise of 2026. Mortgage rates move with market expectations; check Freddie Mac's weekly survey for the latest figures. The rates below are from mid-November.
@@ -21,6 +26,11 @@ For anyone buying a home or deciding how to pay down a loan, the numbers below s
 |---|---|---|
 | Monthly principal and interest | about $2,691 | about $3,473 |
 | Total interest over the loan | about $569,000 | about $225,000 |
+
+<figure class="chart">
+<figcaption><strong>Total interest on a $400,000 loan</strong>Freddie Mac average rates for the week of November 12, 2026</figcaption>
+<img src="/charts/us-30-vs-15-en.svg" alt="Bar chart: total interest is about $569,000 on the 30-year loan at 7.11% and about $225,000 on the 15-year loan at 6.45%" width="320" height="100" loading="lazy" decoding="async">
+</figure>
 
 The 15-year loan costs about **$780 more per month**, but saves roughly **$344,000 in interest**. The 30-year loan's advantage is flexibility: a lower required payment, with the option to pay more when you can.
 

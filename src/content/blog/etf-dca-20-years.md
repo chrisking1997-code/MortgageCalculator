@@ -2,7 +2,11 @@
 title: '每月定期定額 1 萬元買 ETF，20 年後會有多少？用不同報酬率試算給你看'
 description: "每月 1 萬元定期定額投資市值型 ETF，20 年後大約多少錢？本文用 4%、6%、8% 三種報酬率試算，並比較提早 10 年開始、中途停扣與費用率的影響，說明定期定額的優點與限制。"
 pubDate: 2026-11-14
+updatedDate: 2026-12-23
 author: "老 K"
+sources:
+  - title: "Vanguard：Cost averaging: Invest now or temporarily hold your cash?（英文研究）"
+    url: "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf"
 ---
 「每個月存 1 萬元買 ETF，20 年後會變多少？」這是很多人開始投資前，最想知道的問題。
 
@@ -19,6 +23,11 @@ author: "老 K"
 | 4% | 約 367 萬元 | 約 127 萬元 |
 | 6% | 約 462 萬元 | 約 222 萬元 |
 | 8% | 約 589 萬元 | 約 349 萬元 |
+
+<figure class="chart">
+<figcaption><strong>20 年後總資產：本金與複利收益</strong>每月投入 1 萬元、共 240 萬元本金，報酬率為假設值，未計費用與稅</figcaption>
+<img src="/charts/etf-dca-20-years.svg" alt="堆疊長條圖：投入本金都是 240 萬元，年化報酬 4%、6%、8% 時，總資產分別約 367、462、589 萬元" width="320" height="176" loading="lazy" decoding="async">
+</figure>
 
 報酬率從 4% 到 8%，最終結果差了超過 200 萬元。這也是為什麼我建議試算時至少用「保守、中性、樂觀」三種假設，而不是只看最好的那個數字。
 

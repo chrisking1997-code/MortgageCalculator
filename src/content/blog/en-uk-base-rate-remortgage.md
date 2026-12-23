@@ -1,10 +1,17 @@
 ---
 title: "Bank of England Raises Rates to 4%: What It Means If Your Fixed Mortgage Deal Is Ending"
 pubDate: 2026-11-18
-updatedDate: 2026-12-17
+updatedDate: 2026-12-23
 description: "The Bank of England raised Bank Rate to 4% in November 2026. How trackers and fixed deals react, what a typical remortgage looks like when a two-year fix ends, and a checklist for UK homeowners."
 author: "K"
 language: "en"
+sources:
+  - title: "Bank of England: Monetary Policy Summary and minutes, December 2026"
+    url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  - title: "Bank of England: the current Bank Rate"
+    url: "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+  - title: "MoneyHelper: remortgaging to cut costs"
+    url: "https://www.moneyhelper.org.uk/en/homes/buying-a-home/remortgaging-to-cut-costs"
 ---
 
 > **Update, 17 December 2026:** the Bank of England **held Bank Rate at 4%** on 17 December by a 5–4 vote, against market expectations of a rise, partly because lower energy prices eased inflation concerns. Four members voted for an increase, and the Bank said a rise as soon as February remains possible depending on inflation data. The examples and checklist below still apply.
@@ -37,6 +44,11 @@ When the fix ends you have three broad outcomes:
 | New fix at a competitive rate | 5.5% | about £1,526 | +£136 |
 | New fix at a higher rate | 6.0% | about £1,596 | +£207 |
 | Do nothing and roll onto SVR | 7.5% | about £1,817 | +£428 |
+
+<figure class="chart">
+<figcaption><strong>Monthly payment before and after the fix ends</strong>£250,000 over 25 years; new rates are examples</figcaption>
+<img src="/charts/uk-remortgage-en.svg" alt="Bar chart: £1,390 a month now, about £1,526 at 5.5%, £1,596 at 6.0% and £1,817 on a 7.5% SVR" width="320" height="200" loading="lazy" decoding="async">
+</figure>
 
 The rates above are illustrative. The point is the gap: **rolling onto the SVR can cost hundreds of pounds a month more** than arranging a new deal in time.
 

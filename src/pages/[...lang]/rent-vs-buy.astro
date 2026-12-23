@@ -338,7 +338,7 @@ function calculateRvB() {
         currentHouseValue *= annualHouseApprMultiplier;
         currentRent *= (1 + (rentInc / 100));
 
-        labels.push(`Year ${year}`);
+        labels.push(document.documentElement.lang === 'en' ? `Year ${year}` : `第 ${year} 年`);
         buyData.push(currentHouseValue - remainingLoan);
         rentData.push(rentPortfolio);
     }

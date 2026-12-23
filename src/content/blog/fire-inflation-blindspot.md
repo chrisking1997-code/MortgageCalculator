@@ -1,10 +1,13 @@
 ---
 title: "【實戰筆記 04】FIRE 提早退休的最大盲點：用「現在的物價」去算「未來的自由」"
 pubDate: 2026-04-30
-updatedDate: 2026-11-16
+updatedDate: 2026-12-23
 description: "許多人追求 FIRE 時用今天的開銷套 4% 法則，卻忽略了退休前那段時間的通膨。本文試算月開銷 8 萬、15 年後退休的真實目標金額，並說明如何把通膨正確放進退休計畫。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "William Bengen：Determining Withdrawal Rates Using Historical Data（英文，4% 法則的原始研究）"
+    url: "https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf"
 ---
 
 常有人跟我分享他們的 FIRE（Financial Independence, Retire Early，財務自由、提早退休）目標：目前月開銷大約 8 萬元，用「4% 法則」回推，存到 2,400 萬元似乎就可以安全退休了。
@@ -44,6 +47,11 @@ language: "zh-tw"
 | 2% | 約 10.8 萬元 | 約 3,230 萬元 |
 | 2.5% | 約 11.6 萬元 | 約 3,476 萬元 |
 | 3% | 約 12.5 萬元 | 約 3,739 萬元 |
+
+<figure class="chart">
+<figcaption><strong>15 年後退休需要的金額</strong>目前每月開銷 8 萬元，目標為退休時年開銷的 25 倍</figcaption>
+<img src="/charts/fire-inflation.svg" alt="長條圖：不考慮通膨時目標 2,400 萬元；通膨率 2%、2.5%、3% 時，目標約 3,230、3,476、3,739 萬元" width="320" height="200" loading="lazy" decoding="async">
+</figure>
 
 ## 這對你的計畫有什麼影響？
 

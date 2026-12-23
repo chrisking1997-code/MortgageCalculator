@@ -11,6 +11,8 @@ const blogCollection = defineCollection({
     image: z.string().optional(),
     author: z.string().optional(),
     language: z.string().optional(),
+    /** Where the facts in the article come from; listed at the end. */
+    sources: z.array(z.object({ title: z.string(), url: z.string().url() })).optional(),
   }),
 });
 

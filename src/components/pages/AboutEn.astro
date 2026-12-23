@@ -1,0 +1,62 @@
+---
+const tools = [
+  ['/mortgage/', 'Mortgage', 'Standard repayment formula. Taiwan mode allows an interest-only grace period and then spreads the loan over the years left. US mode adds extra monthly payments. UK mode moves from an introductory rate to the SVR.'],
+  ['/compound/', 'Compound interest', 'Adds each period\'s return and your regular contribution to the balance, with a year-by-year table.'],
+  ['/dca-calculator/', 'Monthly investing (DCA)', 'Invests a fixed amount every month at the annual return you choose, compounded monthly.'],
+  ['/rent-vs-buy/', 'Rent vs buy', 'Compares home equity (home value minus remaining loan) with renting and investing the down payment and the monthly difference.'],
+  ['/inflation/', 'Inflation', 'Converts a future amount into today\'s purchasing power at a constant inflation rate.'],
+  ['/fire/', 'FIRE', 'Uses the 4% rule (annual spending × 25) for the target, then simulates contributions and returns month by month.'],
+  ['/portfolio-roi/', 'Portfolio X-Ray', 'Works out each asset\'s share of the total and the average expected return weighted by value.'],
+  ['/income-tax/', 'Taiwan income tax', 'Uses the amounts published by Taiwan\'s Ministry of Finance for 2026 income, with the five tax brackets. The basic living expense adjustment and some other items are not included.'],
+  ['/exchange/', 'Currency converter', 'Uses public reference rates from open.er-api.com, which can differ from the rate your bank offers.'],
+];
+---
+<h1>About SmartUtilBox</h1>
+<p>
+  SmartUtilBox is a free collection of personal finance calculators. There is nothing to sign up for. Buying a home, paying off a mortgage
+  and saving for retirement are big decisions, and I think you should run them with your own numbers first instead of relying on a feeling
+  or on what someone else says. The <a href="/blog/">articles</a> explain the ideas behind the calculators.
+</p>
+<h2 id="author">About the author: K</h2>
+<p>
+  I'm K. I work in sales in the tech industry in Taiwan and have been investing my own money for more than ten years. Whenever I had a
+  financial decision to make, such as working out a mortgage, comparing buying with renting or estimating how much I need to retire, I had to
+  switch between several websites and spreadsheets. Some covered only one situation. Others wanted me to register or leave personal details.
+</p>
+<p>
+  So I made SmartUtilBox, which puts the calculators I use in one place, free and ready to use. In the articles I also share my own views on
+  investing and what I have experienced myself.
+</p>
+<p>
+  I am not a licensed investment adviser. The articles are personal opinion and experience. They are meant to help you work out the numbers
+  and think the question through, not to tell you what to buy.
+</p>
+<h2>Your numbers stay on your device</h2>
+<p>
+  Every calculation runs in your browser. The amounts and rates you type are not sent to our servers and are not stored. For cookies used by
+  advertising, see the <a href="/privacy-policy/">privacy policy</a>.
+</p>
+<h2>How each calculator works</h2>
+<p>You should be able to check every result. This is a short summary; each calculator page has the formula and a worked example.</p>
+<ul>
+  {tools.map(([href, name, desc]) => <li><a href={href}>{name}</a>: {desc}</li>)}
+</ul>
+<p>
+  All of them are simplified models. They assume that interest rates, returns and inflation stay constant, and they do not include every tax,
+  fee, insurance or repair cost. Real returns go up and down, and only a lender can confirm actual loan terms.
+</p>
+<h2>Editorial principles</h2>
+<ul>
+  <li><strong>Education, not recommendations.</strong> Articles explain ideas and methods. They do not recommend buying or selling any particular share, fund, insurance policy or other product.</li>
+  <li><strong>Personal experience is labelled.</strong> When I write about my own investments, such as a whisky cask or LEGO, I say so and explain the risks and how hard it is to sell.</li>
+  <li><strong>Numbers can be checked.</strong> Examples state their assumptions so that you can repeat them with the calculators.</li>
+  <li><strong>Official sources come first.</strong> Articles about policies, interest rates or tax list their sources at the end.</li>
+  <li><strong>Mistakes get corrected.</strong> If you find an error or something out of date, please <a href="/contact/">tell us</a>. Articles that change show the date they were updated.</li>
+</ul>
+<h2>How the site is funded</h2>
+<p>
+  The site is supported by Google AdSense advertising and also offers paid <a href="/consulting/">one-to-one planning sessions</a>. Ads are
+  provided by third parties and are not recommendations. The sessions are general financial education and are not investment advice.
+</p>
+<h2>Contact</h2>
+<p>For suggestions, corrections or partnership ideas, please use the <a href="/contact/">contact form</a>.</p>

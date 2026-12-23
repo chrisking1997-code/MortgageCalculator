@@ -4,7 +4,7 @@
  * A new post that is not listed here falls back to the latest posts.
  */
 interface Tool { href: string; zh: string; en: string }
-interface Topic { tools: Tool[]; slugs: string[] }
+interface Topic { id: string; zh: string; en: string; tools: Tool[]; slugs: string[] }
 
 const T = {
   mortgage: { href: '/mortgage/', zh: '多國房貸試算', en: 'Mortgage calculator' },
@@ -17,8 +17,9 @@ const T = {
   portfolio: { href: '/portfolio-roi/', zh: '投資組合 X-Ray', en: 'Portfolio X-Ray' },
 } satisfies Record<string, Tool>;
 
-const topics: Topic[] = [
+export const topics: Topic[] = [
   {
+    id: 'home-loans', zh: '房貸與買房', en: 'Mortgages and housing',
     tools: [T.mortgage, T.rvb],
     slugs: [
       'mortgage-guide', 'grace-period-arbitrage', 'new-youth-housing-loan', 'equal-payment-vs-equal-principal',
@@ -27,6 +28,7 @@ const topics: Topic[] = [
     ],
   },
   {
+    id: 'world', zh: '國際利率與匯率', en: 'Interest rates and currencies',
     tools: [T.mortgage, T.exchange],
     slugs: [
       'global-rate-hikes-taiwan', 'uk-base-rate-remortgage', 'us-30-year-fixed-mortgage',
@@ -34,6 +36,7 @@ const topics: Topic[] = [
     ],
   },
   {
+    id: 'saving', zh: '存錢、還債與報稅', en: 'Saving, debt and tax',
     tools: [T.tax, T.compound],
     slugs: [
       'emergency-fund', 'savings-rate', 'debt-payoff-order', 'year-end-bonus-plan', 'income-tax-2027-threshold',
@@ -41,6 +44,7 @@ const topics: Topic[] = [
     ],
   },
   {
+    id: 'investing', zh: '投資與退休', en: 'Investing and retirement',
     tools: [T.dca, T.inflation, T.portfolio],
     slugs: [
       'cash-drag', 'inflation-trap', 'rule-of-72', 'etf-dca-20-years', 'asset-allocation-basics',

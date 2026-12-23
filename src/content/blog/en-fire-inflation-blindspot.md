@@ -1,10 +1,13 @@
 ---
 title: "[Field Notes 04] The Biggest Blind Spot in FIRE: Planning Future Freedom with Today's Prices"
 pubDate: 2026-04-30
-updatedDate: 2026-11-23
+updatedDate: 2026-12-23
 description: "Many people chasing FIRE plug today's spending into the 4% rule and forget inflation in the years before they retire. We calculate the real target for someone spending NT$80,000 a month who plans to retire in 15 years, and show how to build inflation into a retirement plan correctly."
 author: "K"
 language: "en"
+sources:
+  - title: "William Bengen: Determining Withdrawal Rates Using Historical Data (the study behind the 4% rule)"
+    url: "https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf"
 ---
 
 People often share their FIRE (Financial Independence, Retire Early) targets with me. A typical case: current spending of about NT$80,000 a month, and by the 4% rule, NT$24 million seems enough to retire safely.
@@ -44,6 +47,11 @@ Targets under different inflation assumptions:
 | 2% | about NT$108,000 | about NT$32.3 million |
 | 2.5% | about NT$116,000 | about NT$34.76 million |
 | 3% | about NT$125,000 | about NT$37.39 million |
+
+<figure class="chart">
+<figcaption><strong>Target needed to retire in 15 years</strong>Spending of NT$80,000 a month today, target of 25 times yearly spending at retirement</figcaption>
+<img src="/charts/fire-inflation-en.svg" alt="Bar chart: the target is NT$24.0 million with inflation ignored, and about NT$32.3, NT$34.8 and NT$37.4 million at 2%, 2.5% and 3% inflation" width="320" height="200" loading="lazy" decoding="async">
+</figure>
 
 ## What this does to your plan
 

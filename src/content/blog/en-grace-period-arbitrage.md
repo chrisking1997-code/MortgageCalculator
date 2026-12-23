@@ -1,7 +1,7 @@
 ---
 title: "Mortgage Grace Periods: Poison or Cure? The Real Math of Investing the Difference"
 pubDate: 2026-04-10
-updatedDate: 2026-11-23
+updatedDate: 2026-12-23
 author: "SmartUtilBox"
 description: "Does investing the cash flow saved during an interest-only grace period really earn a spread? We model a NT$15 million mortgage with a five-year grace period under different investment returns, and show what happens to the payment when the grace period ends."
 language: "en"
@@ -24,6 +24,11 @@ Take a **NT$15 million mortgage at 2.1% over 30 years**:
 | Monthly payment, years 1–5 | about NT$56,196 | about NT$26,250 (interest only) |
 | Monthly payment from year 6 | about NT$56,196 | about NT$64,311 |
 | Total interest over 30 years | about NT$5.23 million | about NT$5.87 million |
+
+<figure class="chart">
+<figcaption><strong>Monthly payment over the loan</strong>NT$15 million at 2.1% over 30 years</figcaption>
+<img src="/charts/grace-period-en.svg" alt="Line chart: without a grace period the payment stays at about NT$56,196; with a five-year grace period it is about NT$26,250 at first and about NT$64,311 from year 6" width="320" height="250" loading="lazy" decoding="async">
+</figure>
 
 The grace period frees up about **NT$30,000 a month** for the first five years. It comes at two costs:
 
