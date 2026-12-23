@@ -1,0 +1,33 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'Why is my bank\'s rate different from this one?', a: 'This page shows a reference rate close to the mid-market rate. Banks and exchange counters buy and sell at different prices and keep the gap. Cash rates usually have a wider gap than electronic transfers, so compare the final amount you would receive.' },
+  { q: 'How often are the rates updated?', a: 'About once a day. The date the rates were published is shown under the result. For a live quote, check with your bank or broker.' },
+  { q: 'What other costs should I look for?', a: 'Transfer fees, charges taken by intermediary banks, and foreign transaction fees on cards. Compare the total cost, because a "zero commission" offer may simply use a worse exchange rate.' },
+  { q: 'Should I pay in local currency or my own currency abroad?', a: 'Paying in the local currency is usually cheaper. If the terminal offers to charge you in your home currency, the shop\'s payment provider sets the rate, and it often includes an extra margin.' },
+];
+---
+<ToolGuide lang="en" title="Using the currency converter" faqs={faqs}>
+  <p>Enter an amount and choose two currencies. The converter supports the Taiwan dollar, US dollar, British pound, euro and Japanese yen.</p>
+  <h3>The calculation</h3>
+  <p>
+    Converted amount = amount × exchange rate, where the rate is how much of the second currency one unit of the first will buy. If 1 USD
+    is 32 TWD, then 1,000 USD is about 32,000 TWD before any bank margin or fee.
+  </p>
+  <h3>How to work out what a bank really charges</h3>
+  <p>
+    Convert your amount here, then ask the bank how much you would receive after all fees. The difference is the real cost. For example, if
+    the reference rate gives 32,000 TWD and the bank would pay you 31,680 TWD, the exchange costs you 1%.
+  </p>
+  <h3>When this is useful</h3>
+  <ul>
+    <li>Setting a travel budget</li>
+    <li>Checking a quote for an international transfer</li>
+    <li>Seeing what foreign savings or a salary are worth in your home currency</li>
+    <li>Comparing home loans across countries, together with the <a href="/mortgage/">mortgage calculator</a></li>
+  </ul>
+  <p>
+    Interest rates are one of the forces that move currencies. <a href="/blog/en-global-rate-hikes-taiwan/">This article</a> looks at how
+    rate rises abroad affect Taiwan. The rates on this page are for reference only and should not be used for trading.
+  </p>
+</ToolGuide>

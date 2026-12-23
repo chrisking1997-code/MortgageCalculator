@@ -104,18 +104,5 @@ const breadcrumbLd = {
       </aside>
   </article>
 
-<script is:inline define:vars={{ counterpart, isEn }}>
-    document.addEventListener('DOMContentLoaded', () => {
-        const selector = document.getElementById('language-selector');
-        if (!selector) return;
-        selector.value = isEn ? 'en' : 'zh-tw';
-        selector.addEventListener('change', (e) => {
-            const wantEn = e.target.value === 'en';
-            if (wantEn !== isEn && counterpart) {
-                window.location.href = `/blog/${counterpart}/`;
-            }
-        });
-    });
-</script>
 
 </BaseLayout>

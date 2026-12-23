@@ -1,5 +1,10 @@
 ---
-const { title = "多國房貸利息試算中心" } = Astro.props;
+interface Props { title?: string; lang?: string; alternates?: Record<string, string>; toggleInPlace?: boolean }
+const { title = 'SmartUtilBox', lang = 'zh-TW', alternates, toggleInPlace = false } = Astro.props;
+const en = lang === 'en';
+// The language menu goes to the other version of this page, or to that language's start page.
+const zhHref = alternates?.['zh-TW'] ?? '/blog/';
+const enHref = alternates?.en ?? '/en/';
 ---
 
 <header class="bg-slate-900 text-white py-4 px-6 shadow-md border-b border-slate-800 flex justify-between items-center sticky top-0 z-20 flex-shrink-0">
@@ -15,28 +20,21 @@ const { title = "多國房貸利息試算中心" } = Astro.props;
         <a href="/blog/" class="text-white hover:text-white transition-colors font-medium text-sm lg:text-base underline" data-i18n="nav-guide">理財專欄</a>
         <div class="flex items-center space-x-2">
             <span class="text-slate-300 text-sm font-medium">Language:</span>
-            <select id="language-selector" aria-label="Language" class="bg-white text-slate-900 font-semibold text-sm rounded border-2 border-slate-300 outline-none px-2 py-1 border border-slate-700 focus:ring focus:ring-slate-400 focus:outline-none">
-                <option value="zh-tw">中文</option>
-                <option value="en">English</option>
+            <select id="language-selector" aria-label="Language" data-zh-tw={zhHref} data-en={enHref} data-current={en ? 'en' : 'zh-tw'} class="bg-white text-slate-900 font-semibold text-sm rounded border-2 border-slate-300 outline-none px-2 py-1 border border-slate-700 focus:ring focus:ring-slate-400 focus:outline-none">
+                <option value="zh-tw" selected={!en}>中文</option>
+                <option value="en" selected={en}>English</option>
             </select>
         </div>
     </div>
 </header>
 
-<script is:inline>
-document.addEventListener('DOMContentLoaded', () => {
-    const langSelector = document.getElementById('language-selector');
-    if (langSelector) {
-        const savedLang = localStorage.getItem('calc-lang');
-        if (savedLang && (savedLang === 'zh-tw' || savedLang === 'en')) {
-            langSelector.value = savedLang;
-        }
-
-        langSelector.addEventListener('change', (e) => {
-            localStorage.setItem('calc-lang', e.target.value);
-            // Dynamic translation logic happens within specific pages if needed
-            // OR global reload if structured that way.
-        });
-    }
-});
-</script>
+{!toggleInPlace && <script is:inline>
+(() => {
+    const menu = document.getElementById('language-selector');
+    // Browsers may restore an old choice on reload or when going back
+    window.addEventListener('pageshow', () => { menu.value = menu.dataset.current; });
+    menu.addEventListener('change', () => {
+        window.location.href = menu.value === 'en' ? menu.dataset.en : menu.dataset.zhTw;
+    });
+})();
+</script>}

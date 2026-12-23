@@ -1,0 +1,28 @@
+---
+import dict from '../../i18n/contact';
+import { langPaths, alternatesFor } from '../../lib/i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { enMeta } from '../../i18n/meta';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta['contact'];
+Astro.locals.i18n = dict[en ? 'en' : 'zh-tw'];
+---
+<BaseLayout
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor(m.path)}
+    title={en ? m.title : "聯絡我們 | SmartUtilBox"}
+    description={en ? m.description : "對網站工具有建議、發現計算錯誤，或想詢問合作與服務，歡迎透過表單與我們聯繫。"}
+    currentPath="/contact"
+    headerTitle={en ? m.header : "聯絡我們"}
+>
+    <div class="px-4 py-8 max-w-7xl mx-auto space-y-8">
+         <section class="py-12 lg:py-20 px-4 sm:px-6 lg:px-8"> <div class="max-w-3xl mx-auto bg-white rounded-2xl  border-none p-6 sm:p-10"> <div class="mb-10 text-center"> <h1 class="text-3xl font-bold text-slate-900 mb-4" data-i18n="contact-h1">聯絡我們</h1> <p class="text-slate-500 leading-relaxed text-lg" data-i18n="contact-desc"> 發現計算錯誤、想建議新工具或文章主題，或是有合作提案，都歡迎寫信給我們。<br class="hidden sm:block"/>本站不提供個別投資建議，請不要在表單中填寫帳號、身分證字號等敏感資料。 </p> </div> <form id="contact-form" action="https://formspree.io/f/xvzvlvwa" method="POST" class="space-y-6"> <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true"> <div> <label for="name" class="block text-sm font-medium text-slate-800 mb-1" data-i18n="contact-name">姓名 (Name) *</label> <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border-none focus:ring-2 focus:ring-slate-400 focus:border-slate-400  outline-none transition-shadow" placeholder={en ? 'Your name' : '王小明'}> </div> <div> <label for="email" class="block text-sm font-medium text-slate-800 mb-1" data-i18n="contact-email">Email *</label> <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border-none focus:ring-2 focus:ring-slate-400 focus:border-slate-400  outline-none transition-shadow" placeholder="example@email.com"> </div> <div> <label for="message" class="block text-sm font-medium text-slate-800 mb-1" data-i18n="contact-message">訊息內容 *</label> <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-lg border-none focus:ring-2 focus:ring-slate-400 focus:border-slate-400  outline-none transition-shadow resize-y" placeholder={en ? 'For a calculation problem, include the tool name and the numbers you entered' : '如果是回報計算問題，請附上工具名稱與你輸入的數字'}></textarea> </div> <div class="pt-4"> <button type="submit" class="w-full bg-slate-800 hover:bg-slate-700 text-white shadow-md font-bold py-4 px-8 rounded-lg shadow-md transition duration-300 transform hover:-translate-y-0.5 text-lg" data-i18n="contact-submit"> 送出訊息 </button> </div> </form> </div> </section>
+
+    </div>
+</BaseLayout>
+
+<script is:inline define:vars={{ i18n: dict }}>
+/* Utilities */ function getLang() { return document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'zh-tw'; } function t(key) { return i18n[getLang()][key] || key; } function updateTranslations() { document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.getAttribute('data-i18n'); if (i18n[getLang()][key]) { if (el.tagName === 'INPUT' && el.type === 'button') { el.value = i18n[getLang()][key]; } else if (el.tagName === 'DIV' || el.tagName === 'P' || el.tagName === 'H1') { el.innerHTML = i18n[getLang()][key]; } else { el.textContent = i18n[getLang()][key]; } } }); } document.addEventListener('DOMContentLoaded', () => { /* Auto-fill email from URL parameter */ const urlParams = new URLSearchParams(window.location.search); const emailParam = urlParams.get('email'); if (emailParam) { document.getElementById('email').value = emailParam; } /* Initial render */ updateTranslations(); });
+</script>

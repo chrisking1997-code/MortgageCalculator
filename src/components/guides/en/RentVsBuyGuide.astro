@@ -1,0 +1,43 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'Is renting just paying someone else\'s mortgage?', a: 'Only partly true. In the early years most of a mortgage payment is interest, which is also money you never get back. A renter keeps the down payment and can invest it. Which side wins depends on house price growth, the mortgage rate, rent and investment returns.' },
+  { q: 'Does the calculator include property tax and repairs?', a: 'No. It leaves out buying and selling costs, property tax, insurance, service charges and maintenance, all of which make owning more expensive. Entering a slightly lower house price growth rate is a simple way to allow for them.' },
+  { q: 'Why does the renter\'s portfolio sometimes shrink?', a: 'Rent usually rises while a fixed mortgage payment does not. Once rent is higher than the mortgage payment, the calculator takes the difference out of the renter\'s investments every month.' },
+  { q: 'What time horizon should I use?', a: 'Use the number of years you realistically expect to stay. Buying and selling a home is expensive, so a short stay tends to favour renting.' },
+];
+---
+<ToolGuide lang="en" title="What this rent vs buy calculator compares" faqs={faqs}>
+  <p>It follows two people with the same money and compares their <strong>net worth</strong> after a number of years:</p>
+  <ul>
+    <li><strong>The buyer</strong> pays the down payment and takes out a mortgage. Net worth = home value − remaining loan.</li>
+    <li><strong>The renter</strong> invests the down payment instead, and also invests the difference in any month when the mortgage would cost more than the rent. Net worth = value of the investments.</li>
+  </ul>
+  <h3>The calculation</h3>
+  <ul>
+    <li>The mortgage is a standard repayment loan at a fixed rate.</li>
+    <li>The home value and the rent each grow once a year at the rates you enter.</li>
+    <li>The renter's investments grow monthly at the annual return ÷ 12. If rent is higher than the mortgage payment, the shortfall comes out of the investments.</li>
+  </ul>
+  <h3>How to read the result</h3>
+  <p>
+    Small changes in the assumptions can reverse the answer. House price growth has the largest effect, because the buyer's gain applies to
+    the whole property while only the down payment was their own money. The same effect works against the buyer when prices fall.
+    Run at least three cases: flat prices, modest growth and strong growth, each with a cautious and an optimistic investment return.
+  </p>
+  <p>
+    The renting case also assumes you really do invest the down payment and the monthly savings. If you would spend them, the comparison no
+    longer holds. A mortgage forces you to save, and owning brings stability that a net worth figure does not capture.
+  </p>
+  <h3>Costs that are not included</h3>
+  <ul>
+    <li>Agent and legal fees, stamp duty or transfer tax, and capital gains tax</li>
+    <li>Property tax, insurance, service charges, renovation and repairs</li>
+    <li>Investment fees and tax, and any tax relief on mortgage interest</li>
+  </ul>
+  <p>
+    To look more closely at the loan itself, including extra payments or a rate that changes, use the
+    <a href="/mortgage/">mortgage calculator</a>. For how loans differ between countries, see
+    <a href="/blog/en-mortgage-systems-compared/">Taiwan, US and UK mortgages compared</a>.
+  </p>
+</ToolGuide>

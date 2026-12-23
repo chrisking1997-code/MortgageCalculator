@@ -1,0 +1,41 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'How do you calculate a weighted average return?', a: 'Multiply each asset\'s value by its expected return, add the results and divide by the total value. For example, $50,000 in stocks at 8% and $50,000 in cash at 1% gives ($4,000 + $500) ÷ $100,000 = 4.5%.' },
+  { q: 'How much cash is too much?', a: 'There is no fixed limit. The tool shows a reminder when cash is over 30% of the total. First set aside an emergency fund, often three to twelve months of spending, and any money you will need soon, such as a house deposit. That money should be somewhere safe.' },
+  { q: 'Why is there a warning when one asset is over 30%?', a: 'If a single stock, property or asset type makes up a large part of your wealth, a problem there affects everything. The message is a prompt to take another look. It does not mean you have to change anything.' },
+  { q: 'Is my data uploaded?', a: 'No. Whether you type the numbers or import a CSV file, everything is processed in your own browser.' },
+];
+---
+<ToolGuide lang="en" title="Weighted return: how it is calculated and what it tells you" faqs={faqs}>
+  <p>
+    You may know the return on each investment without knowing how your money is doing as a whole. This tool puts stocks, bonds, deposits,
+    cash and property in one list, then works out each one's share and the <strong>weighted average return</strong> of the total.
+  </p>
+  <h3>The calculation</h3>
+  <ul>
+    <li>Allocation = value of the asset ÷ total value</li>
+    <li>Weighted return = sum of (value × expected return) ÷ total value</li>
+  </ul>
+  <p>The expected returns are your own estimates. The tool does not predict how any asset will perform.</p>
+  <h3>What is cash drag?</h3>
+  <p>
+    Suppose half of a $100,000 portfolio is in stocks you expect to return 8%, and half sits in an account paying 1%. The whole portfolio is
+    then expected to return only 4.5%. After 2% to 3% inflation, not much is left. That effect is called cash drag.
+  </p>
+  <p>
+    Cash still has an important job: covering emergencies and spending you know is coming. The part worth questioning is the money beyond
+    that which has been sitting untouched for years. <a href="/blog/en-cash-drag/">This article on cash drag</a> goes into more detail.
+  </p>
+  <h3>Importing a CSV file</h3>
+  <p>
+    Download the sample file to see the format. Your file needs either a value column, or both a quantity and a price column. Ticker and
+    asset class are optional. Check the currency first, because all values are added together as if they were in the same one.
+  </p>
+  <h3>Before you rely on the result</h3>
+  <ul>
+    <li>Assets with a higher expected return usually carry a higher chance of loss. A weighted return says nothing about risk.</li>
+    <li>Property and collectables are hard to value, and slow and costly to sell.</li>
+    <li>The tool organises your numbers. It does not recommend an allocation.</li>
+  </ul>
+</ToolGuide>
