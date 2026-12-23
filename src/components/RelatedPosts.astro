@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import { relatedTo } from '../lib/topics';
+interface Props { id: string }
+const { id } = Astro.props;
+const en = id.startsWith('en-');
+const all = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const { posts, tools } = relatedTo(id, all.map((p) => p.id));
+const items = posts.map((p) => all.find((x) => x.id === p)!);
+---
+<nav class="mt-10" aria-label={en ? 'Related' : '延伸閱讀'}>
+  <h2 class="text-xl font-serif font-bold text-slate-900 mb-4">{en ? 'Run your own numbers' : '用你的數字算算看'}</h2>
+  <div class="flex flex-wrap gap-3 mb-8">
+    {tools.map((t) => (
+      <a href={t.href} class="px-4 py-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold transition-colors">{en ? t.en : t.zh}</a>
+    ))}
+  </div>
+  <h2 class="text-xl font-serif font-bold text-slate-900 mb-4">{en ? 'Related articles' : '延伸閱讀'}</h2>
+  <ul class="grid gap-4 sm:grid-cols-3">
+    {items.map((p) => (
+      <li>
+        <a href={`/blog/${p.id}/`} class="block h-full p-4 rounded-xl border border-slate-200 hover:border-emerald-600 transition-colors text-sm font-semibold text-slate-800 leading-relaxed">{p.data.title}</a>
+      </li>
+    ))}
+  </ul>
+</nav>

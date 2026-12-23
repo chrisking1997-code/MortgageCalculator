@@ -38,16 +38,16 @@ const faqs = [
         </fieldset>
 
         <label class="block text-sm font-medium text-slate-800">本人全年薪資（元）
-          <input id="salary" inputmode="numeric" data-money value="800,000" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <input id="salary" inputmode="decimal" data-money value="800,000" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
         </label>
         <label id="spouse-row" class="hidden text-sm font-medium text-slate-800">配偶全年薪資（元）
-          <input id="spouseSalary" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <input id="spouseSalary" inputmode="decimal" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
         </label>
         <label class="block text-sm font-medium text-slate-800">其他所得（利息、租金收入等，元）
-          <input id="otherIncome" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <input id="otherIncome" inputmode="decimal" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
         </label>
         <label class="block text-sm font-medium text-slate-800">全年勞退自提金額（元）
-          <input id="pensionSelf" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <input id="pensionSelf" inputmode="decimal" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
           <span class="text-xs text-slate-400">每月工資 6% 範圍內，可從薪資所得中扣除</span>
         </label>
 
@@ -62,10 +62,10 @@ const faqs = [
         <p class="text-xs text-slate-400 -mt-2">70 歲以上的人（含本人、配偶或受扶養親屬）適用較高的免稅額，填在右邊即可，不要重複計入左邊。</p>
 
         <label class="block text-sm font-medium text-slate-800">全年房租支出（租屋自住、全家無自有房屋，元）
-          <input id="rentPaid" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <input id="rentPaid" inputmode="decimal" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
         </label>
         <label class="block text-sm font-medium text-slate-800">列舉扣除額合計（不列舉填 0，元）
-          <input id="itemised" inputmode="numeric" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
+          <input id="itemised" inputmode="decimal" data-money value="0" class="mt-1 w-full rounded-md border border-slate-200 p-2 text-right" />
           <span class="text-xs text-slate-400">保險費、醫藥費、捐贈、房貸利息等；低於標準扣除額時自動改用標準扣除額</span>
         </label>
       </form>
@@ -171,8 +171,9 @@ const faqs = [
 
   document.querySelectorAll<HTMLInputElement>('input[data-money]').forEach((el) => {
     el.addEventListener('input', () => {
-      const digits = el.value.replace(/[^\d]/g, '');
-      el.value = digits ? Number(digits).toLocaleString('en-US') : '';
+      const [int, ...dec] = el.value.replace(/[^\d.]/g, '').split('.');
+      const head = int ? Number(int.slice(0, 15)).toLocaleString('en-US') : '';
+      el.value = head + (dec.length ? '.' + dec.join('').slice(0, 2) : '');
     });
   });
   document.getElementById('tax-form')!.addEventListener('input', render);

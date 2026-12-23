@@ -8,9 +8,17 @@
   --font-sans: "Inter", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
 }
 
+/* Keep anchor targets clear of the sticky header */
+html { scroll-padding-top: 5.5rem; }
+
 ::-webkit-scrollbar { width: 8px; height: 8px; }
 ::-webkit-scrollbar-track { background: #f1f5f9; }
 ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 .hide-scrollbar::-webkit-scrollbar { display: none; }
 .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Wide article tables scroll inside themselves instead of stretching the page on phones */
+@media (max-width: 640px) {
+  .prose table { display: block; overflow-x: auto; }
+}

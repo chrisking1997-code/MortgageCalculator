@@ -7,8 +7,9 @@
             <span data-i18n="lead-desc">新工具上線或新文章發布時，我們會寄一封簡短的 Email 通知你。</span>
         </p>
         <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="https://formspree.io/f/xvzvlvwa" method="POST">
+            <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
             <input type="hidden" name="_subject" value="SmartUtilBox 電子報訂閱" />
-            <input type="email" name="email" placeholder="Email" required
+            <input type="email" name="email" placeholder="Email" aria-label="Email" required
                 class="flex-1 px-4 py-3 rounded-xl border-2 border-slate-700 bg-slate-800 text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500 transition-colors" />
             <button type="submit"
                 class="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-medium transition-colors shadow-lg">

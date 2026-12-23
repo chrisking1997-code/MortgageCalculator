@@ -36,6 +36,7 @@ const site = Astro.site ?? new URL('https://www.smartutilbox.com');
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 const canonical = new URL(path, site).href;
 const siteName = 'SmartUtilBox';
+const ogImage = new URL('/og-image.png', site).href;
 const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 
@@ -47,7 +48,7 @@ const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <title>{title}</title>
     <meta name="description" content={description} id="page-desc">
     <link rel="canonical" href={canonical}>
-    {noindex && <meta name="robots" content="noindex, follow">}
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'max-image-preview:large'}>
     {alternates && Object.entries(alternates).map(([hl, href]) => (
       <link rel="alternate" hreflang={hl} href={new URL(href, site).href} />
     ))}
@@ -60,7 +61,11 @@ const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta property="og:description" content={description}>
     <meta property="og:url" content={canonical}>
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'zh_TW'}>
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content={ogImage}>
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content={ogImage}>
     <meta name="twitter:title" content={title}>
     <meta name="twitter:description" content={description}>
 
@@ -71,13 +76,13 @@ const ldList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6136031692984392" crossorigin="anonymous"></script>
     {ldList.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
 </head>
-<body class="bg-slate-50 text-slate-700 font-sans antialiased flex h-screen overflow-hidden">
+<body class="bg-slate-50 text-slate-700 font-sans antialiased flex min-h-screen">
     <Sidebar currentPath={currentPath} />
 
-    <div class="flex-1 flex flex-col h-full overflow-hidden relative">
+    <div class="flex-1 min-w-0 flex flex-col relative">
         <Header title={headerTitle} />
 
-        <main class="flex-1 overflow-y-auto p-4 lg:p-8 bg-slate-50">
+        <main class="flex-1 p-4 lg:p-8 bg-slate-50">
             <slot />
             <SiteFooter />
         </main>
@@ -91,7 +96,7 @@ const globalI18n = {
         'nav-cat-finance': '投資與金融',
         'nav-group-tools': '實用工具',
         'nav-group-diag': '深度財務診斷',
-        'nav-group-services': '顧問與服務',
+        'nav-group-services': '專欄與關於',
         'nav-home': '首頁',
         'nav-mortgage': '多國房貸試算中心',
         'nav-exchange': '匯率換算',
@@ -130,7 +135,7 @@ const globalI18n = {
         "home-tool-portfolio-title": "投資組合加權報酬",
         "home-tool-portfolio-desc": "計算資產佔比與加權報酬率，看出閒置現金的拖累。",
         "home-tool-exchange-title": "匯率換算",
-        "home-tool-exchange-desc": "主要貨幣即時匯率換算，出國與跨國匯款前先算一下。",
+        "home-tool-exchange-desc": "主要貨幣參考匯率換算（每日更新），出國與跨國匯款前先算一下。",
         "home-tool-tax-title": "所得稅試算",
         "home-tool-tax-desc": "依 115 年度額度估算 2027 年報稅要繳多少，含租屋與勞退自提。",
         "home-posts-title": "最新文章",
@@ -158,7 +163,7 @@ const globalI18n = {
         'nav-cat-finance': 'Investment & Finance',
         'nav-group-tools': 'Tools',
         'nav-group-diag': 'Financial Diagnosis',
-        'nav-group-services': 'Advisory & Services',
+        'nav-group-services': 'Blog & About',
         'nav-home': 'Home',
         'nav-mortgage': 'Mortgage Calculator',
         'nav-exchange': 'Exchange Rates',
@@ -197,7 +202,7 @@ const globalI18n = {
         "home-tool-portfolio-title": "Portfolio Weighted Return",
         "home-tool-portfolio-desc": "Calculate allocation and weighted return, and spot cash drag.",
         "home-tool-exchange-title": "Currency Converter",
-        "home-tool-exchange-desc": "Convert between major currencies with live reference rates.",
+        "home-tool-exchange-desc": "Convert between major currencies with daily reference rates.",
         "home-tool-tax-title": "Taiwan Income Tax",
         "home-tool-tax-desc": "Estimate tax for the 2026 income year (filed May 2027), including rent and pension deductions.",
         "home-posts-title": "Latest articles",
@@ -246,6 +251,23 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
-
+<script is:inline>
+/* Keep number fields inside their min/max. Runs in the capture phase, before each page's own
+   handlers, so a huge value (e.g. 1,000,000 years) never reaches a calculation loop. */
+document.addEventListener('input', (e) => {
+    const el = e.target;
+    if (!(el instanceof HTMLInputElement) || el.type !== 'number' || el.value === '') return;
+    if (el.max !== '' && Number(el.value) > Number(el.max)) el.value = el.max;
+    if (el.min !== '' && Number(el.min) >= 0 && Number(el.value) < 0) el.value = el.min;
+}, true);
+document.addEventListener('change', (e) => {
+    const el = e.target;
+    if (!(el instanceof HTMLInputElement) || el.type !== 'number') return;
+    const before = el.value;
+    if (el.value === '' || Number(el.value) < Number(el.min || -Infinity)) el.value = el.min !== '' && Number(el.min) >= 0 ? el.min : (el.value === '' ? '0' : el.min);
+    if (el.step === '' || el.step === '1') el.value = String(Math.trunc(Number(el.value)));
+    if (el.value !== before) el.dispatchEvent(new Event('input', { bubbles: true }));
+}, true);
+</script>
 </body>
 </html>

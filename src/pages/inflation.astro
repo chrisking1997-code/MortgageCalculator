@@ -32,11 +32,11 @@ import ChartLib from '../components/ChartLib.astro';
                             <form id="inflation-form" class="space-y-5">
                                 <div>
                                     <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="inf-label-cash">目前現金存款</label>
-                                    <input type="text" id="inf-cash" inputmode="numeric" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value="1,000,000">
+                                    <input type="text" id="inf-cash" inputmode="decimal" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value="1,000,000">
                                 </div>
                                 <div>
                                     <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="inf-label-rate">預估年通膨率 (%)</label>
-                                    <input type="number" id="inf-rate" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value="3.0" min="0" step="0.1">
+                                    <input type="number" id="inf-rate" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value="3.0" min="0" max="100" step="0.1">
                                     <p class="text-xs text-gray-500 mt-2 flex items-start leading-relaxed">
                                         <span class="mr-1">💡</span>
                                         <span><strong>參考值：</strong>歐美主要央行長期通膨目標為 <strong>2%</strong>；台灣歷史長期平均約落在 <strong>1.5% - 2%</strong>。若欲保守推演未來的實質購買力流失，建議填寫 <strong>2.5% - 3%</strong>。</span>
@@ -72,7 +72,7 @@ import ChartLib from '../components/ChartLib.astro';
                 <!-- Business Logic Banner (Lead Generation) -->
                 <div class="mt-12 bg-white rounded-2xl p-8 sm:p-12 shadow-lg shadow-slate-200/50 border border-slate-100 text-center relative overflow-hidden">
                     <h3 class="text-2xl sm:text-3xl font-serif font-bold mb-4 text-slate-900" data-i18n="inf-cta-title">別讓通膨吃掉你的辛勞</h3>
-                    <p class="text-slate-600 mb-8 text-lg max-w-2xl mx-auto" data-i18n="inf-cta-desc">現金是抗通膨能力最差的資產。立刻使用投資組合 X-Ray，或預約專業顧問，建立抗通膨的實體資產護城河。</p>
+                    <p class="text-slate-600 mb-8 text-lg max-w-2xl mx-auto" data-i18n="inf-cta-desc">用投資組合 X-Ray 檢查你的現金比例，看看有多少資產正暴露在通膨的影響之下。</p>
                     <a href="/portfolio-roi/" class="inline-block bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-10 rounded-full transition-transform transform hover:scale-105 shadow-md text-lg">
                         <span data-i18n="inf-cta-btn">前往投資組合 X-Ray</span>
                     </a>
@@ -155,7 +155,7 @@ window.__origTitle = document.title;
                 'inf-result-loss': '🔻 蒸發價值：[LOSS]',
 
                 'inf-cta-title': '別讓通膨吃掉你的辛勞',
-                'inf-cta-desc': '現金是抗通膨能力最差的資產。立刻使用投資組合 X-Ray，或預約專業顧問，建立抗通膨的實體資產護城河。',
+                'inf-cta-desc': '用投資組合 X-Ray 檢查你的現金比例，看看有多少資產正暴露在通膨的影響之下。',
                 'inf-cta-btn': '前往投資組合 X-Ray',
 
             },
@@ -174,7 +174,7 @@ window.__origTitle = document.title;
                 'inf-result-loss': '🔻 Value Evaporated: [LOSS]',
 
                 'inf-cta-title': 'Don\'t Let Inflation Eat Your Hard Work',
-                'inf-cta-desc': 'Cash is the worst asset for fighting inflation. Use our Portfolio X-Ray immediately, or book an expert advisor to build a moat of real assets against inflation.',
+                'inf-cta-desc': 'Use the Portfolio X-Ray to check how much of your money sits in cash and is exposed to inflation.',
                 'inf-cta-btn': 'Go to Portfolio X-Ray',
 
             }
@@ -191,8 +191,8 @@ window.__origTitle = document.title;
         }
 
         function formatNumberWithCommas(value) {
-            const num = value.toString().replace(/\D/g, "");
-            return num.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+            const [int, ...dec] = String(value).replace(/[^\d.]/g, "").split(".");
+            return int.slice(0, 15).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (dec.length ? "." + dec.join("").slice(0, 2) : "");
         }
 
         function formatCurrency(value) {
