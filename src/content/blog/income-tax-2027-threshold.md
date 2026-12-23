@@ -3,6 +3,13 @@ title: '2027 年報稅（115 年度所得）新額度：年收多少免稅？上
 description: "2027 年 5 月申報 115 年度綜所稅，免稅額、標準扣除額與薪資特別扣除額都調高。本文整理新額度，試算單身上班族年收入 60 萬、80 萬、120 萬的稅額，以及租屋族的差別。"
 pubDate: 2026-11-18
 author: "老 K"
+sources:
+  - title: "財政部：115 年度綜合所得稅免稅額、扣除額與課稅級距"
+    url: "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=34b463dc8f1b49f29d440d92a6fd5139"
+  - title: "財政部臺北國稅局：綜合所得稅各項額度"
+    url: "https://www.ntbt.gov.tw/multiplehtml/f4e3899a499b4f05821af5a5afadd2f5"
+  - title: "財政部：房屋租金支出特別扣除額與排富規定"
+    url: "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=68f012b9ab154e7a8c672cd6dca08ffd"
 ---
 2027 年 5 月要申報的是 **115 年度（2026 年）**的綜合所得稅。因為物價累積上漲達到調整門檻，這次幾項重要的額度都調高了。對上班族來說，代表同樣的薪水，可能會少繳一點稅。
 

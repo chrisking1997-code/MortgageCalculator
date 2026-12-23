@@ -50,6 +50,26 @@ export const enMeta = {
     title: 'Contact | SmartUtilBox',
     description: 'Report a calculation error, suggest a calculator or article, or get in touch about working together.',
   },
+  about: {
+    path: '/about/', header: 'About',
+    title: 'About SmartUtilBox: How the Calculators Work and Who Writes the Articles',
+    description: 'Who runs SmartUtilBox, how each calculator works, how articles are written and sourced, and how the site is funded.',
+  },
+  'privacy-policy': {
+    path: '/privacy-policy/', header: 'Privacy Policy',
+    title: 'Privacy Policy | SmartUtilBox',
+    description: 'How SmartUtilBox handles the numbers you enter, contact forms, traffic statistics, Google AdSense cookies and your choices.',
+  },
+  terms: {
+    path: '/terms/', header: 'Terms & Disclaimer',
+    title: 'Terms of Service and Disclaimer | SmartUtilBox',
+    description: 'Terms for using SmartUtilBox. Calculators and articles are for education and are not investment, tax or legal advice.',
+  },
+  blog: {
+    path: '/blog/', header: 'Articles',
+    title: 'Personal Finance Articles: Mortgages, Interest Rates, Saving and Investing | SmartUtilBox',
+    description: 'Plain-English articles that work through mortgages, interest rate changes, inflation, saving and investing with real numbers, from a Taiwan-based writer.',
+  },
 } as const;
 
 export const enWebApp = (key: keyof typeof enMeta) => ({

@@ -5,6 +5,7 @@
 export const bilingualPaths = [
   '/', '/mortgage/', '/compound/', '/dca-calculator/', '/rent-vs-buy/', '/inflation/', '/fire/',
   '/portfolio-roi/', '/exchange/', '/income-tax/', '/contact/',
+  '/about/', '/privacy-policy/', '/terms/', '/blog/',
 ];
 
 export const langPaths = () => [{ params: { lang: undefined } }, { params: { lang: 'en' } }];
@@ -15,6 +16,5 @@ export const alternatesFor = (path: string) => ({ 'zh-TW': path, en: `/en${path}
 /** Where a link inside an English page should point: the English version when there is one. */
 export function toEnglishHref(href: string): string {
   const [, path, rest] = /^([^?#]*)(.*)$/.exec(href)!;
-  if (path === '/blog/') return '/en/#articles';
   return bilingualPaths.includes(path) ? `/en${path}${rest}` : href;
 }

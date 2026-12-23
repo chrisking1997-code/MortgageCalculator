@@ -10,10 +10,10 @@ const getActiveClass = (path: string) => {
 
 <div id="sidebar-overlay" class="fixed inset-0 bg-black/70 z-30 hidden lg:hidden"></div>
 
-<aside id="sidebar" class="bg-white w-64 flex-shrink-0 border-r border-slate-100 flex flex-col transition-transform transform -translate-x-full lg:translate-x-0 fixed inset-y-0 left-0 z-40 lg:sticky lg:top-0 lg:block h-screen overflow-y-auto hide-scrollbar">
+<aside id="sidebar" class="bg-white w-64 flex-shrink-0 border-r border-slate-100 flex flex-col transition-transform transform -translate-x-full lg:translate-x-0 fixed inset-y-0 left-0 z-40 lg:sticky lg:top-0 lg:block h-dvh overflow-y-auto overscroll-contain hide-scrollbar">
     <div class="p-6 border-b border-slate-200 flex justify-between items-center">
-        <h2 class="text-2xl font-serif font-bold text-slate-900">SmartUtilBox</h2>
-        <button id="close-sidebar" aria-label="關閉選單 Close menu" class="lg:hidden text-slate-400 hover:text-white focus:outline-none">
+        <a href="/" class="text-2xl font-serif font-bold text-slate-900">SmartUtilBox</a>
+        <button id="close-sidebar" aria-label="關閉選單 Close menu" class="lg:hidden -mr-2 w-11 h-11 flex items-center justify-center text-slate-500 hover:text-slate-900">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
         </button>
     </div>
@@ -89,16 +89,22 @@ const getActiveClass = (path: string) => {
             function openSidebar() {
                 sidebar.classList.remove('-translate-x-full');
                 sidebarOverlay.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                openSidebarBtn.setAttribute('aria-expanded', 'true');
+                closeSidebarBtn.focus();
             }
 
             function closeSidebar() {
                 sidebar.classList.add('-translate-x-full');
                 sidebarOverlay.classList.add('hidden');
+                document.body.style.overflow = '';
+                openSidebarBtn.setAttribute('aria-expanded', 'false');
             }
 
             if(openSidebarBtn) openSidebarBtn.addEventListener('click', openSidebar);
             if(closeSidebarBtn) closeSidebarBtn.addEventListener('click', closeSidebar);
             sidebarOverlay.addEventListener('click', closeSidebar);
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSidebar(); });
         }
     });
 </script>

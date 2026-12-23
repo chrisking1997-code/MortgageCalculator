@@ -1,5 +1,12 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { langPaths, alternatesFor } from '../../lib/i18n';
+import { enMeta } from '../../i18n/meta';
+import AboutEn from '../../components/pages/AboutEn.astro';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta['about'];
 
 const tools = [
   ['/mortgage/', '多國房貸試算', '本息平均攤還公式；台灣模式支援寬限期（只繳利息）後以剩餘年限重新攤還，美國模式支援每月額外還款，英國模式計算蜜月期利率轉標準浮動利率（SVR）。'],
@@ -15,13 +22,16 @@ const tools = [
 ---
 
 <BaseLayout
-    title="關於 SmartUtilBox｜理財試算工具的計算方式與編輯原則"
-    description="SmartUtilBox 是免費的個人理財試算工具網站。這裡說明本站的經營方式、各工具的計算方法、資料來源與內容編輯原則。"
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor(m.path)}
+    title={en ? m.title : '關於 SmartUtilBox｜理財試算工具的計算方式與編輯原則'}
+    description={en ? m.description : 'SmartUtilBox 是免費的個人理財試算工具網站。這裡說明本站的經營方式、各工具的計算方法、資料來源與內容編輯原則。'}
     currentPath="/about"
-    headerTitle="關於本站"
+    headerTitle={en ? m.header : '關於本站'}
 >
     <div class="max-w-3xl mx-auto py-6">
         <article class="bg-white p-6 sm:p-10 rounded-2xl shadow-md border border-slate-100 prose prose-slate max-w-none">
+            {en ? <AboutEn /> : <Fragment>
             <h1>關於 SmartUtilBox</h1>
             <p>
                 SmartUtilBox 是一個免費、免註冊的個人理財試算工具網站。我們相信，買房、還房貸、存退休金這些重大決定，
@@ -44,7 +54,7 @@ const tools = [
             <h2>你的資料留在你的裝置上</h2>
             <p>
                 所有試算都在你的瀏覽器中以 JavaScript 完成，你輸入的金額、利率等數字不會傳送到我們的伺服器，也不會被儲存。
-                網站只會在你的瀏覽器記住語言偏好。廣告與流量分析相關的 Cookie 使用方式，請見<a href="/privacy-policy/">隱私權政策</a>。
+                廣告相關的 Cookie 使用方式，請見<a href="/privacy-policy/">隱私權政策</a>。
             </p>
 
             <h2>各工具的計算方式</h2>
@@ -64,7 +74,8 @@ const tools = [
                 <li><strong>教育，而非推薦：</strong>文章說明觀念與計算方法，不推薦買賣任何特定股票、基金、保險或其他金融商品。</li>
                 <li><strong>標示個人經驗：</strong>作者分享自己的投資紀錄時（例如威士忌原桶、樂高），會明確標示為個人經驗，並說明風險與流動性等限制。</li>
                 <li><strong>數字可驗算：</strong>文章中的範例盡量附上假設與公式，你可以用本站工具自行重算。</li>
-                <li><strong>持續修正：</strong>如果你發現計算錯誤或過時的資訊，歡迎<a href="/contact/">告訴我們</a>，我們會儘快更正。</li>
+                <li><strong>以官方資料為準：</strong>談到政策、利率與稅務的文章，會在文末列出資料來源。</li>
+                <li><strong>持續修正：</strong>如果你發現計算錯誤或過時的資訊，歡迎<a href="/contact/">告訴我們</a>，我們會儘快更正，並在文章標示更新日期。</li>
             </ul>
 
             <h2>網站如何維持營運</h2>
@@ -75,6 +86,7 @@ const tools = [
 
             <h2>聯絡我們</h2>
             <p>對工具有建議、發現錯誤，或想詢問合作，請使用<a href="/contact/">聯絡表單</a>。</p>
+            </Fragment>}
         </article>
     </div>
 </BaseLayout>

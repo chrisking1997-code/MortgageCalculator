@@ -4,6 +4,11 @@ pubDate: 2026-11-18
 description: "台灣的機動利率與寬限期、美國的 30 年固定利率、英國每 2～5 年重新議價的固定方案。本文用表格與實際試算比較三國房貸制度，說明利率上升時誰受影響最大。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "Freddie Mac：每週房貸利率調查（英文）"
+    url: "https://www.freddiemac.com/pmms"
+  - title: "MoneyHelper：英國轉貸與固定期到期說明（英文）"
+    url: "https://www.moneyhelper.org.uk/en/homes/buying-a-home/remortgaging-to-cut-costs"
 ---
 
 本站的[房貸試算](/mortgage/)支援台灣、美國、英國三種模式，因為這三個國家的房貸，從設計邏輯上就不一樣。了解這些差異，不論是考慮海外置產、比較貸款條件，或只是看懂國際財經新聞，都很有幫助。

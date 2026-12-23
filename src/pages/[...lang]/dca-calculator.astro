@@ -272,7 +272,7 @@ function calculateDCA() {
 
         if (month % 12 === 0) {
             const year = month / 12;
-            labels.push(`Year ${year}`);
+            labels.push(document.documentElement.lang === 'en' ? `Year ${year}` : `第 ${year} 年`);
             principalData.push(totalPrincipal);
             profitData.push(currentBalance - totalPrincipal);
         }

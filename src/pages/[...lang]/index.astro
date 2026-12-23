@@ -23,7 +23,7 @@ const tools = [
 const posts = (await getCollection('blog'))
   .filter((p) => p.id.startsWith('en-') === en)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, en ? undefined : 4);
+  .slice(0, 4);
 ---
 
 <BaseLayout
@@ -75,7 +75,7 @@ const posts = (await getCollection('blog'))
                     </li>
                 ))}
             </ul>
-            {!en && <a href="/blog/" class="inline-block mt-4 text-emerald-700 font-bold hover:text-emerald-600"><span data-i18n="home-posts-more">看全部文章 →</span></a>}
+            <a href="/blog/" class="inline-block mt-2 py-3 text-emerald-700 font-bold hover:text-emerald-600"><span data-i18n="home-posts-more">看全部文章 →</span></a>
         </section>
 
         <section class="grid md:grid-cols-3 gap-6 text-sm text-slate-600">

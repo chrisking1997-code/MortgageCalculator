@@ -3,6 +3,9 @@ title: '實測：買樂高真的比買股票賺嗎？我用數據算給你看'
 description: "常聽說「投資絕版樂高的報酬率跑贏 S&P 500」。本文把出場成本、存放成本與流動性放進試算，比較樂高與定期定額 ETF，說明樂高每年至少要漲多少才划算。"
 pubDate: 2026-06-01
 updatedDate: 2026-11-14
+sources:
+  - title: "Dobrynskaya 與 Kishilova：LEGO: The Toy of Smart Investors（英文研究論文）"
+    url: "https://wp.hse.ru/data/2020/09/16/1583081489/80FE2020.pdf"
 ---
 最近另類資產很紅，甚至有國外研究說「投資絕版樂高的報酬率跑贏 S&P 500」。身為一個只相信數據的人，我決定把這件事放進模型裡算算看。
 

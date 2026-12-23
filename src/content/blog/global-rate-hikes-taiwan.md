@@ -5,6 +5,13 @@ updatedDate: 2026-12-17
 description: "聯準會 2026 年 9 月升息、英國央行 11 月跟進，台灣央行 12 月也可能升息半碼。本文整理國際利率轉向的現況，並說明它如何透過房貸、存款、匯率與投資影響台灣家庭。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "美國聯準會：FOMC 聲明（2026-12-09，英文）"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  - title: "英格蘭銀行：貨幣政策摘要與會議紀錄（2026 年 12 月，英文）"
+    url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  - title: "中央銀行：理監事聯席會議外界關心之議題（2026-12-17）"
+    url: "https://www.cbc.gov.tw/dl-231292-2dd1baa2e4e04b37a021ee715060a0f1.html"
 ---
 
 > **2026 年 12 月 17 日更新：** 三家央行的 12 月決策都已公布——美國聯準會 12 月 9 日**再升息一碼**，利率區間調到 4.00%～4.25%；台灣央行 12 月 17 日**升息半碼**，重貼現率調為 2.125%（詳見〈[央行升息半碼到 2.125%](/blog/cbc-rate-hike-dec-2026/)〉）；英格蘭銀行 12 月 17 日則以 5 比 4 的投票結果**意外維持 4% 不變**。下文為 11 月撰寫時的內容。

@@ -1,10 +1,15 @@
 ---
 title: "美國房貸利率超過 7%：30 年和 15 年固定利率差多少？每月多還 300 美元能省多少"
 pubDate: 2026-11-18
-updatedDate: 2026-12-17
+updatedDate: 2026-12-23
 description: "Freddie Mac 統計 2026 年 11 月中美國 30 年期固定房貸平均利率 7.11%。本文用 40 萬美元貸款比較 30 年與 15 年期、試算提前還款的效果，並說明美國「長期固定利率」與台灣機動利率的差別。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "Freddie Mac：每週房貸利率調查（英文）"
+    url: "https://www.freddiemac.com/pmms"
+  - title: "美國聯準會：FOMC 聲明（2026-12-09，英文）"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
 ---
 
 > **2026 年 12 月 17 日更新：** 美國聯準會 12 月 9 日**再升息一碼**，聯邦基金利率目標區間調到 4.00%～4.25%，是今年第二次升息。房貸利率會受到市場預期影響，最新數字請參考 Freddie Mac 每週公布的調查。下文的利率數字為 11 月中的資料。
@@ -21,6 +26,11 @@ language: "zh-tw"
 |---|---|---|
 | 每月本息 | 約 2,691 美元 | 約 3,473 美元 |
 | 總利息 | 約 56.9 萬美元 | 約 22.5 萬美元 |
+
+<figure class="chart">
+<figcaption><strong>40 萬美元房貸的總利息</strong>利率為 Freddie Mac 2026 年 11 月 12 日當週平均值</figcaption>
+<img src="/charts/us-30-vs-15.svg" alt="長條圖：30 年固定利率 7.11% 的總利息約 56.9 萬美元，15 年固定利率 6.45% 約 22.5 萬美元" width="320" height="100" loading="lazy" decoding="async">
+</figure>
 
 15 年期每月多繳約 **780 美元**，但總利息少了約 **34.4 萬美元**。30 年期的好處是彈性：每月最低應繳較低，有餘裕時再多還。
 

@@ -4,6 +4,11 @@ pubDate: 2026-12-17
 description: "央行 2026 年 12 月放寬房市信用管制，取消自然人第二戶購屋貸款成數上限。本文說明改了什麼、銀行實際會怎麼核貸，並用 1,500 萬元的例子試算第二間房的月付金、租金與持有成本。"
 author: "老 K"
 language: "zh-tw"
+sources:
+  - title: "中央銀行：理監事聯席會議外界關心之議題（2026-12-17）"
+    url: "https://www.cbc.gov.tw/dl-231292-2dd1baa2e4e04b37a021ee715060a0f1.html"
+  - title: "財政部：房屋稅 2.0 改革重點"
+    url: "https://www.mof.gov.tw/house/multiplehtml/fb9a2a1b9efa426bb0cc7802e1a8da91"
 ---
 
 > 本文撰寫於 2026 年 12 月 17 日。管制內容以中央銀行公告為準，實際貸款條件以各銀行核貸結果為準。

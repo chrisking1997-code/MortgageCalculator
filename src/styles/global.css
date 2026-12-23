@@ -20,5 +20,32 @@ html { scroll-padding-top: 5.5rem; }
 
 /* Wide article tables scroll inside themselves instead of stretching the page on phones */
 @media (max-width: 640px) {
-  .prose table { display: block; overflow-x: auto; }
+  .prose table { display: block; overflow-x: auto; font-size: 0.875em; }
+  .prose :is(th, td) { min-width: 4em; padding-inline: 0.35em; }
+  .prose :is(th, td):first-child { min-width: 4.8em; }
+
+  /* Calculator tables: tighter cells so more columns fit */
+  main table:not(.prose table) :is(th, td) { padding-inline: 0.4rem; font-size: 0.8125rem; }
+
+  /* Calculators nest several padded boxes; keep only the outer padding on phones */
+  main > div.px-4, main > div > section.px-4 { padding-inline: 0; }
+  main > div.py-8 { padding-top: 0.5rem; }
+  main > div > section.py-12:not([class*="bg-"]) { padding-block: 0.5rem; }
 }
+
+/* Playfair's default digits sit at different heights, which makes amounts hard to read */
+.font-serif { font-variant-numeric: lining-nums; }
+
+/* Phones and tablets: comfortable tap targets, and 16px fields so iOS does not zoom in on focus */
+@media (max-width: 1023px) {
+  :is(input, select, textarea):not([type="radio"], [type="checkbox"]) { font-size: 1rem; min-height: 2.75rem; }
+  main button { min-height: 2.75rem; min-width: 2.75rem; }
+  main label:has(> input[type="radio"]) { padding-block: 0.6rem; }
+}
+
+/* Article charts */
+.chart { max-width: 28rem; margin-inline: auto; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 0.75rem; }
+.chart figcaption { margin: 0 0 0.5rem; font-size: 0.95rem; line-height: 1.5; color: #475569; }
+.chart figcaption strong { display: block; color: #0f172a; }
+.chart img { width: 100%; height: auto; margin: 0; }
+@media (max-width: 640px) { .chart { padding: 0.75rem; } }

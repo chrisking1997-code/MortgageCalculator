@@ -1,16 +1,28 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { langPaths, alternatesFor } from '../../lib/i18n';
+import { enMeta } from '../../i18n/meta';
+import TermsEn from '../../components/pages/TermsEn.astro';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta['terms'];
 ---
 <BaseLayout
-    title="服務條款 | SmartUtilBox"
-    description="SmartUtilBox 網站使用條款與免責聲明。"
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor(m.path)}
+    title={en ? m.title : '服務條款 | SmartUtilBox'}
+    description={en ? m.description : 'SmartUtilBox 網站使用條款與免責聲明。'}
+    ads={false}
     currentPath="/terms"
-    headerTitle="服務條款"
+    headerTitle={en ? m.header : '服務條款'}
 >
-    <div class="px-4 py-8 max-w-7xl mx-auto space-y-8">
+    <div class="px-4 py-8 max-w-4xl mx-auto space-y-8">
 
-        <div class="bg-white p-8 sm:p-12 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100">
-            <h1 class="text-3xl font-serif font-bold text-slate-900 mb-8 border-b border-slate-100 pb-4">服務條款與免責聲明 (Terms of Service)</h1>
+        <div class="bg-white p-6 sm:p-12 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100">
+            {en ? <TermsEn /> : <Fragment>
+            <h1 class="text-3xl font-serif font-bold text-slate-900 mb-2">服務條款與免責聲明</h1>
+            <p class="text-sm text-slate-500 mb-8 border-b border-slate-100 pb-4">最後更新：2026 年 12 月</p>
 
             <div class="space-y-8 text-slate-700 leading-relaxed">
                 <section>
@@ -48,12 +60,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                     <p>本網站上的所有內容，包括但不限於文字、圖表、使用者介面、視覺介面與電腦程式碼，皆受著作權、商標權及其他智慧財產權法律保護。未經事先書面許可，您不得隨意複製、修改、散布或進行商業利用。</p>
                 </section>
 
+                <section>
+                    <h2 class="text-xl font-semibold text-slate-900 mb-3">8. 語言版本</h2>
+                    <p>本網站提供中文與英文版本。兩種版本的條款內容如有不一致，以中文版為準。</p>
+                </section>
+
             </div>
+            </Fragment>}
         </div>
 
     </div>
 </BaseLayout>
 
-<script is:inline>
-
-</script>

@@ -1,7 +1,7 @@
 ---
 title: "Choosing a Mortgage Without Regret: Loan Term, Grace Periods and Extra Payments Explained"
 pubDate: 2026-04-15
-updatedDate: 2026-11-23
+updatedDate: 2026-12-23
 author: "SmartUtilBox"
 description: "A mortgage is more than its monthly payment. We compare total interest on a NT$10 million loan over 20, 30 and 40 years, explain the cost of grace periods, the effect of US-style extra payments, rate stress tests and what share of income is safe."
 language: "en"
@@ -20,6 +20,11 @@ A longer term lowers the monthly payment, but total interest rises sharply. For 
 | 20 years | about NT$51,541 | about NT$2.37 million |
 | 30 years | about NT$37,970 | about NT$3.67 million |
 | 40 years | about NT$31,345 | about NT$5.05 million |
+
+<figure class="chart">
+<figcaption><strong>Total interest by loan term</strong>NT$10 million at 2.2%, equal monthly payments</figcaption>
+<img src="/charts/mortgage-term-en.svg" alt="Bar chart: total interest is about NT$2.37 million over 20 years, NT$3.67 million over 30 years and NT$5.05 million over 40 years" width="320" height="150" loading="lazy" decoding="async">
+</figure>
 
 Going from 30 to 40 years cuts the payment by only about NT$6,600 a month but adds about **NT$1.38 million** in interest.
 

@@ -1,0 +1,59 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { langPaths, alternatesFor } from '../../../lib/i18n';
+import { enMeta } from '../../../i18n/meta';
+import { topics } from '../../../lib/topics';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta.blog;
+const posts = (await getCollection('blog'))
+  .filter((p) => p.id.startsWith('en-') === en)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const slugOf = (id: string) => (en ? id.slice(3) : id);
+const groups = topics.map((t) => ({ ...t, posts: posts.filter((p) => t.slugs.includes(slugOf(p.id))) })).filter((g) => g.posts.length);
+const listed = new Set(groups.flatMap((g) => g.posts));
+const other = posts.filter((p) => !listed.has(p));
+if (other.length) groups.push({ id: 'more', zh: '其他文章', en: 'More articles', tools: [], slugs: [], posts: other });
+---
+
+<BaseLayout
+  lang={en ? 'en' : 'zh-TW'}
+  alternates={alternatesFor(m.path)}
+  title={en ? m.title : '理財專欄｜房貸、利率、存錢與投資文章 | SmartUtilBox'}
+  description={en ? m.description : '用實際數字談房貸、升息、通膨、存錢、報稅與投資。每篇都寫出假設條件，可以用本站的試算工具自己驗算。'}
+  currentPath="/blog"
+  headerTitle={en ? m.header : '理財專欄'}
+>
+  <div class="max-w-4xl mx-auto">
+    <h1 class="text-3xl font-serif font-bold text-slate-900">{en ? 'Articles' : '理財專欄'}</h1>
+    <p class="mt-2 text-slate-600 leading-relaxed">
+      {en
+        ? 'Home loans, interest rates, saving and investing, worked through with real numbers. Each article states its assumptions, so you can check them with the calculators.'
+        : '用實際數字談房貸、升息、存錢與投資。每篇都寫出假設條件，你可以用本站的試算工具自己驗算。'}
+      {' '}<a href="/about/#author" class="underline text-emerald-700">{en ? 'About the author' : '關於作者老 K'}</a>
+    </p>
+    <nav class="flex flex-wrap gap-2 mt-5" aria-label={en ? 'Topics' : '文章主題'}>
+      {groups.map((g) => (
+        <a href={`#${g.id}`} class="px-4 py-2.5 rounded-full bg-white border border-slate-300 text-sm font-medium text-slate-700 hover:border-emerald-600">{en ? g.en : g.zh} ({g.posts.length})</a>
+      ))}
+    </nav>
+    {groups.map((g) => (
+      <section id={g.id} class="mt-10">
+        <h2 class="text-2xl font-serif font-bold text-slate-900 mb-4">{en ? g.en : g.zh}</h2>
+        <ul class="bg-white rounded-xl shadow-md divide-y divide-slate-100">
+          {g.posts.map((p) => (
+            <li>
+              <a href={`/blog/${p.id}/`} class="block p-5 sm:p-6 group">
+                <h3 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-emerald-700">{p.data.title}</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">{p.data.description}</p>
+                <time datetime={p.data.pubDate.toISOString().slice(0, 10)} class="block mt-2 text-xs text-slate-500">{p.data.pubDate.toISOString().slice(0, 10)}</time>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

@@ -1,7 +1,7 @@
 ---
 title: "How Many Years to Double Your Money? The Rule of 72 and Its Limits"
 pubDate: 2026-04-01
-updatedDate: 2026-11-23
+updatedDate: 2026-12-23
 author: "SmartUtilBox"
 description: "\"When will my money double?\" The Rule of 72 lets you estimate it in your head: 72 ÷ annual return = years to double. Includes an accuracy table, the inflation version of the rule, and how to handle monthly investing."
 language: "en"
@@ -31,6 +31,11 @@ It works because of compounding: each year's return is added to the principal an
 | 8% | 9 years | 9.0 years |
 | 10% | 7.2 years | 7.3 years |
 | 12% | 6 years | 6.1 years |
+
+<figure class="chart">
+<figcaption><strong>Years needed to double your money</strong>Exact values from the compound interest formula</figcaption>
+<img src="/charts/rule-of-72-en.svg" alt="Bar chart: 69.7 years at 1% a year, 35.0 at 2%, 17.7 at 4%, 11.9 at 6%, 9.0 at 8% and 7.3 at 10%" width="320" height="300" loading="lazy" decoding="async">
+</figure>
 
 Between 4% and 12% the rule is almost exact. At very low returns (such as 1%) it slightly overstates the time, but it is still good enough for a quick judgement.
 
