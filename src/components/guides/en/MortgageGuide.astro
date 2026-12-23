@@ -1,0 +1,50 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'Does paying a little extra each month really save much interest?', a: 'Yes. Extra payments go straight to principal, so every later month is charged interest on a smaller balance. On a $400,000 loan at 6.5% over 30 years, an extra $300 a month clears the loan about 7.5 years early and saves roughly $150,000 in interest. Check first that your loan has no prepayment penalty, and keep an emergency fund.' },
+  { q: 'What is the SVR on a UK mortgage?', a: 'SVR stands for Standard Variable Rate, the lender\'s default rate. Most UK borrowers take a two- or five-year deal at a lower rate. If you do not arrange a new deal before it ends, you move to the SVR, which is usually higher. That is why many homeowners remortgage before the deal expires.' },
+  { q: 'What is a grace period on a Taiwan mortgage?', a: 'During a grace period you pay only interest and the principal does not fall. When it ends, the full principal has to be repaid over the years that remain, so the monthly payment jumps and total interest is higher.' },
+  { q: 'How much of my income should go on a mortgage?', a: 'A common rule of thumb is to keep housing payments within about a third of household income. It is only a guide. Other debts, job security and how you would cope with a higher rate matter just as much.' },
+  { q: 'Does the payment include property tax and insurance?', a: 'No. The result covers principal and interest only. Property tax, home insurance, mortgage insurance, service charges and arrangement fees are extra, and in some areas they add a lot to the monthly cost.' },
+];
+---
+<ToolGuide lang="en" title="How the mortgage calculator works" faqs={faqs}>
+  <p>
+    Mortgages work differently from country to country, so this calculator has three modes: a <strong>US</strong> fixed-rate loan with
+    optional extra payments, a <strong>UK</strong> loan with an introductory rate that reverts to the lender's SVR, and a
+    <strong>Taiwan</strong> loan with an interest-only grace period.
+  </p>
+  <h3>The formula</h3>
+  <p>
+    Monthly payment = P × r × (1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1], where P is the loan amount, r is the annual rate divided
+    by 12 and n is the number of months. Each month, interest is charged on the remaining balance first. Whatever is left of the payment
+    reduces the principal, which is why early payments are mostly interest.
+  </p>
+  <h3>US example: paying extra</h3>
+  <p>
+    A $400,000 loan at 6.5% over 30 years costs about $2,528 a month and about $510,000 in total interest. Add $300 a month and the loan
+    is cleared in 269 months instead of 360, with total interest of about $361,000.
+  </p>
+  <h3>UK example: when the fixed deal ends</h3>
+  <p>
+    Borrow £300,000 over 25 years with a two-year deal at 4.5% and you pay about £1,667 a month. If you then drift onto a 7.5% SVR, the
+    remaining £286,000 or so is spread over 23 years and the payment rises to about £2,181.
+  </p>
+  <h3>Taiwan example: using a grace period</h3>
+  <p>
+    On NT$10 million at 2.06% over 30 years, the normal payment is about NT$37,263 a month. With a three-year grace period you pay about
+    NT$17,167 at first, then about NT$40,265 for the remaining 27 years. Total interest rises by roughly NT$250,000.
+  </p>
+  <h3>Before you rely on the result</h3>
+  <ul>
+    <li>Rates are assumed to stay the same within each stage. Most Taiwan loans and all UK trackers move with the central bank rate.</li>
+    <li>Try a rate one or two percentage points higher and see whether the payment is still comfortable.</li>
+    <li>UK lenders may calculate interest slightly differently, for example daily, so a real quote can differ by a few pounds.</li>
+  </ul>
+  <p>
+    For background, read <a href="/blog/en-mortgage-systems-compared/">how mortgages differ in Taiwan, the US and the UK</a>,
+    <a href="/blog/en-uk-base-rate-remortgage/">what a higher Bank Rate means for remortgaging</a> or
+    <a href="/blog/en-us-30-year-fixed-mortgage/">30-year versus 15-year US loans</a>. Still deciding whether to buy at all? Try the
+    <a href="/rent-vs-buy/">rent vs buy calculator</a>.
+  </p>
+</ToolGuide>

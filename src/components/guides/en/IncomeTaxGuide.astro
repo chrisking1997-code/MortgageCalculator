@@ -1,0 +1,48 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+import { TAX_YEAR_115 as T } from '../../../lib/incomeTax';
+const n = (v: number) => `NT$${v.toLocaleString('en-US')}`;
+const faqs = [
+  { q: 'I am a foreigner. Does this calculator apply to me?', a: 'It applies if you are a tax resident, which for foreign nationals generally means spending 183 days or more in Taiwan during the calendar year. Non-residents do not use these brackets or deductions: tax is normally withheld at a flat rate, 18% for most salary income. If you arrived or left part-way through the year, your exemption and standard deduction may be prorated, which this calculator does not do.' },
+  { q: 'How much can I earn before paying income tax?', a: 'A single employee using the standard deduction pays no tax on a salary of up to NT$464,000: NT$101,000 exemption + NT$136,000 standard deduction + NT$227,000 salary deduction. With the full rent deduction the figure is NT$644,000.' },
+  { q: 'Who can claim the rent deduction?', a: 'It is capped at NT$180,000 per household. You must live in the rented home in Taiwan, no one in the household may own a home in Taiwan, and you should keep the lease and proof of payment. Households whose tax rate is 20% or more cannot claim it. The calculator checks the rate for you.' },
+  { q: 'What is the voluntary pension contribution?', a: 'Employees covered by the Labor Pension Act can choose to pay up to 6% of their monthly wage into their own pension account. That amount is taken off taxable salary. Not every foreign employee is covered, so ask your employer first.' },
+  { q: 'When do I file?', a: 'Income earned from January to December 2026 is filed in May 2027. Local National Taxation Bureau offices can help foreign taxpayers. Their calculation is the one that counts.' },
+];
+---
+<ToolGuide lang="en" title="How Taiwan income tax is calculated" faqs={faqs}>
+  <p>
+    Taiwan taxes individuals on income for the calendar year. The return due in May 2027 covers 2026, which is year 115 in Taiwan's own
+    calendar, so official documents call it 115年度. This calculator uses the Ministry of Finance amounts for that year:
+  </p>
+  <ul>
+    <li><strong>Personal exemption:</strong> {n(T.exemption)} per person, or {n(T.exemptionSenior)} from age 70</li>
+    <li><strong>Standard deduction:</strong> {n(T.standardSingle)} single, {n(T.standardMarried)} for a married couple</li>
+    <li><strong>Salary deduction:</strong> up to {n(T.salaryDeductionCap)} for each earner</li>
+    <li><strong>Rent deduction:</strong> up to {n(T.rentDeductionCap)} per household</li>
+  </ul>
+  <h3>The formula</h3>
+  <p>
+    Taxable income = gross income − exemptions − standard or itemised deduction − special deductions<br />
+    Tax = taxable income × rate − progressive difference
+  </p>
+  <p>The progressive difference is a shortcut. It gives the same answer as taxing each slice of income at its own rate.</p>
+  <h3>Examples for a single person</h3>
+  <ul>
+    <li><strong>Salary NT$800,000, no rent deduction:</strong> taxable income NT$336,000, tax NT$16,800.</li>
+    <li><strong>Same salary, rent of NT$180,000 or more:</strong> taxable income NT$156,000, tax NT$7,800.</li>
+    <li><strong>Salary NT$1,200,000, no rent deduction:</strong> taxable income NT$736,000, tax NT$45,620.</li>
+  </ul>
+  <h3>What is not included</h3>
+  <ul>
+    <li>Prorated amounts for people who were in Taiwan for only part of the year</li>
+    <li>The basic living expense adjustment, which can lower tax for larger families</li>
+    <li>Special deductions for preschool children, long-term care, savings interest and others</li>
+    <li>The choice of taxing dividends or a spouse's salary separately</li>
+    <li>Special tax relief for foreign professionals, overseas income and tax treaties</li>
+  </ul>
+  <p>
+    Use the result as an estimate, and confirm the final amount with the tax filing system or a National Taxation Bureau office. If you earn
+    or save in another currency, the <a href="/exchange/">currency converter</a> may help.
+  </p>
+</ToolGuide>

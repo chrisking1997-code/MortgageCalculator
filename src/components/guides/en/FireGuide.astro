@@ -1,0 +1,43 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'What is the 4% rule?', a: 'It comes from US research on retirement withdrawals. Someone who withdrew 4% of a stock and bond portfolio in the first year, then raised that amount with inflation, did not run out of money in most historical 30-year periods. Turned around, it gives a target of 25 times annual spending. It is a rule of thumb and not a guarantee.' },
+  { q: 'Is 4% safe if I retire early?', a: 'The research looked at 30-year retirements. If your money has to last 40 or 50 years, many people plan on 3% to 3.5% instead, which means saving about 28 to 33 times annual spending.' },
+  { q: 'Does the target include inflation?', a: 'No. It is based on what you spend today. To allow for inflation, enter a real return (expected return minus inflation), or work out what your spending will be in the year you retire.' },
+  { q: 'Should I count a state pension?', a: 'You can. Subtract the expected monthly pension from your monthly spending and calculate again. Remember that pensions start at a set age, so an early retiree still needs enough to cover the years before that.' },
+];
+---
+<ToolGuide lang="en" title="How the FIRE calculator works" faqs={faqs}>
+  <p>
+    FIRE stands for Financial Independence, Retire Early. The idea is to build up enough invested money that it can cover your living costs,
+    so that working becomes a choice.
+  </p>
+  <h3>The calculation</h3>
+  <ol>
+    <li><strong>Target:</strong> monthly spending × 12 × 25, from the 4% rule.</li>
+    <li><strong>Monthly investment:</strong> income − spending.</li>
+    <li><strong>Time:</strong> starting from what you have already invested, the balance grows by the annual return ÷ 12 each month and your monthly investment is added, until it reaches the target.</li>
+  </ol>
+  <p>Plan A and Plan B use the same income and spending with different returns, so you can see how much depends on that one assumption.</p>
+  <h3>Example</h3>
+  <p>Spending $4,000 a month gives a target of $1.2 million. With $100,000 already invested and $2,000 added each month:</p>
+  <ul>
+    <li><strong>2% return:</strong> about 30.8 years</li>
+    <li><strong>5% return:</strong> about 21.3 years</li>
+    <li><strong>7% return:</strong> about 17.9 years</li>
+  </ul>
+  <p>
+    Higher returns come with bigger swings, and a crash just before or after you retire does the most damage. Spending is easier to control,
+    and cutting it helps twice: you invest more each month and you need a smaller target.
+  </p>
+  <h3>Before you rely on the result</h3>
+  <ul>
+    <li>The return is assumed to be constant. Markets are not.</li>
+    <li>Health care, insurance and long-term care may cost more later in life than they do today.</li>
+    <li>Withdrawals may be taxed, which raises the amount you need.</li>
+  </ul>
+  <p>
+    The most common mistake is forgetting inflation. <a href="/blog/en-fire-inflation-blindspot/">This article on the FIRE inflation blind spot</a>
+    works through the numbers, and the <a href="/inflation/">inflation calculator</a> lets you try your own.
+  </p>
+</ToolGuide>

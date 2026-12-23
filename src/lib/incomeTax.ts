@@ -33,9 +33,9 @@ export interface TaxInput {
   otherIncome: number;
   /** Voluntary labour pension contributions (勞退自提) for filer + spouse, excluded from salary. */
   pensionSelf: number;
-  /** Dependants under 70. */
+  /** All dependants, whatever their age. */
   dependants: number;
-  /** Dependants (or filer/spouse) aged 70 or over, counted in place of an ordinary exemption. */
+  /** How many of the filer, spouse and dependants are 70 or over; they get the higher exemption. */
   seniors: number;
   /** Itemised deductions total; 0 means use the standard deduction. */
   itemised: number;

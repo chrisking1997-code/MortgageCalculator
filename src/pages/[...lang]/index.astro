@@ -1,7 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import LeadCapture from '../components/LeadCapture.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeadCapture from '../../components/LeadCapture.astro';
+
+import { langPaths, alternatesFor } from '../../lib/i18n';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
 
 const tools = [
   { href: '/mortgage/', icon: '🏦', key: 'mortgage', title: '多國房貸試算', desc: '台灣寬限期、美國提前還款、英國蜜月期轉 SVR，算出月付金、總利息與還款明細。' },
@@ -16,16 +21,18 @@ const tools = [
 ];
 
 const posts = (await getCollection('blog'))
-  .filter((p) => !p.id.startsWith('en-'))
+  .filter((p) => p.id.startsWith('en-') === en)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 4);
+  .slice(0, en ? undefined : 4);
 ---
 
 <BaseLayout
-    title="SmartUtilBox｜免費理財試算工具：房貸、複利、通膨、FIRE"
-    description="免費線上理財試算工具箱：多國房貸、複利滾存、定期定額、買房 vs 租房、通膨購買力、FIRE 提早退休與投資組合分析。所有計算在瀏覽器本地完成。"
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor('/')}
+    title={en ? 'SmartUtilBox: Free Mortgage, Compound Interest, Inflation and FIRE Calculators' : "SmartUtilBox｜免費理財試算工具：房貸、複利、通膨、FIRE"}
+    description={en ? 'Free financial calculators with no sign-up: mortgages in the US, UK and Taiwan, rent vs buy, compound interest, inflation, FIRE, portfolio return, currency and Taiwan income tax.' : "免費線上理財試算工具箱：多國房貸、複利滾存、定期定額、買房 vs 租房、通膨購買力、FIRE 提早退休與投資組合分析。所有計算在瀏覽器本地完成。"}
     currentPath="/"
-    jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", "name": "SmartUtilBox", "inLanguage": "zh-TW" }}
+    jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", "name": "SmartUtilBox", "inLanguage": en ? "en" : "zh-TW" }}
 >
     <div class="px-2 sm:px-4 py-6 max-w-6xl mx-auto space-y-14">
 
@@ -55,7 +62,7 @@ const posts = (await getCollection('blog'))
             </div>
         </section>
 
-        <section class="bg-white rounded-3xl p-6 md:p-10 shadow-md border border-slate-100">
+        <section id="articles" class="bg-white rounded-3xl p-6 md:p-10 shadow-md border border-slate-100">
             <h2 class="text-2xl font-serif font-bold text-slate-900 mb-6"><span data-i18n="home-posts-title">最新文章</span></h2>
             <ul class="divide-y divide-slate-100">
                 {posts.map((p) => (
@@ -68,7 +75,7 @@ const posts = (await getCollection('blog'))
                     </li>
                 ))}
             </ul>
-            <a href="/blog/" class="inline-block mt-4 text-emerald-700 font-bold hover:text-emerald-600"><span data-i18n="home-posts-more">看全部文章 →</span></a>
+            {!en && <a href="/blog/" class="inline-block mt-4 text-emerald-700 font-bold hover:text-emerald-600"><span data-i18n="home-posts-more">看全部文章 →</span></a>}
         </section>
 
         <section class="grid md:grid-cols-3 gap-6 text-sm text-slate-600">

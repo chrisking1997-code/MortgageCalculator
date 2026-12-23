@@ -1,0 +1,39 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'What does purchasing power mean?', a: 'It is what a sum of money can actually buy, expressed in today\'s prices. If prices rise 3% a year, $100,000 in 20 years will buy only what about $55,000 buys today.' },
+  { q: 'What inflation rate should I use?', a: 'The US Federal Reserve and the Bank of England both target 2% over the long run, so 2% is a reasonable middle case and 3% a more cautious one. Actual inflation can be well above target for several years.' },
+  { q: 'Does a savings account protect me from inflation?', a: 'Only if the interest after tax is higher than inflation. If your account pays 1.5% and prices rise 2.5%, your savings lose about 1% of their buying power every year. Savings accounts are still the right place for emergency money, because it is safe and easy to reach.' },
+  { q: 'Is my own inflation rate the same as the official one?', a: 'Probably not. Official figures measure an average basket of goods. If you spend more on things that rise faster, such as rent, childcare or medical care, your own costs may go up more quickly.' },
+];
+---
+<ToolGuide lang="en" title="How to calculate the effect of inflation" faqs={faqs}>
+  <h3>The formula</h3>
+  <p>
+    Future purchasing power = amount today ÷ (1 + inflation rate)<sup>years</sup>. The calculator applies this for each year and draws the
+    decline as a curve.
+  </p>
+  <h3>Example: $100,000 kept in cash for 20 years</h3>
+  <ul>
+    <li><strong>2% inflation:</strong> it will buy what about $67,300 buys today, a loss of about a third.</li>
+    <li><strong>3% inflation:</strong> it will buy what about $55,400 buys today, a loss of almost half.</li>
+  </ul>
+  <p>
+    One percentage point makes a difference of nearly $12,000 here. This is why long plans, retirement above all, should always be checked
+    in today's money.
+  </p>
+  <h3>Real return</h3>
+  <p>
+    To see whether savings or an investment keeps up, compare its return with inflation. A quick estimate is return − inflation. The exact
+    version is (1 + return) ÷ (1 + inflation) − 1. A negative real return means your money buys less each year, even though the balance
+    is rising.
+  </p>
+  <h3>Before you rely on the result</h3>
+  <ul>
+    <li>Inflation is assumed to be the same every year. In reality it moves around.</li>
+    <li>Interest and investment growth are not included. Use the <a href="/compound/">compound interest calculator</a> to project a future balance first, then convert it here.</li>
+  </ul>
+  <p>
+    Planning for retirement? Read <a href="/blog/en-fire-inflation-blindspot/">how inflation changes a FIRE target</a>.
+  </p>
+</ToolGuide>

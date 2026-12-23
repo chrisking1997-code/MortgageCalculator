@@ -1,0 +1,41 @@
+---
+import ToolGuide from '../../ToolGuide.astro';
+const faqs = [
+  { q: 'Does dollar-cost averaging guarantee a profit?', a: 'No. Investing a fixed amount each month spreads out your purchase prices and lowers the risk of putting everything in at a peak. If the investment falls over the long run, you still lose money.' },
+  { q: 'Is a lump sum better than investing monthly?', a: 'If you already have the cash and markets rise over time, investing it all at once has produced higher average results in the past, because the money is invested for longer. Monthly investing is easier to stick with and suits people who invest from their salary.' },
+  { q: 'How do I include dividends?', a: 'If you reinvest dividends, add the dividend yield to the price growth you expect and enter the total. If you spend them, enter price growth only.' },
+  { q: 'How much should I invest each month?', a: 'Work backwards from a goal. Choose a target and a number of years, then change the monthly amount until the final total gets close. The FIRE calculator can help you choose a retirement target.' },
+];
+---
+<ToolGuide lang="en" title="How the monthly investing calculator works" faqs={faqs}>
+  <p>
+    Dollar-cost averaging (DCA) means investing the same amount on a regular schedule, whatever the market is doing. You buy more units when
+    prices are low and fewer when they are high. This calculator combines a starting amount with monthly contributions and shows, year by
+    year, how much of the total is your own money and how much is growth.
+  </p>
+  <h3>The calculation</h3>
+  <p>
+    Monthly return = annual return ÷ 12. Each month: new balance = previous balance × (1 + monthly return) + monthly contribution.
+  </p>
+  <h3>Example: $300 a month for 20 or 30 years</h3>
+  <p>Assuming a 7% annual return and no starting amount:</p>
+  <ul>
+    <li><strong>20 years:</strong> $72,000 paid in, about $156,000 at the end.</li>
+    <li><strong>30 years:</strong> $108,000 paid in, about $366,000 at the end.</li>
+  </ul>
+  <p>
+    The extra ten years cost $36,000 more in contributions but add about $210,000 to the final value. That is why time invested is such a
+    big factor.
+  </p>
+  <h3>Before you rely on the result</h3>
+  <ul>
+    <li>7% is only an assumption. Markets can fall for years at a time, so test a lower figure as well.</li>
+    <li>Fund charges, trading fees and tax are not included.</li>
+    <li>The final value is in future money. The <a href="/inflation/">inflation calculator</a> converts it into today's terms.</li>
+    <li>Build an emergency fund first, so that you are not forced to sell when prices are down.</li>
+  </ul>
+  <p>
+    Related: <a href="/blog/en-cash-drag/">how idle cash holds back a portfolio</a> and the
+    <a href="/fire/">FIRE calculator</a>.
+  </p>
+</ToolGuide>

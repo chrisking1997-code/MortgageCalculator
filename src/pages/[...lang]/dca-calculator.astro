@@ -1,14 +1,25 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import DcaGuide from '../components/guides/DcaGuide.astro';
-import ChartLib from '../components/ChartLib.astro';
+import dict from '../../i18n/dca-calculator';
+import { langPaths, alternatesFor } from '../../lib/i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DcaGuide from '../../components/guides/DcaGuide.astro';
+import ChartLib from '../../components/ChartLib.astro';
+import DcaGuideEn from '../../components/guides/en/DcaGuide.astro';
+import { enMeta, enWebApp } from '../../i18n/meta';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta['dca-calculator'];
+Astro.locals.i18n = dict[en ? 'en' : 'zh-tw'];
 ---
 <BaseLayout
-    title="定期定額試算｜存股、ETF 長期投資複利計算 | SmartUtilBox"
-    description="定期定額與存股試算：輸入初始本金、每月投入金額、預期年化報酬與投資年數，看見投入本金與複利收益的逐年變化。"
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor(m.path)}
+    title={en ? m.title : "定期定額試算｜存股、ETF 長期投資複利計算 | SmartUtilBox"}
+    description={en ? m.description : "定期定額與存股試算：輸入初始本金、每月投入金額、預期年化報酬與投資年數，看見投入本金與複利收益的逐年變化。"}
     currentPath="/dca-calculator"
-    headerTitle="定期定額 / 存股複利試算"
-    jsonLd={{"@context": "https://schema.org", "@type": "WebApplication", "name": "定期定額試算", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "定期定額與存股試算：輸入初始本金、每月投入金額、預期年化報酬與投資年數，看見投入本金與複利收益的逐年變化。"}}
+    headerTitle={en ? m.header : "定期定額 / 存股複利試算"}
+    jsonLd={en ? enWebApp('dca-calculator') : {"@context": "https://schema.org", "@type": "WebApplication", "name": "定期定額試算", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "定期定額與存股試算：輸入初始本金、每月投入金額、預期年化報酬與投資年數，看見投入本金與複利收益的逐年變化。"}}
 >
 <ChartLib />
 
@@ -30,7 +41,7 @@ import ChartLib from '../components/ChartLib.astro';
                                     <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                         <span class="text-slate-500 sm:text-sm currency-symbol">$</span>
                                     </div>
-                                    <input type="text" inputmode="decimal" id="initial-principal" data-type="currency" class="block w-full pl-8 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right" value="100,000">
+                                    <input type="text" inputmode="decimal" id="initial-principal" data-type="currency" class="block w-full pl-8 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right" value={en ? '10,000' : '100,000'}>
                                 </div>
                             </div>
                             <div>
@@ -39,7 +50,7 @@ import ChartLib from '../components/ChartLib.astro';
                                     <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                         <span class="text-slate-500 sm:text-sm currency-symbol">$</span>
                                     </div>
-                                    <input type="text" inputmode="decimal" id="monthly-addition" data-type="currency" class="block w-full pl-8 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right" value="15,000">
+                                    <input type="text" inputmode="decimal" id="monthly-addition" data-type="currency" class="block w-full pl-8 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right" value={en ? '500' : '15,000'}>
                                 </div>
                             </div>
                             <div class="grid grid-cols-2 gap-4">
@@ -78,7 +89,7 @@ import ChartLib from '../components/ChartLib.astro';
             </div>
 
 
-            <!-- SEO & FAQ Section -->
+            {!en && (
             <div class="mt-12 bg-white p-8 sm:p-10 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100 mb-12 max-w-5xl mx-auto">
                 <h2 class="text-2xl font-serif font-bold text-slate-900 mb-6 border-b border-slate-100 pb-3">定期定額投資的優勢與複利效應</h2>
 
@@ -94,7 +105,7 @@ import ChartLib from '../components/ChartLib.astro';
                     </ul>
 
                     <h3 class="text-xl font-semibold text-slate-800 mt-4">複利效應 (Compound Interest) 的威力</h3>
-                    <p>愛因斯坦曾說：「複利是世界第八大奇蹟。」定期定額的另一大優勢在於將獲利再投資，讓錢為您工作。時間是複利最好的朋友，越早開始，您的資產成長軌跡越會呈現指數型上升。</p>
+                    <p>定期定額的另一大優勢在於將獲利再投資，讓錢為您工作。時間是複利最好的朋友，越早開始，您的資產成長軌跡越會呈現指數型上升。</p>
                     <ul class="list-disc pl-6 space-y-2 mt-2">
                         <li><strong>本金與利息的雙重成長：</strong> 每年的獲利在下一年會成為產生新獲利的本金。</li>
                         <li><strong>時間的槓桿：</strong> 投資年限拉長至 10 年、20 年以上，複利帶來的利潤往往會超越您的總投入本金。</li>
@@ -102,8 +113,9 @@ import ChartLib from '../components/ChartLib.astro';
                     </ul>
                 </div>
             </div>
+            )}
 
-            <DcaGuide />
+            {en ? <DcaGuideEn /> : <DcaGuide />}
 
 
             
@@ -111,49 +123,7 @@ import ChartLib from '../components/ChartLib.astro';
     </div>
 </BaseLayout>
 
-<script is:inline>
-window.__origTitle = document.title;
-
-
-const translations = {
-    'zh-tw': {
-        'doc-title': '定期定額 / 存股複利試算 | SmartUtilBox',
-        'header-title': '定期定額 / 存股複利試算',
-        'header-subtitle': '為您的財富建立長期的護城河',
-        'input-title': '試算設定',
-        'input-initial': '單筆初始投入',
-        'input-monthly': '每月定期定額',
-        'input-rate': '預期年化報酬率 (%)',
-        'input-years': '投資年限 (年)',
-        'chart-title': '資產成長軌跡',
-        'cta-text': '想知道通膨會吃掉多少成果？用通膨計算機換算成今天的購買力。',
-        'cta-btn': '了解進階配置',
-        'res-principal': '總投入本金',
-        'res-profit': '複利總獲利',
-        'res-total': '期末總資產',
-        'currency': 'TWD',
-        'locale': 'zh-TW',
-    },
-    'en': {
-        'doc-title': 'DCA Calculator | SmartUtilBox',
-        'header-title': 'DCA & Compound Interest Calculator',
-        'header-subtitle': 'Build a long-term moat for your wealth',
-        'input-title': 'Calculator Settings',
-        'input-initial': 'Initial Principal',
-        'input-monthly': 'Monthly Addition',
-        'input-rate': 'Expected Annual Rate (%)',
-        'input-years': 'Investment Term (Years)',
-        'chart-title': 'Wealth Growth Trajectory',
-        'cta-text': 'Wondering how much inflation will eat into the result? Convert it to today\'s purchasing power with the inflation calculator.',
-        'cta-btn': 'Explore Advanced Allocation',
-        'res-principal': 'Total Principal',
-        'res-profit': 'Compound Profit',
-        'res-total': 'Final Total Asset',
-        'currency': 'USD',
-        'locale': 'en-US',
-    }
-};
-
+<script is:inline define:vars={{ translations: dict }}>
 const sidebar = document.getElementById('sidebar');
 const openSidebarBtn = document.getElementById('open-sidebar');
 const closeSidebarBtn = document.getElementById('close-sidebar');
@@ -173,10 +143,7 @@ if(openSidebarBtn) openSidebarBtn.addEventListener('click', openSidebar);
 if(closeSidebarBtn) closeSidebarBtn.addEventListener('click', closeSidebar);
 if(sidebarOverlay) sidebarOverlay.addEventListener('click', closeSidebar);
 
-function getLang() {
-    const selector = document.getElementById('language-selector');
-    return selector ? selector.value : 'zh-tw';
-}
+function getLang() { return document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'zh-tw'; }
 
 function t(key) {
     const lang = getLang();
@@ -331,9 +298,7 @@ function updateTranslations() {
             el.textContent = translations[getLang()][key];
         }
     });
-
-    document.title = getLang() === 'en' ? t('doc-title') : window.__origTitle;
-    document.documentElement.lang = getLang();
+    
 
     const symbol = getLang() === 'zh-tw' ? '$' : '$';
     document.querySelectorAll('.currency-symbol').forEach(el => el.textContent = symbol);
@@ -342,18 +307,6 @@ function updateTranslations() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    const langSelector = document.getElementById('language-selector');
-    if (langSelector) {
-        const savedLang = localStorage.getItem('calc-lang');
-        if (savedLang && (savedLang === 'zh-tw' || savedLang === 'en')) {
-            langSelector.value = savedLang;
-        }
-        langSelector.addEventListener('change', (e) => {
-            localStorage.setItem('calc-lang', e.target.value);
-            updateTranslations();
-        });
-    }
-
     const inputs = document.querySelectorAll('#dca-form input');
     inputs.forEach(input => {
         if (input.getAttribute('data-type') === 'currency') {

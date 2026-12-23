@@ -1,14 +1,25 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import InflationGuide from '../components/guides/InflationGuide.astro';
-import ChartLib from '../components/ChartLib.astro';
+import dict from '../../i18n/inflation';
+import { langPaths, alternatesFor } from '../../lib/i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InflationGuide from '../../components/guides/InflationGuide.astro';
+import ChartLib from '../../components/ChartLib.astro';
+import InflationGuideEn from '../../components/guides/en/InflationGuide.astro';
+import { enMeta, enWebApp } from '../../i18n/meta';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta['inflation'];
+Astro.locals.i18n = dict[en ? 'en' : 'zh-tw'];
 ---
 <BaseLayout
-    title="通膨計算機｜存款實質購買力會縮水多少？ | SmartUtilBox"
-    description="輸入目前存款、預估通膨率與年數，計算未來的實質購買力與被通膨侵蝕的金額，並附上計算公式說明。"
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor(m.path)}
+    title={en ? m.title : "通膨計算機｜存款實質購買力會縮水多少？ | SmartUtilBox"}
+    description={en ? m.description : "輸入目前存款、預估通膨率與年數，計算未來的實質購買力與被通膨侵蝕的金額，並附上計算公式說明。"}
     currentPath="/inflation"
-    headerTitle="通膨購買力計算"
-    jsonLd={{"@context": "https://schema.org", "@type": "WebApplication", "name": "通膨購買力計算機", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "輸入目前存款、預估通膨率與年數，計算未來的實質購買力與被通膨侵蝕的金額，並附上計算公式說明。"}}
+    headerTitle={en ? m.header : "通膨購買力計算"}
+    jsonLd={en ? enWebApp('inflation') : {"@context": "https://schema.org", "@type": "WebApplication", "name": "通膨購買力計算機", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "輸入目前存款、預估通膨率與年數，計算未來的實質購買力與被通膨侵蝕的金額，並附上計算公式說明。"}}
 >
 <ChartLib />
 
@@ -32,14 +43,14 @@ import ChartLib from '../components/ChartLib.astro';
                             <form id="inflation-form" class="space-y-5">
                                 <div>
                                     <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="inf-label-cash">目前現金存款</label>
-                                    <input type="text" id="inf-cash" inputmode="decimal" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value="1,000,000">
+                                    <input type="text" id="inf-cash" inputmode="decimal" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value={en ? '100,000' : '1,000,000'}>
                                 </div>
                                 <div>
                                     <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="inf-label-rate">預估年通膨率 (%)</label>
                                     <input type="number" id="inf-rate" class="w-full px-4 py-3 bg-white rounded-lg border-2 border-slate-200 text-slate-900 focus:outline-none focus:border-slate-400 focus:ring-2 focus:ring-slate-400 shadow-sm font-bold text-lg text-right" value="3.0" min="0" max="100" step="0.1">
                                     <p class="text-xs text-gray-500 mt-2 flex items-start leading-relaxed">
                                         <span class="mr-1">💡</span>
-                                        <span><strong>參考值：</strong>歐美主要央行長期通膨目標為 <strong>2%</strong>；台灣歷史長期平均約落在 <strong>1.5% - 2%</strong>。若欲保守推演未來的實質購買力流失，建議填寫 <strong>2.5% - 3%</strong>。</span>
+                                        {en ? <span><strong>Guide:</strong> the US Federal Reserve and the Bank of England both target <strong>2%</strong> over the long run. For a more cautious estimate, try <strong>3%</strong>.</span> : <span><strong>參考值：</strong>歐美主要央行長期通膨目標為 <strong>2%</strong>；台灣歷史長期平均約落在 <strong>1.5% - 2%</strong>。若欲保守推演未來的實質購買力流失，建議填寫 <strong>2.5% - 3%</strong>。</span>}
                                     </p>
                                 </div>
                                 <div>
@@ -57,9 +68,9 @@ import ChartLib from '../components/ChartLib.astro';
 
                             <!-- Big Result Text -->
                             <div class="text-center mb-8 w-full bg-slate-50 p-6 rounded-xl border border-slate-100">
-                                <p class="text-lg text-slate-500 mb-2" id="result-headline">經過 10 年後，您的 1,000,000 實質購買力將只剩下：</p>
-                                <p class="text-4xl sm:text-5xl font-bold text-emerald-700 tracking-tight" id="result-amount">744,093</p>
-                                <p class="text-sm text-red-500 mt-3 font-medium bg-red-50 inline-block px-3 py-1 rounded-full border border-red-100" id="result-loss">🔻 蒸發價值：255,907</p>
+                                <p class="text-lg text-slate-500 mb-2" id="result-headline">{en ? 'In 10 years, your 100,000 will buy only what this much buys today:' : '經過 10 年後，您的 1,000,000 實質購買力將只剩下：'}</p>
+                                <p class="text-4xl sm:text-5xl font-bold text-emerald-700 tracking-tight" id="result-amount">{en ? '74,409' : '744,093'}</p>
+                                <p class="text-sm text-red-500 mt-3 font-medium bg-red-50 inline-block px-3 py-1 rounded-full border border-red-100" id="result-loss">{en ? 'Purchasing power lost: 25,591' : '🔻 蒸發價值：255,907'}</p>
                             </div>
 
                             <div class="relative h-64 sm:h-80 w-full">
@@ -82,7 +93,7 @@ import ChartLib from '../components/ChartLib.astro';
 
 
 
-            <!-- SEO & FAQ Section -->
+            {!en && (
             <div class="mt-12 bg-white p-8 sm:p-10 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100 mb-12 max-w-5xl mx-auto">
                 <h2 class="text-2xl font-serif font-bold text-slate-900 mb-6 border-b border-slate-100 pb-3">如何對抗通膨：保護您的實質購買力</h2>
 
@@ -106,18 +117,16 @@ import ChartLib from '../components/ChartLib.astro';
                     </ul>
                 </div>
             </div>
+            )}
 
-            <InflationGuide />
+            {en ? <InflationGuideEn /> : <InflationGuide />}
 
 
 
     </div>
 </BaseLayout>
 
-<script is:inline>
-window.__origTitle = document.title;
-
-
+<script is:inline define:vars={{ i18n: dict }}>
         /* --- Sidebar Logic --- */
         const sidebar = document.getElementById('sidebar');
         const openSidebarBtn = document.getElementById('open-sidebar');
@@ -138,53 +147,8 @@ window.__origTitle = document.title;
         closeSidebarBtn.addEventListener('click', closeSidebar);
         sidebarOverlay.addEventListener('click', closeSidebar);
 
-        /* --- i18n Dictionary --- */
-        const i18n = {
-            'zh-tw': {
-
-                'title-inflation': '通膨與實質購買力計算機 | 你的存款正在縮水嗎？',
-
-                'inf-h1': '你的存款正在縮水嗎？',
-                'inf-desc': '計算通貨膨脹如何無聲無息地吃掉你的財富。了解未來的實質購買力，儘早為您的資產配置建立抗通膨護城河。',
-                'inf-input-title': '試算條件',
-                'inf-label-cash': '目前現金存款',
-                'inf-label-rate': '預估年通膨率 (%)',
-                'inf-label-years': '預估時間 (年)',
-
-                'inf-result-headline': '經過 [Y] 年後，您的 [AMT] 實質購買力將只剩下：',
-                'inf-result-loss': '🔻 蒸發價值：[LOSS]',
-
-                'inf-cta-title': '別讓通膨吃掉你的辛勞',
-                'inf-cta-desc': '用投資組合 X-Ray 檢查你的現金比例，看看有多少資產正暴露在通膨的影響之下。',
-                'inf-cta-btn': '前往投資組合 X-Ray',
-
-            },
-            'en': {
-
-                'title-inflation': 'Inflation & Purchasing Power Calculator | Are Your Savings Shrinking?',
-
-                'inf-h1': 'Are Your Savings Shrinking?',
-                'inf-desc': 'Calculate how inflation silently erodes your wealth. Understand your future purchasing power and build an inflation-resistant moat for your asset allocation early on.',
-                'inf-input-title': 'Calculation Details',
-                'inf-label-cash': 'Current Cash Savings',
-                'inf-label-rate': 'Expected Annual Inflation (%)',
-                'inf-label-years': 'Time Horizon (Years)',
-
-                'inf-result-headline': 'In [Y] years, your [AMT] will have the purchasing power of only:',
-                'inf-result-loss': '🔻 Value Evaporated: [LOSS]',
-
-                'inf-cta-title': 'Don\'t Let Inflation Eat Your Hard Work',
-                'inf-cta-desc': 'Use the Portfolio X-Ray to check how much of your money sits in cash and is exposed to inflation.',
-                'inf-cta-btn': 'Go to Portfolio X-Ray',
-
-            }
-        };
-
         // --- Utilities ---
-        function getLang() {
-            const selector = document.getElementById('language-selector');
-            return selector ? selector.value : 'zh-tw';
-        }
+        function getLang() { return document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'zh-tw'; }
 
         function t(key) {
             return i18n[getLang()][key] !== undefined ? i18n[getLang()][key] : key;
@@ -344,26 +308,10 @@ window.__origTitle = document.title;
                 }
             });
 
-            document.title = getLang() === 'en' ? t('title-inflation') : window.__origTitle;
-            document.getElementById('header-title').textContent = t('title-inflation').split(' | ')[0];
-
             calculateInflation();
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            const langSelector = document.getElementById('language-selector');
-            if (langSelector) {
-                const savedLang = localStorage.getItem('calc-lang');
-                if (savedLang && (savedLang === 'zh-tw' || savedLang === 'en')) {
-                    langSelector.value = savedLang;
-                }
-
-                langSelector.addEventListener('change', (e) => {
-                    localStorage.setItem('calc-lang', e.target.value);
-                    updateTranslations();
-                });
-            }
-
             const cashInput = document.getElementById('inf-cash');
             cashInput.addEventListener('input', (e) => {
                 let cursorPosition = e.target.selectionStart;

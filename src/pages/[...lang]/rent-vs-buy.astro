@@ -1,14 +1,25 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import RentVsBuyGuide from '../components/guides/RentVsBuyGuide.astro';
-import ChartLib from '../components/ChartLib.astro';
+import dict from '../../i18n/rent-vs-buy';
+import { langPaths, alternatesFor } from '../../lib/i18n';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import RentVsBuyGuide from '../../components/guides/RentVsBuyGuide.astro';
+import ChartLib from '../../components/ChartLib.astro';
+import RentVsBuyGuideEn from '../../components/guides/en/RentVsBuyGuide.astro';
+import { enMeta, enWebApp } from '../../i18n/meta';
+
+export const getStaticPaths = langPaths;
+const en = Astro.params.lang === 'en';
+const m = enMeta['rent-vs-buy'];
+Astro.locals.i18n = dict[en ? 'en' : 'zh-tw'];
 ---
 <BaseLayout
-    title="買房還是租房？買房 vs 租房淨資產比較試算 | SmartUtilBox"
-    description="比較買房與「租房＋把頭期款拿去投資」兩種選擇在數年後的淨資產差異，參數包含房價漲幅、房貸利率、租金漲幅與投資報酬率。"
+    lang={en ? 'en' : 'zh-TW'}
+    alternates={alternatesFor(m.path)}
+    title={en ? m.title : "買房還是租房？買房 vs 租房淨資產比較試算 | SmartUtilBox"}
+    description={en ? m.description : "比較買房與「租房＋把頭期款拿去投資」兩種選擇在數年後的淨資產差異，參數包含房價漲幅、房貸利率、租金漲幅與投資報酬率。"}
     currentPath="/rent-vs-buy"
-    headerTitle="買房 vs 租房決策試算"
-    jsonLd={{"@context": "https://schema.org", "@type": "WebApplication", "name": "買房 vs 租房試算", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "比較買房與「租房＋把頭期款拿去投資」兩種選擇在數年後的淨資產差異，參數包含房價漲幅、房貸利率、租金漲幅與投資報酬率。"}}
+    headerTitle={en ? m.header : "買房 vs 租房決策試算"}
+    jsonLd={en ? enWebApp('rent-vs-buy') : {"@context": "https://schema.org", "@type": "WebApplication", "name": "買房 vs 租房試算", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "inLanguage": "zh-TW", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "比較買房與「租房＋把頭期款拿去投資」兩種選擇在數年後的淨資產差異，參數包含房價漲幅、房貸利率、租金漲幅與投資報酬率。"}}
 >
 <ChartLib />
 
@@ -35,7 +46,7 @@ import ChartLib from '../components/ChartLib.astro';
                                             <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                                 <span class="text-slate-500 sm:text-sm currency-symbol">$</span>
                                             </div>
-                                            <input type="text" inputmode="decimal" id="house-price" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="15,000,000">
+                                            <input type="text" inputmode="decimal" id="house-price" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value={en ? '400,000' : '15,000,000'}>
                                         </div>
                                     </div>
                                     <div class="grid grid-cols-2 gap-4">
@@ -45,7 +56,7 @@ import ChartLib from '../components/ChartLib.astro';
                                         </div>
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-mortgage-rate">房貸年利率 (%)</label>
-                                            <input type="number" id="mortgage-rate" step="0.01" min="0" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="2.1">
+                                            <input type="number" id="mortgage-rate" step="0.01" min="0" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value={en ? '6.5' : '2.1'}>
                                         </div>
                                     </div>
                                     <div class="grid grid-cols-2 gap-4">
@@ -55,7 +66,7 @@ import ChartLib from '../components/ChartLib.astro';
                                         </div>
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-house-appreciation">預估每年房價增值率 (%)</label>
-                                            <input type="number" id="house-appreciation" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="2.0">
+                                            <input type="number" id="house-appreciation" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value={en ? '3.0' : '2.0'}>
                                         </div>
                                     </div>
                                 </div>
@@ -71,13 +82,13 @@ import ChartLib from '../components/ChartLib.astro';
                                             <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                                 <span class="text-slate-500 sm:text-sm currency-symbol">$</span>
                                             </div>
-                                            <input type="text" inputmode="decimal" id="monthly-rent" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="30,000">
+                                            <input type="text" inputmode="decimal" id="monthly-rent" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value={en ? '2,000' : '30,000'}>
                                         </div>
                                     </div>
                                     <div class="grid grid-cols-2 gap-4">
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-rent-increase">預估每年租金漲幅 (%)</label>
-                                            <input type="number" id="rent-increase" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="1.5">
+                                            <input type="number" id="rent-increase" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value={en ? '3.0' : '1.5'}>
                                         </div>
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-investment-return">投資年化報酬率 (%)</label>
@@ -98,7 +109,7 @@ import ChartLib from '../components/ChartLib.astro';
 
                         <!-- Dynamic Result Board -->
                         <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100 flex flex-col items-center text-center">
-                            <h3 class="text-xl font-serif text-slate-900 mb-6 font-semibold" id="dynamic-headline">在這些假設下，買房會讓您在 20 年後擁有更高的淨資產。</h3>
+                            <h3 class="text-xl font-serif text-slate-900 mb-6 font-semibold" id="dynamic-headline">{en ? 'Comparing buying with renting over 20 years' : '在這些假設下，買房會讓您在 20 年後擁有更高的淨資產。'}</h3>
                             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
                                 <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 flex flex-col justify-center">
                                     <p class="text-sm font-medium text-slate-500 mb-2" data-i18n="res-buy-net-worth">買房派總淨資產</p>
@@ -133,89 +144,11 @@ import ChartLib from '../components/ChartLib.astro';
             </div>
 
 
-    <RentVsBuyGuide />
+    {en ? <RentVsBuyGuideEn /> : <RentVsBuyGuide />}
     </div>
 </BaseLayout>
 
-<script is:inline>
-window.__origTitle = document.title;
-
-
-const translations = {
-    'zh-tw': {
-        'doc-title': '買房 vs 租房決策試算 | SmartUtilBox',
-        'header-title': '買房 vs 租房決策試算',
-        'header-subtitle': '客觀比較買房與租房的長期資產累積效應',
-
-        'input-group-buy': '買房假設',
-        'input-house-price': '房屋總價',
-        'input-down-payment': '頭期款成數 (%)',
-        'input-mortgage-rate': '房貸年利率 (%)',
-        'input-mortgage-years': '貸款年限 (年)',
-        'input-house-appreciation': '預估每年房價增值率 (%)',
-
-        'input-group-rent': '租房與投資假設',
-        'input-monthly-rent': '初始每月租金',
-        'input-rent-increase': '預估每年租金漲幅 (%)',
-        'input-investment-return': '投資年化報酬率 (%)',
-        'input-compare-years': '比較年限 (年)',
-
-        'res-buy-net-worth': '買房派總淨資產',
-        'res-buy-desc': '(房屋現值 - 剩餘房貸)',
-        'res-rent-net-worth': '租房派總淨資產',
-        'res-rent-desc': '(投資本金與複利滾存總值)',
-
-        'headline-win-buy': '在這些假設下，買房會讓您在 [N] 年後擁有更高的淨資產。',
-        'headline-win-rent': '在這些假設下，租房會讓您在 [N] 年後擁有更高的淨資產。',
-
-        'chart-title': '淨資產成長軌跡比較',
-        'chart-label-buy': '買房淨資產',
-        'chart-label-rent': '租房投資淨資產',
-
-        'cta-text': '無論買房或租房，都需要穩健的現金流與資產配置。可以用投資組合工具檢查目前的資產分布。',
-        'cta-btn': '前往投資組合 X-Ray',
-
-        'currency': 'TWD',
-        'locale': 'zh-TW',
-    },
-    'en': {
-        'doc-title': 'Rent vs Buy Calculator | SmartUtilBox',
-        'header-title': 'Rent vs Buy Calculator',
-        'header-subtitle': 'Objectively compare the long-term wealth effects of renting vs buying',
-
-        'input-group-buy': 'Buying Assumptions',
-        'input-house-price': 'House Price',
-        'input-down-payment': 'Down Payment (%)',
-        'input-mortgage-rate': 'Mortgage Rate (%)',
-        'input-mortgage-years': 'Mortgage Term (Years)',
-        'input-house-appreciation': 'Annual Appreciation (%)',
-
-        'input-group-rent': 'Renting & Investing Assumptions',
-        'input-monthly-rent': 'Initial Monthly Rent',
-        'input-rent-increase': 'Annual Rent Increase (%)',
-        'input-investment-return': 'Investment Return (%)',
-        'input-compare-years': 'Comparison Horizon (Years)',
-
-        'res-buy-net-worth': 'Net Worth (Buying)',
-        'res-buy-desc': '(Home Value - Remaining Mortgage)',
-        'res-rent-net-worth': 'Net Worth (Renting)',
-        'res-rent-desc': '(Investment Portfolio Value)',
-
-        'headline-win-buy': 'Under these assumptions, BUYING gives you a higher net worth after [N] years.',
-        'headline-win-rent': 'Under these assumptions, RENTING gives you a higher net worth after [N] years.',
-
-        'chart-title': 'Net Worth Growth Comparison',
-        'chart-label-buy': 'Net Worth (Buy)',
-        'chart-label-rent': 'Net Worth (Rent)',
-
-        'cta-text': 'Whether you rent or buy, you need strong cash flow and asset allocation. Use our Portfolio X-Ray.',
-        'cta-btn': 'Go to Portfolio X-Ray',
-
-        'currency': 'USD',
-        'locale': 'en-US',
-    }
-};
-
+<script is:inline define:vars={{ translations: dict }}>
 const sidebar = document.getElementById('sidebar');
 const openSidebarBtn = document.getElementById('open-sidebar');
 const closeSidebarBtn = document.getElementById('close-sidebar');
@@ -235,10 +168,7 @@ if(openSidebarBtn) openSidebarBtn.addEventListener('click', openSidebar);
 if(closeSidebarBtn) closeSidebarBtn.addEventListener('click', closeSidebar);
 if(sidebarOverlay) sidebarOverlay.addEventListener('click', closeSidebar);
 
-function getLang() {
-    const selector = document.getElementById('language-selector');
-    return selector ? selector.value : 'zh-tw';
-}
+function getLang() { return document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'zh-tw'; }
 
 function t(key) {
     const lang = getLang();
@@ -436,9 +366,7 @@ function updateTranslations() {
             el.textContent = translations[getLang()][key];
         }
     });
-
-    document.title = getLang() === 'en' ? t('doc-title') : window.__origTitle;
-    document.documentElement.lang = getLang();
+    
 
     const symbol = getLang() === 'zh-tw' ? '$' : '$';
     document.querySelectorAll('.currency-symbol').forEach(el => el.textContent = symbol);
@@ -447,18 +375,6 @@ function updateTranslations() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    const langSelector = document.getElementById('language-selector');
-    if (langSelector) {
-        const savedLang = localStorage.getItem('calc-lang');
-        if (savedLang && (savedLang === 'zh-tw' || savedLang === 'en')) {
-            langSelector.value = savedLang;
-        }
-        langSelector.addEventListener('change', (e) => {
-            localStorage.setItem('calc-lang', e.target.value);
-            updateTranslations();
-        });
-    }
-
     const inputs = document.querySelectorAll('#rvb-form input');
     inputs.forEach(input => {
         if (input.getAttribute('data-type') === 'currency') {
