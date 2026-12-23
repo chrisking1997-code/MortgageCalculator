@@ -35,7 +35,7 @@ import ChartLib from '../components/ChartLib.astro';
                                             <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                                 <span class="text-slate-500 sm:text-sm currency-symbol">$</span>
                                             </div>
-                                            <input type="text" inputmode="numeric" id="house-price" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="15,000,000">
+                                            <input type="text" inputmode="decimal" id="house-price" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="15,000,000">
                                         </div>
                                     </div>
                                     <div class="grid grid-cols-2 gap-4">
@@ -45,7 +45,7 @@ import ChartLib from '../components/ChartLib.astro';
                                         </div>
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-mortgage-rate">房貸年利率 (%)</label>
-                                            <input type="number" id="mortgage-rate" step="0.01" min="0" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="2.1">
+                                            <input type="number" id="mortgage-rate" step="0.01" min="0" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="2.1">
                                         </div>
                                     </div>
                                     <div class="grid grid-cols-2 gap-4">
@@ -55,7 +55,7 @@ import ChartLib from '../components/ChartLib.astro';
                                         </div>
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-house-appreciation">預估每年房價增值率 (%)</label>
-                                            <input type="number" id="house-appreciation" step="0.1" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="2.0">
+                                            <input type="number" id="house-appreciation" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="2.0">
                                         </div>
                                     </div>
                                 </div>
@@ -71,17 +71,17 @@ import ChartLib from '../components/ChartLib.astro';
                                             <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
                                                 <span class="text-slate-500 sm:text-sm currency-symbol">$</span>
                                             </div>
-                                            <input type="text" inputmode="numeric" id="monthly-rent" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="30,000">
+                                            <input type="text" inputmode="decimal" id="monthly-rent" data-type="currency" class="block w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="30,000">
                                         </div>
                                     </div>
                                     <div class="grid grid-cols-2 gap-4">
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-rent-increase">預估每年租金漲幅 (%)</label>
-                                            <input type="number" id="rent-increase" step="0.1" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="1.5">
+                                            <input type="number" id="rent-increase" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="1.5">
                                         </div>
                                         <div>
                                             <label class="block text-sm font-medium text-slate-700 mb-1" data-i18n="input-investment-return">投資年化報酬率 (%)</label>
-                                            <input type="number" id="investment-return" step="0.1" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="6.0">
+                                            <input type="number" id="investment-return" step="0.1" min="-50" max="100" class="block w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:ring-2 focus:ring-slate-400 focus:border-slate-400 transition-colors text-right font-semibold" value="6.0">
                                         </div>
                                     </div>
                                     <div>
@@ -252,14 +252,14 @@ function formatCurrency(amount) {
 }
 
 function formatNumberWithCommas(value) {
-    const num = String(value).replace(/\D/g, "");
-    return num.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    const [int, ...dec] = String(value).replace(/[^\d.]/g, "").split(".");
+    return int.slice(0, 15).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (dec.length ? "." + dec.join("").slice(0, 2) : "");
 }
 
 function getNumericValue(elementId) {
     const el = document.getElementById(elementId);
     if (!el) return 0;
-    const val = String(el.value).replace(/\D/g, "");
+    const val = String(el.value).replace(/[^\d.]/g, "");
     return parseFloat(val) || 0;
 }
 

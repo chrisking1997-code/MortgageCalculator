@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const links = [
+  ['/mortgage/', '多國房貸試算'], ['/income-tax/', '所得稅試算'], ['/compound/', '複利滾存計算'],
+  ['/rent-vs-buy/', '買房 vs 租房'], ['/exchange/', '匯率換算'], ['/blog/', '理財專欄'],
+];
+---
+<BaseLayout title="找不到這個頁面 | SmartUtilBox" description="你要找的頁面不存在或已經搬家。" currentPath="/404" headerTitle="找不到頁面" noindex>
+  <div class="max-w-2xl mx-auto my-12 bg-white p-8 sm:p-12 rounded-2xl shadow-md border border-slate-100 text-center">
+    <h1 class="text-3xl font-serif font-bold text-slate-900 mb-3">找不到這個頁面</h1>
+    <p class="text-slate-600 mb-1">網址可能打錯了，或是頁面已經搬家。你可以從下面繼續：</p>
+    <p class="text-slate-500 text-sm mb-8" lang="en">Page not found. Try one of these instead.</p>
+    <div class="flex flex-wrap justify-center gap-3">
+      <a href="/" class="px-5 py-2 rounded-lg bg-slate-900 text-white font-semibold">回首頁</a>
+      {links.map(([href, name]) => <a href={href} class="px-5 py-2 rounded-lg border border-slate-300 text-slate-700 hover:border-emerald-600">{name}</a>)}
+    </div>
+  </div>
+</BaseLayout>
