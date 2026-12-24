@@ -39,7 +39,7 @@ export const topics: Topic[] = [
     id: 'saving', zh: '存錢、還債與報稅', en: 'Saving, debt and tax',
     tools: [T.tax, T.compound],
     slugs: [
-      'emergency-fund', 'savings-rate', 'debt-payoff-order', 'year-end-bonus-plan', 'income-tax-2027-threshold',
+      'emergency-fund', 'variable-income-budget', 'savings-rate', 'debt-payoff-order', 'year-end-bonus-plan', 'income-tax-2027-threshold',
       'minimum-wage-2027-budget', 'labor-pension-voluntary-contribution',
     ],
   },

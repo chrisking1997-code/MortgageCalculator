@@ -2,11 +2,20 @@
 title: '【實戰筆記 01】我買了一桶威士忌：原桶投資的真實邏輯與流動性代價'
 description: "我透過 Broker 買入了一桶存放在蘇格蘭保稅倉庫的威士忌原桶。這篇不報明牌，而是整理原桶投資和股票的本質差異、持有成本、流動性與詐騙風險，以及我進場前檢查過的項目。"
 pubDate: 2026-07-01
-updatedDate: 2026-11-14
+updatedDate: 2026-12-24
+sources:
+  - title: "英國廣告標準局（ASA）：威士忌原桶投資廣告執法通知（英文）"
+    url: "https://www.asa.org.uk/static/5eb84ac0-c2b6-4147-b5080d52af397878/Enforcement-Notice-Advertising-of-Whisky-Cask-Investments.pdf"
+  - title: "英國政府：威士忌投資公司遭勒令清算（英文）"
+    url: "https://www.gov.uk/government/news/scam-whisky-investment-firm-shut-down-after-customers-left-thousands-of-pounds-out-of-pocket"
 ---
 前陣子做完功課並跑過數據模型後，我正式透過專業 Broker（我是使用 VCL）買入了一桶存放在蘇格蘭保稅倉庫（Bonded Warehouse）的威士忌橡木桶。
 
 先講清楚：**這不是報明牌，也不是推薦你跟著買。** 我想誠實聊聊原桶投資跟「股票投資」最本質的差異，以及進場前必須認清的代價。
+
+> **利益揭露：** 我是以一般客戶的身分付費購買。截至 2026 年 12 月，我和 VCL 沒有介紹費、贊助或其他合作關係。
+>
+> **風險提醒：** 威士忌原桶投資在英國不受金融監管，出問題時沒有一般金融商品的保障，價格也可能下跌。英國已經有原桶投資公司遭法院勒令清算，有買家付了錢卻沒有真正取得酒桶的所有權。
 
 ## 原桶投資是什麼？和買酒收藏有什麼不同？
 
