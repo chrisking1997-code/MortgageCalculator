@@ -148,32 +148,10 @@ Astro.locals.i18n = dict[en ? 'en' : 'zh-tw'];
     </div>
 </BaseLayout>
 
-<script is:inline define:vars={{ translations: dict }}>
-const sidebar = document.getElementById('sidebar');
-const openSidebarBtn = document.getElementById('open-sidebar');
-const closeSidebarBtn = document.getElementById('close-sidebar');
-const sidebarOverlay = document.getElementById('sidebar-overlay');
+<script is:inline define:vars={{ text: dict[en ? 'en' : 'zh-tw'] }}>
+const en = document.documentElement.lang === 'en';
 
-function openSidebar() {
-    if(sidebar) sidebar.classList.remove('-translate-x-full');
-    if(sidebarOverlay) sidebarOverlay.classList.remove('hidden');
-}
-
-function closeSidebar() {
-    if(sidebar) sidebar.classList.add('-translate-x-full');
-    if(sidebarOverlay) sidebarOverlay.classList.add('hidden');
-}
-
-if(openSidebarBtn) openSidebarBtn.addEventListener('click', openSidebar);
-if(closeSidebarBtn) closeSidebarBtn.addEventListener('click', closeSidebar);
-if(sidebarOverlay) sidebarOverlay.addEventListener('click', closeSidebar);
-
-function getLang() { return document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'zh-tw'; }
-
-function t(key) {
-    const lang = getLang();
-    return translations[lang][key] !== undefined ? translations[lang][key] : key;
-}
+function t(key) { return text[key] ?? key; }
 
 function formatCurrency(amount) {
     const locale = t('locale');
@@ -249,9 +227,9 @@ function renderChart(labels, buyData, rentData) {
                     grid: { color: '#f1f5f9' },
                     ticks: {
                         callback: function(value) {
-                            if (value >= 100000000) return (value / 100000000).toFixed(1) + '億';
+                            if (!en && value >= 100000000) return (value / 100000000).toFixed(1) + '億';
                             if (value >= 1000000) return (value / 1000000).toFixed(1) + 'M';
-                            if (value >= 10000) return (value / 10000).toFixed(0) + '萬';
+                            if (value >= 10000) return en ? (value / 1000).toFixed(0) + 'K' : (value / 10000).toFixed(0) + '萬';
                             return value;
                         }
                     }
@@ -338,7 +316,7 @@ function calculateRvB() {
         currentHouseValue *= annualHouseApprMultiplier;
         currentRent *= (1 + (rentInc / 100));
 
-        labels.push(document.documentElement.lang === 'en' ? `Year ${year}` : `第 ${year} 年`);
+        labels.push(en ? `Year ${year}` : `第 ${year} 年`);
         buyData.push(currentHouseValue - remainingLoan);
         rentData.push(rentPortfolio);
     }
@@ -359,21 +337,6 @@ function calculateRvB() {
     renderChart(labels, buyData, rentData);
 }
 
-function updateTranslations() {
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (translations[getLang()] && translations[getLang()][key] !== undefined) {
-            el.textContent = translations[getLang()][key];
-        }
-    });
-    
-
-    const symbol = getLang() === 'zh-tw' ? '$' : '$';
-    document.querySelectorAll('.currency-symbol').forEach(el => el.textContent = symbol);
-
-    calculateRvB();
-}
-
 document.addEventListener('DOMContentLoaded', () => {
     const inputs = document.querySelectorAll('#rvb-form input');
     inputs.forEach(input => {
@@ -390,7 +353,7 @@ document.addEventListener('DOMContentLoaded', () => {
         input.addEventListener('input', calculateRvB);
     });
 
-    updateTranslations();
+    calculateRvB();
 });
 
 </script>

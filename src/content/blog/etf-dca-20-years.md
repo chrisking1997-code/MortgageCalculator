@@ -3,7 +3,6 @@ title: '每月定期定額 1 萬元買 ETF，20 年後會有多少？用不同�
 description: "每月 1 萬元定期定額投資市值型 ETF，20 年後大約多少錢？本文用 4%、6%、8% 三種報酬率試算，並比較提早 10 年開始、中途停扣與費用率的影響，說明定期定額的優點與限制。"
 pubDate: 2026-11-14
 updatedDate: 2026-12-23
-author: "老 K"
 sources:
   - title: "Vanguard：Cost averaging: Invest now or temporarily hold your cash?（英文研究）"
     url: "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf"

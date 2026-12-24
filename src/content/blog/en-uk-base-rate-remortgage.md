@@ -3,8 +3,6 @@ title: "Bank of England Raises Rates to 4%: What It Means If Your Fixed Mortgage
 pubDate: 2026-11-18
 updatedDate: 2026-12-23
 description: "The Bank of England raised Bank Rate to 4% in November 2026. How trackers and fixed deals react, what a typical remortgage looks like when a two-year fix ends, and a checklist for UK homeowners."
-author: "K"
-language: "en"
 sources:
   - title: "Bank of England: Monetary Policy Summary and minutes, December 2026"
     url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"

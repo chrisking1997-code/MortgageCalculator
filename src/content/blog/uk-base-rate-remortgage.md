@@ -3,8 +3,6 @@ title: "英國央行升息到 4%：英國房貸族的固定利率到期後，月
 pubDate: 2026-11-18
 updatedDate: 2026-12-23
 description: "英格蘭銀行 2026 年 11 月升息至 4%。本文說明英國浮動與固定利率房貸受到的不同影響，試算兩年固定利率到期後的月付金變化，也讓台灣讀者了解英國房貸「每幾年重新議價」的特殊制度。"
-author: "老 K"
-language: "zh-tw"
 sources:
   - title: "英格蘭銀行：貨幣政策摘要與會議紀錄（2026 年 12 月，英文）"
     url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"

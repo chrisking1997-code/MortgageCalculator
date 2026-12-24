@@ -3,8 +3,6 @@ title: "美國房貸利率超過 7%：30 年和 15 年固定利率差多少？�
 pubDate: 2026-11-18
 updatedDate: 2026-12-23
 description: "Freddie Mac 統計 2026 年 11 月中美國 30 年期固定房貸平均利率 7.11%。本文用 40 萬美元貸款比較 30 年與 15 年期、試算提前還款的效果，並說明美國「長期固定利率」與台灣機動利率的差別。"
-author: "老 K"
-language: "zh-tw"
 sources:
   - title: "Freddie Mac：每週房貸利率調查（英文）"
     url: "https://www.freddiemac.com/pmms"

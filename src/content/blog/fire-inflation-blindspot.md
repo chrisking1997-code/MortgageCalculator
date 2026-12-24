@@ -3,8 +3,6 @@ title: "【實戰筆記 04】FIRE 提早退休的最大盲點：用「現在的�
 pubDate: 2026-04-30
 updatedDate: 2026-12-23
 description: "許多人追求 FIRE 時用今天的開銷套 4% 法則，卻忽略了退休前那段時間的通膨。本文試算月開銷 8 萬、15 年後退休的真實目標金額，並說明如何把通膨正確放進退休計畫。"
-author: "老 K"
-language: "zh-tw"
 sources:
   - title: "William Bengen：Determining Withdrawal Rates Using Historical Data（英文，4% 法則的原始研究）"
     url: "https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf"

@@ -2,7 +2,6 @@
 title: '出國換匯怎麼換最划算？現鈔、即期匯率、刷卡與「新台幣結帳」的成本比較'
 description: "換外幣不只看匯率。本文說明銀行買入價與賣出價、現鈔與即期匯率的差別、信用卡海外交易手續費，以及在國外刷卡選新台幣結帳（DCC）的隱藏成本，幫你算出真正的換匯成本。"
 pubDate: 2026-11-17
-author: "老 K"
 sources:
   - title: "台新銀行：海外刷卡設定與手續費說明"
     url: "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/ea39016a-2cd0-11f1-b50f-0050568c09e3"

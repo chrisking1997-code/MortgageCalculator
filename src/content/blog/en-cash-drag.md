@@ -2,9 +2,7 @@
 title: 'Is "Cash Drag" Eating Your Savings? The Hidden Leak High Earners Often Miss'
 pubDate: 2026-05-01
 updatedDate: 2026-12-23
-author: "SmartUtilBox"
 description: "Cash drag is when idle cash pulls down the return of your whole portfolio. We show with real numbers how your cash share changes your weighted return, how much cash is reasonable, and how to check your own situation."
-language: "en"
 ---
 
 Many high-earning professionals share the same financial blind spot: ambitious at work, but extremely conservative with their money. Salary lands in the payroll account and stays there; the annual bonus sits in a savings account for years.

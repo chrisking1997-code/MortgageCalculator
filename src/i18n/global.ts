@@ -1,7 +1,6 @@
 /** Interface text for this page. Used at build time (static HTML) and by the page script. */
 export default {
   "zh-tw": {
-    "nav-cat-finance": "投資與金融",
     "nav-group-tools": "實用工具",
     "nav-group-diag": "深度財務診斷",
     "nav-group-services": "專欄與關於",
@@ -15,14 +14,9 @@ export default {
     "nav-fire": "FIRE 提早退休試算",
     "nav-portfolio": "投資組合 X-Ray",
     "nav-guide": "理財專欄",
-    "nav-blog": "理財專欄",
-    "nav-coaching": "一對一教練服務",
     "nav-contact": "聯絡我們",
     "nav-about": "關於本站",
     "nav-tax": "所得稅試算",
-    "nav-consulting": "一對一規劃討論",
-    "blog-back": "返回專欄列表",
-    "blog-date": "發布日期：",
     "home-hero-title": "買房、存錢、退休，先把數字算清楚",
     "home-hero-desc": "免費、免註冊的理財試算工具。你輸入的數字只在自己的瀏覽器裡計算，不會上傳。",
     "home-btn1": "開始房貸試算",
@@ -62,11 +56,9 @@ export default {
     "footer-about": "關於本站",
     "footer-privacy": "隱私權政策",
     "footer-terms": "服務條款與免責聲明",
-    "footer-contact": "聯絡我們",
-    "tool-disclaimer": "試算結果僅供參考，依你輸入的假設計算，不代表實際貸款條件或未來投資報酬，也不構成任何投資建議。"
+    "footer-contact": "聯絡我們"
   },
   "en": {
-    "nav-cat-finance": "Investment & Finance",
     "nav-group-tools": "Tools",
     "nav-group-diag": "Planning",
     "nav-group-services": "Blog & About",
@@ -80,14 +72,9 @@ export default {
     "nav-fire": "FIRE Calculator",
     "nav-portfolio": "Portfolio X-Ray",
     "nav-guide": "Articles",
-    "nav-blog": "Articles",
-    "nav-coaching": "1-on-1 Coaching",
     "nav-contact": "Contact",
     "nav-about": "About",
     "nav-tax": "Taiwan Income Tax",
-    "nav-consulting": "1-on-1 Planning Session",
-    "blog-back": "Back to Blog List",
-    "blog-date": "Published: ",
     "home-hero-title": "Big money decisions start with the numbers",
     "home-hero-desc": "Free calculators with no sign-up. Everything you type stays in your own browser.",
     "home-btn1": "Try the mortgage calculator",
@@ -127,7 +114,6 @@ export default {
     "footer-about": "About",
     "footer-privacy": "Privacy Policy",
     "footer-terms": "Terms & Disclaimer",
-    "footer-contact": "Contact",
-    "tool-disclaimer": "Results are estimates based on your assumptions. They are not actual loan terms or a forecast of returns, and are not investment advice."
+    "footer-contact": "Contact"
   }
 };
