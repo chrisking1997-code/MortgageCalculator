@@ -68,7 +68,7 @@ export const enMeta = {
   blog: {
     path: '/blog/', header: 'Articles',
     title: 'Personal Finance Articles: Mortgages, Interest Rates, Saving and Investing | SmartUtilBox',
-    description: 'Plain-English articles that work through mortgages, interest rate changes, inflation, saving and investing with real numbers, from a Taiwan-based writer.',
+    description: 'Plain-English articles that work through mortgages, interest rate changes, inflation, saving and investing with real numbers.',
   },
 } as const;
 
