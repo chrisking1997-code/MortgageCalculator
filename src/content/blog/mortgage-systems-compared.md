@@ -2,8 +2,6 @@
 title: "台灣、美國、英國房貸制度比較：同樣是房貸，利率風險由誰承擔？"
 pubDate: 2026-11-18
 description: "台灣的機動利率與寬限期、美國的 30 年固定利率、英國每 2～5 年重新議價的固定方案。本文用表格與實際試算比較三國房貸制度，說明利率上升時誰受影響最大。"
-author: "老 K"
-language: "zh-tw"
 sources:
   - title: "Freddie Mac：每週房貸利率調查（英文）"
     url: "https://www.freddiemac.com/pmms"

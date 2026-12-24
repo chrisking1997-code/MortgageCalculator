@@ -1,7 +1,6 @@
 ---
-// Bundles PapaParse and exposes it as window.Papa for the portfolio CSV import.
+// Loads PapaParse only when someone imports a CSV file: call `await window.loadPapa()`.
 ---
 <script>
-  import Papa from 'papaparse';
-  (window as any).Papa = Papa;
+  (window as any).loadPapa = async () => (await import('papaparse')).default;
 </script>

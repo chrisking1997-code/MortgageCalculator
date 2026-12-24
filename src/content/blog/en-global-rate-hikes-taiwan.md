@@ -3,8 +3,6 @@ title: "The US and UK Are Raising Rates Again: What the Global Shift Means for S
 pubDate: 2026-11-18
 updatedDate: 2026-12-17
 description: "The Fed raised rates in September 2026, the Bank of England followed in November, and Taiwan's central bank may move in December. How global rate rises reach Taiwanese households through mortgages, deposits, the exchange rate and investments."
-author: "K"
-language: "en"
 sources:
   - title: "Federal Reserve: FOMC statement, December 9, 2026"
     url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"

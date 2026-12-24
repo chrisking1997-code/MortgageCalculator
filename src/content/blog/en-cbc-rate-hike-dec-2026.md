@@ -2,8 +2,6 @@
 title: "Taiwan's Central Bank Raises Rates to 2.125%: What It Means for Mortgages, Savings and the Currency"
 pubDate: 2026-12-17
 description: "Taiwan's central bank raised its policy rate by 0.125 percentage points on 17 December 2026, effective 18 December, and eased some property lending curbs at the same time. Key points of the decision, worked mortgage and deposit examples, and K's view."
-author: "K"
-language: "en"
 sources:
   - title: "Central Bank of the Republic of China (Taiwan): questions on the December 17, 2026 board meeting (in Chinese)"
     url: "https://www.cbc.gov.tw/dl-231292-2dd1baa2e4e04b37a021ee715060a0f1.html"

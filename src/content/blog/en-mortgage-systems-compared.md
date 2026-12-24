@@ -2,8 +2,6 @@
 title: "Taiwan vs US vs UK Mortgages: How the Three Systems Differ and Who Bears Rate Risk"
 pubDate: 2026-11-18
 description: "Floating rates and grace periods in Taiwan, 30-year fixed loans in the US, and two-to-five-year fixes in the UK. A side-by-side comparison of how each system works, who carries interest rate risk, and worked examples for each."
-author: "K"
-language: "en"
 sources:
   - title: "Freddie Mac: Primary Mortgage Market Survey"
     url: "https://www.freddiemac.com/pmms"

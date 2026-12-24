@@ -3,8 +3,6 @@ title: "美國、英國又開始升息：國際利率轉向，對台灣人的房
 pubDate: 2026-11-18
 updatedDate: 2026-12-17
 description: "聯準會 2026 年 9 月升息、英國央行 11 月跟進，台灣央行 12 月也可能升息半碼。本文整理國際利率轉向的現況，並說明它如何透過房貸、存款、匯率與投資影響台灣家庭。"
-author: "老 K"
-language: "zh-tw"
 sources:
   - title: "美國聯準會：FOMC 聲明（2026-12-09，英文）"
     url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"

@@ -2,9 +2,7 @@
 title: "Mortgage Grace Periods: Poison or Cure? The Real Math of Investing the Difference"
 pubDate: 2026-04-10
 updatedDate: 2026-12-23
-author: "SmartUtilBox"
 description: "Does investing the cash flow saved during an interest-only grace period really earn a spread? We model a NT$15 million mortgage with a five-year grace period under different investment returns, and show what happens to the payment when the grace period ends."
-language: "en"
 ---
 
 Is the mortgage grace period a tool for speculators or a lifeline for first-time buyers? From a financial-engineering point of view it is a double-edged sword: the outcome depends almost entirely on what you do with the cash it frees up.

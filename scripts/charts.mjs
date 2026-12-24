@@ -92,11 +92,11 @@ bars('mortgage-term-en', [20, 30, 40].map((y) => { const v = interest(1e7, 2.2, 
 // Equal payment vs equal principal
 {
   const m = pmt(1e7, 2.2, 30), k = 1e7 / 360, r = 2.2 / 1200;
-  const ep = Array.from({ length: 360 }, (_, i) => [i / 12, k + (1e7 - k * i) * r]);
+  const at = (i) => [i / 12, k + (1e7 - k * i) * r], ep = [at(0), at(359)]; // the payment falls in a straight line
   lines('equal-payment-vs-equal-principal', {
     series: [{ name: '本息平均攤還', points: [[0, m], [30, m]] }, { name: '本金平均攤還', points: ep }], xMax: 30, yMax: 50000,
     yTicks: [0, 1e4, 2e4, 3e4, 4e4, 5e4], xTicks: [0, 10, 20, 30], fy: (t) => (t ? `${t / 1e4}萬` : '0'), fx: (t) => (t ? `${t} 年` : '開始'),
-    marks: [[0, 30, m, `${n0(m)} 元`, -12, 'end'], [1, 0, ep[0][1], `${n0(ep[0][1])} 元`, -10, 'start'], [1, 359 / 12, ep[359][1], `${n0(ep[359][1])} 元`, 24, 'end']],
+    marks: [[0, 30, m, `${n0(m)} 元`, -12, 'end'], [1, 0, ep[0][1], `${n0(ep[0][1])} 元`, -10, 'start'], [1, 359 / 12, ep[1][1], `${n0(ep[1][1])} 元`, 24, 'end']],
   });
 }
 // New youth housing loan: 40 years with a 5-year grace period, NT$10M

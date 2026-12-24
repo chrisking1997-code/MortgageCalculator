@@ -3,8 +3,6 @@ title: "[Field Notes 04] The Biggest Blind Spot in FIRE: Planning Future Freedom
 pubDate: 2026-04-30
 updatedDate: 2026-12-23
 description: "Many people chasing FIRE plug today's spending into the 4% rule and forget inflation in the years before they retire. We calculate the real target for someone spending NT$80,000 a month who plans to retire in 15 years, and show how to build inflation into a retirement plan correctly."
-author: "K"
-language: "en"
 sources:
   - title: "William Bengen: Determining Withdrawal Rates Using Historical Data (the study behind the 4% rule)"
     url: "https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf"

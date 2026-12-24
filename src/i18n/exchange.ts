@@ -17,3 +17,41 @@ export default {
     "banner-btn": "Read the article"
   }
 };
+
+/** Titles for /exchange/?pair=gbp-twd and similar links. */
+export const currencyPairs = {
+  'zh-tw': {
+    'gbp-twd': {
+      title: '英鎊 (GBP) 換算 新台幣 (TWD) 匯率計算機 | SmartUtilBox',
+      desc: '最新英鎊換台幣匯率換算工具。GBP to TWD 每日更新，方便估算英國留學、投資、海外置產的換匯金額。',
+      h1: '英鎊 (GBP) 換算 新台幣 (TWD) 匯率計算機', from: 'GBP', to: 'TWD',
+    },
+    'usd-twd': {
+      title: '美金 (USD) 換算 新台幣 (TWD) 匯率計算機 | SmartUtilBox',
+      desc: '最新美金換台幣匯率換算工具。USD to TWD 每日更新，方便估算美股投資、海外消費的換匯金額。',
+      h1: '美金 (USD) 換算 新台幣 (TWD) 匯率計算機', from: 'USD', to: 'TWD',
+    },
+    'jpy-twd': {
+      title: '日幣 (JPY) 換算 新台幣 (TWD) 匯率計算機 | SmartUtilBox',
+      desc: '最新日幣換台幣匯率換算工具。JPY to TWD 每日更新，方便估算日本旅遊、海外置產的換匯金額。',
+      h1: '日幣 (JPY) 換算 新台幣 (TWD) 匯率計算機', from: 'JPY', to: 'TWD',
+    },
+  },
+  'en': {
+    'gbp-twd': {
+      title: 'GBP to TWD Exchange Rate Calculator | SmartUtilBox',
+      desc: 'Daily-updated British Pound to New Taiwan Dollar exchange rate calculator. Get the latest GBP to TWD conversion for your cross-border needs.',
+      h1: 'GBP to TWD Exchange Rate Calculator', from: 'GBP', to: 'TWD',
+    },
+    'usd-twd': {
+      title: 'USD to TWD Exchange Rate Calculator | SmartUtilBox',
+      desc: 'Daily-updated US Dollar to New Taiwan Dollar exchange rate calculator. Get the latest USD to TWD conversion.',
+      h1: 'USD to TWD Exchange Rate Calculator', from: 'USD', to: 'TWD',
+    },
+    'jpy-twd': {
+      title: 'JPY to TWD Exchange Rate Calculator | SmartUtilBox',
+      desc: 'Daily-updated Japanese Yen to New Taiwan Dollar exchange rate calculator. Get the latest JPY to TWD conversion.',
+      h1: 'JPY to TWD Exchange Rate Calculator', from: 'JPY', to: 'TWD',
+    },
+  },
+};

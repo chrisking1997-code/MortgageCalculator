@@ -3,7 +3,6 @@ title: '新青安房貸試算：貸 1,000 萬每月要繳多少？寬限期 5 �
 description: "新青安（青年安心成家購屋優惠貸款）怎麼試算？本文用 1,000 萬元、30 年與 40 年、有無寬限期實際計算月付金與總利息，並做利率上升的壓力測試，附申請前的檢查清單。"
 pubDate: 2026-11-14
 updatedDate: 2026-12-23
-author: "老 K"
 sources:
   - title: "財政部：青年安心成家購屋優惠貸款 3.0"
     url: "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=2bc35b71dbd04bfaba2d2c88640042c4"

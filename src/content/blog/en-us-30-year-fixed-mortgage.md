@@ -3,8 +3,6 @@ title: "US Mortgage Rates Above 7%: 30-Year vs 15-Year Fixed, and What Extra Pay
 pubDate: 2026-11-18
 updatedDate: 2026-12-23
 description: "Freddie Mac's 30-year fixed average was 7.11% in mid-November 2026. We compare a 30-year and 15-year loan on a $400,000 mortgage, show what $300 a month in extra payments saves, and explain how the US system differs from Taiwan's."
-author: "K"
-language: "en"
 sources:
   - title: "Freddie Mac: Primary Mortgage Market Survey"
     url: "https://www.freddiemac.com/pmms"
