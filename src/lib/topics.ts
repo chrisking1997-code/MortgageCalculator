@@ -31,7 +31,7 @@ export const topics: Topic[] = [
     id: 'world', zh: '國際利率與匯率', en: 'Interest rates and currencies',
     tools: [T.mortgage, T.exchange],
     slugs: [
-      'global-rate-hikes-taiwan', 'uk-base-rate-remortgage', 'us-30-year-fixed-mortgage',
+      'taiwanese-in-uk-money', 'global-rate-hikes-taiwan', 'uk-base-rate-remortgage', 'us-30-year-fixed-mortgage',
       'mortgage-systems-compared', 'usd-deposit-fx-risk', 'currency-exchange-costs',
     ],
   },
